@@ -1,5 +1,5 @@
 ﻿/* Cinematic cutscene bar shared by the Key Art and the 3D arena. */
-:root{--cine-letterbox:clamp(2.75rem,calc((100dvh - 100vw * 9 / 21) / 2),20dvh)}
+:root{--cine-letterbox:clamp(2.75rem,calc((100vh - 100vw * 9 / 21) / 2),20vh);--cine-letterbox:clamp(2.75rem,calc((100dvh - 100vw * 9 / 21) / 2),20dvh)}
 .cs{
   position:fixed;inset:0;z-index:65;isolation:isolate;overflow:hidden;
   --px:0;--py:0;color:#fff6e6;font-family:var(--body,system-ui);
@@ -19,6 +19,7 @@
 .cs-vig{background:radial-gradient(ellipse at 50% 40%,transparent 40%,#0403119e 100%);transition:background-color .7s}
 .cs:is([data-light=eclipse],[data-light=shadow]) .cs-vig{background-color:#5e0b5833}
 .cs[data-light=shadow] .cs-effect{
+  background:url("../assets/boss-5.webp") center 32% / auto min(65vh,95vw) no-repeat;
   background:url("../assets/boss-5.webp") center 32% / auto min(65dvh,95vw) no-repeat;
   filter:brightness(.42) drop-shadow(0 0 24px #e06bff);animation:cs-shadow 1.8s ease-out both;
 }
@@ -75,7 +76,7 @@
 .arena.m3d.cine>.hud,.arena.m3d.cine>.panel,.arena.m3d.cine>.banner,.arena.m3d.cine>.combo,
 .arena.m3d.cine .stele,.arena.m3d.cine .plate,.arena.m3d.cine .say,.arena.m3d.cine .ward{display:none!important}
 @media (max-width:600px){
-  :root{--cine-letterbox:clamp(2.65rem,8dvh,4rem)}
+  :root{--cine-letterbox:clamp(2.65rem,8vh,4rem);--cine-letterbox:clamp(2.65rem,8dvh,4rem)}
   .cs-box{width:calc(100% - 1rem)}
   .cs-btns .btn{padding:.5rem .7rem;font-size:.82rem}
 }

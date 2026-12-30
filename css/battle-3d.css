@@ -3,8 +3,9 @@
    Bố cục: canvas 3D TRÀN 100vw×100vh; HUD mảnh nổi phía trên; vùng thao tác là "Floating Glass Dock" nổi ở đáy.
    --dock-h (px) do app.js đặt = chiều cao thực của Dock để Phụ đề / thanh Hộ thể luôn nằm ngay trên Dock. */
 
-.arena.m3d{display:block;position:absolute;inset:0;width:100vw;height:100vh;background:#080B1A;overflow:hidden;--dock-h:0px;--cw:clamp(50px,min(5.3vw,9.6vh),94px)}
-.arena.m3d>.scene{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;min-height:0;background:#080B1A;z-index:0}
+.arena.m3d{display:block;position:fixed;inset:0;width:100%;height:100vh;height:100dvh;background:#080B1A;overflow:hidden;--dock-h:0px;--cw:clamp(50px,min(5.3vw,9.6vh),94px)}
+.arena.m3d>.scene{position:fixed;inset:0;width:100%;height:100%;overflow:hidden;min-height:0;background:#080B1A;z-index:0}
+@media (display-mode:standalone),(display-mode:fullscreen){.arena.m3d{height:100vh;height:100%}}
 .b3d-canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block;z-index:0;outline:0}
 .b3d-load{position:absolute;left:50%;top:40%;translate:-50% -50%;z-index:2;padding:.5rem 1rem;border-radius:2rem;background:rgba(8,10,28,.72);border:1px solid rgba(231,190,98,.5);color:#FFE9A6;font:600 .9rem var(--display);letter-spacing:.04em;animation:b3dpulse 1.4s ease-in-out infinite;pointer-events:none}
 .b3d-load.err{animation:none;color:#FFB4C0;border-color:#F43F5E}
@@ -15,7 +16,7 @@
 
 
 /* ---------- HUD mảnh trên cùng ---------- */
-.arena.m3d>.hud{position:absolute;left:0;right:0;top:0;z-index:6;display:grid;grid-template-columns:auto auto minmax(0,1fr) minmax(11rem,19rem) auto;column-gap:.7rem;align-items:center;padding:.55rem clamp(.6rem,1.5vw,1.5rem);background:none;pointer-events:none}
+.arena.m3d>.hud{position:absolute;left:0;right:0;top:0;z-index:6;display:grid;grid-template-columns:auto auto minmax(0,1fr) minmax(11rem,19rem) auto;column-gap:.7rem;align-items:center;padding:calc(.55rem + env(safe-area-inset-top,0px)) calc(clamp(.6rem,1.5vw,1.5rem) + env(safe-area-inset-right,0px)) .55rem calc(clamp(.6rem,1.5vw,1.5rem) + env(safe-area-inset-left,0px));background:none;pointer-events:none}
 .arena.m3d>.hud>*{pointer-events:auto}
 .arena.m3d>.hud>[data-a=quit]{grid-column:1}
 .arena.m3d .phases{grid-column:2}
@@ -87,8 +88,8 @@
 
 /* ---------- Floating Glass Dock: ô ghép + khay thẻ + nút bấm ---------- */
 /* (Phiên 2.11) KHÔNG còn hộp/khung: chỉ một lớp gradient mờ bám mép đáy, thẻ bài nổi trực tiếp trên sân 3D */
-.arena.m3d>.panel{position:absolute;left:0;right:0;bottom:0;translate:0 0;width:100%;max-height:min(52vh,calc(100% - 6rem));display:flex;flex-direction:column;z-index:7;
-  padding:clamp(1.6rem,5vh,3rem) clamp(.9rem,3vw,3rem) clamp(.5rem,1.6vh,1.1rem);border-radius:0;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;
+.arena.m3d>.panel{position:absolute;left:0;right:0;bottom:0;translate:0 0;width:100%;max-height:min(52vh,calc(100% - 6rem));max-height:min(52dvh,calc(100% - 6rem));display:flex;flex-direction:column;z-index:7;
+  padding:clamp(1.6rem,5vh,3rem) clamp(.9rem,3vw,3rem) calc(clamp(.5rem,1.6vh,1.1rem) + env(safe-area-inset-bottom,0px));border-radius:0;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;
   background:linear-gradient(to top,rgba(4,7,18,.82) 0%,rgba(4,7,18,.35) 55%,transparent 100%);overflow:hidden;
   pointer-events:none;transition:translate .45s cubic-bezier(.3,.8,.3,1),opacity .35s}
 .arena.m3d>.panel>*{pointer-events:auto}
