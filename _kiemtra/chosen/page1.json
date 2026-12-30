@@ -1,0 +1,1203 @@
+{
+  "body": "x\nx²\n+\n=\nx²\n−\n3\nx\n3x²\n−2x\n5\n2x²\nx³\n+\nx²\n?\nx\n+\nx²\n+\n∑\nx³\n−\nπ\nπ\nTrang chủ\n1\n2\n3\n4\nThể chế hóa\nGolem Đá Cổ Ngữ\nMàn 1 ▾\nHọc Trò\n100/100\n0%\nTUYỆT KỸ\nQUY LUẬT ĐÃ TÌM THẤY\n\nViện Trưởng chốt lại quy luật em vừa khám phá và ghi vào Sổ tay Ma pháp.\n\nTRANG 1 · BÍ KÍP CỔ NGỮ MÀN 1\nBiểu thức đại số & tính giá trị\nBiểu thức đại số là biểu thức gồm các số, các chữ (biến) liên kết bởi các phép toán cộng, trừ, nhân, chia, nâng lên lũy thừa.\nMuốn tính giá trị của biểu thức tại x = a, ta thay x bằng a (số âm đặt trong ngoặc) rồi thực hiện các phép tính theo thứ tự.\nGiá trị của biểu thức thay đổi khi giá trị của biến thay đổi.\nTại x = 2: 3x + 5 = 3 · 2 + 5 = 11\nCẩn thận: 2x + 3 không gộp thành 5x: tại x = 4, 2x + 3 = 11 còn 5x = 20. Và 3x tại x = 2 là 3 · 2 = 6, không phải “32”.\nGhi vào sổ và làm bài kiểm tra\nSổ tay Ma pháp: trang 1 vừa được viết\nTrang 1\nmới\nTrang 2\nTrang 3\nTrang 4\nTrang 5\n🏅 Huy hiệu 0/8\nTrang mới\nTRANG 1 · BÍ KÍP CỔ NGỮ MÀN 1\nBiểu thức đại số & tính giá trị\nBiểu thức đại số là biểu thức gồm các số, các chữ (biến) liên kết bởi các phép toán cộng, trừ, nhân, chia, nâng lên lũy thừa.\nMuốn tính giá trị của biểu thức tại x = a, ta thay x bằng a (số âm đặt trong ngoặc) rồi thực hiện các phép tính theo thứ tự.\nGiá trị của biểu thức thay đổi khi giá trị của biến thay đổi.\nTại x = 2: 3x + 5 = 3 · 2 + 5 = 11\nCẩn thận: 2x + 3 không gộp thành 5x: tại x = 4, 2x + 3 = 11 còn 5x = 20. Và 3x tại x = 2 là 3 · 2 = 6, không phải “32”.\nLàm bài kiểm tra",
+  "els": [
+    {
+      "cls": "hud",
+      "tag": "HEADER",
+      "rect": [
+        0,
+        0,
+        1440,
+        61.47
+      ],
+      "txt": "Trang chủ\n1\n2\n3\n4\nThể chế hóa\nGolem Đá Cổ Ngữ\nMàn 1 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "BUTTON",
+      "a": "quit",
+      "rect": [
+        17.27,
+        11.14,
+        161.13,
+        48.77
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "lbl",
+      "tag": "SPAN",
+      "rect": [
+        68.77,
+        22.45,
+        88.59,
+        26.13
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "phases",
+      "tag": "DIV",
+      "rect": [
+        190.58,
+        16.34,
+        230.02,
+        38.34
+      ],
+      "txt": "1\n2\n3\n4\nThể chế hóa",
+      "inner": [
+        195.05,
+        20.81,
+        221.08,
+        29.41
+      ]
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        195.05,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        197.66,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        228.13,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        230.73,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        261.2,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        263.81,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "ph on",
+      "tag": "SPAN",
+      "rect": [
+        294.28,
+        20.81,
+        121.84,
+        29.41
+      ],
+      "txt": "4\nThể chế hóa"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        296.89,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        327.36,
+        26.52,
+        82.67,
+        18
+      ],
+      "txt": "Thể chế hóa"
+    },
+    {
+      "cls": "foe",
+      "tag": "DIV",
+      "rect": [
+        809.41,
+        9.58,
+        330.97,
+        51.89
+      ],
+      "txt": "Golem Đá Cổ Ngữ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        823.47,
+        16.14,
+        302.84,
+        21
+      ],
+      "txt": "Golem Đá Cổ Ngữ"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        823.47,
+        16.14,
+        131.2,
+        21
+      ],
+      "txt": "Golem Đá Cổ Ngữ"
+    },
+    {
+      "cls": "pips",
+      "tag": "SPAN",
+      "rect": [
+        1075.86,
+        17.41,
+        50.45,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1075.86,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1094.13,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1112.39,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp boss",
+      "tag": "DIV",
+      "rect": [
+        823.47,
+        39.75,
+        302.84,
+        12.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        826.47,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        826.47,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        826.47,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hud-r",
+      "tag": "DIV",
+      "rect": [
+        1152.56,
+        11.14,
+        270.17,
+        48.77
+      ],
+      "txt": "Màn 1 ▾"
+    },
+    {
+      "cls": "btn btn-ghost icon-btn",
+      "tag": "BUTTON",
+      "a": "book",
+      "rect": [
+        1152.56,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "demo-pick",
+      "tag": "DETAILS",
+      "rect": [
+        1198.72,
+        11.14,
+        85.55,
+        48.77
+      ],
+      "txt": "Màn 1 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "SUMMARY",
+      "rect": [
+        1198.72,
+        11.14,
+        85.55,
+        48.77
+      ],
+      "txt": "Màn 1 ▾"
+    },
+    {
+      "cls": "demo-stages",
+      "tag": "NAV",
+      "rect": [
+        1135.77,
+        66.86,
+        148.5,
+        272.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "1",
+      "rect": [
+        1148.47,
+        73.95,
+        123.09,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "2",
+      "rect": [
+        1151.53,
+        111.39,
+        116.95,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "3",
+      "rect": [
+        1152.28,
+        148.83,
+        115.45,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "4",
+      "rect": [
+        1146.48,
+        186.27,
+        127.05,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "5",
+      "rect": [
+        1142.86,
+        223.7,
+        134.31,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "wardrobe",
+      "rect": [
+        1171.69,
+        261.14,
+        76.64,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "gv",
+      "rect": [
+        1154.97,
+        298.58,
+        110.08,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "sfx",
+      "rect": [
+        1290.36,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "music",
+      "rect": [
+        1336.52,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "fx",
+      "rect": [
+        1382.67,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "scene",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ\nQUY LUẬT ĐÃ TÌM THẤY"
+    },
+    {
+      "cls": "b25-canvas",
+      "tag": "CANVAS",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-boss",
+      "tag": "DIV",
+      "rect": [
+        863.09,
+        204.5,
+        144.5,
+        233
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ward",
+      "tag": "DIV",
+      "crack": "3",
+      "rect": [
+        855.8,
+        181.19,
+        158.89,
+        256.3
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-hero",
+      "tag": "DIV",
+      "rect": [
+        457.69,
+        265.3,
+        106.8,
+        172.19
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "plate hhud",
+      "tag": "DIV",
+      "rect": [
+        17.27,
+        72.28,
+        299.84,
+        61.2
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "ava",
+      "tag": "DIV",
+      "rect": [
+        22.61,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "CANVAS",
+      "rect": [
+        24.61,
+        79.63,
+        46.52,
+        46.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hbar",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        27.14
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        16
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        82.7,
+        91.31,
+        47.48,
+        13.41
+      ],
+      "txt": "Học Trò"
+    },
+    {
+      "cls": "hn",
+      "tag": "SPAN",
+      "rect": [
+        193.72,
+        89.31,
+        54.47,
+        16
+      ],
+      "txt": "100/100"
+    },
+    {
+      "cls": "hp hero",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        107.05,
+        165.48,
+        9.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ult",
+      "tag": "BUTTON",
+      "rect": [
+        257.77,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": "0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        273.17,
+        96.61,
+        19.7,
+        12.55
+      ],
+      "txt": "0%"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        251.23,
+        123.03,
+        63.58,
+        15.91
+      ],
+      "txt": "TUYỆT KỸ"
+    },
+    {
+      "cls": "stele",
+      "tag": "DIV",
+      "rect": [
+        571.94,
+        72.28,
+        296.13,
+        30.36
+      ],
+      "txt": "QUY LUẬT ĐÃ TÌM THẤY"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        641.39,
+        79.2,
+        157.22,
+        12.53
+      ],
+      "txt": "QUY LUẬT ĐÃ TÌM THẤY"
+    },
+    {
+      "cls": "panel",
+      "tag": "DIV",
+      "rect": [
+        110.3,
+        458.88,
+        1219.39,
+        343.13
+      ],
+      "txt": "Viện Trưởng chốt lại quy luật em vừa khám phá và ghi vào Sổ tay Ma pháp.\n\nTRANG 1 · BÍ KÍP CỔ NGỮ MÀN 1\nBiểu thức đại số & tính giá trị\nBiểu thức"
+    },
+    {
+      "cls": "",
+      "tag": "P",
+      "rect": [
+        127.3,
+        465.88,
+        1173.39,
+        18.22
+      ],
+      "txt": "Viện Trưởng chốt lại quy luật em vừa khám phá và ghi vào Sổ tay Ma pháp."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        465.28,
+        465.88,
+        81.7,
+        18
+      ],
+      "txt": "Viện Trưởng"
+    },
+    {
+      "cls": "host",
+      "tag": "DIV",
+      "rect": [
+        127.3,
+        490.09,
+        1185.39,
+        302.91
+      ],
+      "txt": "TRANG 1 · BÍ KÍP CỔ NGỮ MÀN 1\nBiểu thức đại số & tính giá trị\nBiểu thức đại số là biểu thức gồm các số, các chữ (biến) liên kết bởi các phép toán"
+    },
+    {
+      "cls": "page",
+      "tag": "ARTICLE",
+      "page": "1",
+      "rect": [
+        134.25,
+        497.92,
+        1171.48,
+        243.72
+      ],
+      "txt": "TRANG 1 · BÍ KÍP CỔ NGỮ MÀN 1\nBiểu thức đại số & tính giá trị\nBiểu thức đại số là biểu thức gồm các số, các chữ (biến) liên kết bởi các phép toán"
+    },
+    {
+      "cls": "pgno",
+      "tag": "SMALL",
+      "rect": [
+        153.05,
+        515.09,
+        1133.89,
+        17.95
+      ],
+      "txt": "TRANG 1 · BÍ KÍP CỔ NGỮ MÀN 1"
+    },
+    {
+      "cls": "",
+      "tag": "H3",
+      "rect": [
+        153.05,
+        535.47,
+        1133.89,
+        24.27
+      ],
+      "txt": "Biểu thức đại số & tính giá trị"
+    },
+    {
+      "cls": "",
+      "tag": "UL",
+      "rect": [
+        153.05,
+        566.2,
+        1133.89,
+        82.53
+      ],
+      "txt": "Biểu thức đại số là biểu thức gồm các số, các chữ (biến) liên kết bởi các phép toán cộng, trừ, nhân, chia, nâng lên lũy thừa.\nMuốn tính giá trị c",
+      "inner": [
+        170.84,
+        566.2,
+        1116.09,
+        82.53
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        170.84,
+        566.2,
+        1116.09,
+        24.28
+      ],
+      "txt": "Biểu thức đại số là biểu thức gồm các số, các chữ (biến) liên kết bởi các phép toán cộng, trừ, nhân, chia, nâng lên lũy thừa."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        170.84,
+        568.2,
+        129.69,
+        20
+      ],
+      "txt": "Biểu thức đại số"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        170.84,
+        595.33,
+        1116.09,
+        24.28
+      ],
+      "txt": "Muốn tính giá trị của biểu thức tại x = a, ta thay x bằng a (số âm đặt trong ngoặc) rồi thực hiện các phép tính theo thứ tự."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        251.17,
+        597.33,
+        162.47,
+        20
+      ],
+      "txt": "giá trị của biểu thức"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        510.81,
+        597.33,
+        110.38,
+        20
+      ],
+      "txt": "thay x bằng a"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        170.84,
+        624.45,
+        1116.09,
+        24.28
+      ],
+      "txt": "Giá trị của biểu thức thay đổi khi giá trị của biến thay đổi."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        334.23,
+        626.45,
+        67.17,
+        20
+      ],
+      "txt": "thay đổi"
+    },
+    {
+      "cls": "ex",
+      "tag": "DIV",
+      "rect": [
+        153.05,
+        657.63,
+        1133.89,
+        35.94
+      ],
+      "txt": "Tại x = 2: 3x + 5 = 3 · 2 + 5 = 11"
+    },
+    {
+      "cls": "trap",
+      "tag": "DIV",
+      "rect": [
+        153.05,
+        701.64,
+        1133.89,
+        22.83
+      ],
+      "txt": "Cẩn thận: 2x + 3 không gộp thành 5x: tại x = 4, 2x + 3 = 11 còn 5x = 20. Và 3x tại x = 2 là 3 · 2 = 6, không phải “32”.",
+      "inner": [
+        153.05,
+        702.64,
+        840.31,
+        19
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        153.05,
+        702.64,
+        74.73,
+        19
+      ],
+      "txt": "Cẩn thận:"
+    },
+    {
+      "cls": "row end",
+      "tag": "DIV",
+      "rect": [
+        134.25,
+        759.44,
+        1171.48,
+        33.44
+      ],
+      "txt": "Ghi vào sổ và làm bài kiểm tra"
+    },
+    {
+      "cls": "btn btn-gold",
+      "tag": "BUTTON",
+      "a": "quiz",
+      "rect": [
+        1071.84,
+        759.44,
+        233.89,
+        33.44
+      ],
+      "txt": "Ghi vào sổ và làm bài kiểm tra"
+    },
+    {
+      "cls": "",
+      "tag": "H2",
+      "rect": [
+        83.42,
+        164.83,
+        1273.16,
+        32.39
+      ],
+      "txt": "Sổ tay Ma pháp: trang 1 vừa được viết"
+    },
+    {
+      "cls": "bk-tabs",
+      "tag": "DIV",
+      "rect": [
+        83.42,
+        226.08,
+        1273.16,
+        47.03
+      ],
+      "txt": "Trang 1\nmới\nTrang 2\nTrang 3\nTrang 4\nTrang 5\n🏅 Huy hiệu 0/8"
+    },
+    {
+      "cls": "bk-pane",
+      "tag": "DIV",
+      "p": "1",
+      "rect": [
+        83.42,
+        288.78,
+        1273.16,
+        281.5
+      ],
+      "txt": "Trang mới\nTRANG 1 · BÍ KÍP CỔ NGỮ MÀN 1\nBiểu thức đại số & tính giá trị\nBiểu thức đại số là biểu thức gồm các số, các chữ (biến) liên kết bởi các"
+    },
+    {
+      "cls": "page fresh",
+      "tag": "ARTICLE",
+      "page": "1",
+      "rect": [
+        83.42,
+        288.78,
+        1273.16,
+        281.5
+      ],
+      "txt": "Trang mới\nTRANG 1 · BÍ KÍP CỔ NGỮ MÀN 1\nBiểu thức đại số & tính giá trị\nBiểu thức đại số là biểu thức gồm các số, các chữ (biến) liên kết bởi các"
+    },
+    {
+      "cls": "ribbon",
+      "tag": "SPAN",
+      "rect": [
+        1247.14,
+        276.72,
+        96.25,
+        22.16
+      ],
+      "txt": "Trang mới"
+    },
+    {
+      "cls": "pgno",
+      "tag": "SMALL",
+      "rect": [
+        110.55,
+        310.67,
+        1218.91,
+        19.97
+      ],
+      "txt": "TRANG 1 · BÍ KÍP CỔ NGỮ MÀN 1"
+    },
+    {
+      "cls": "",
+      "tag": "H3",
+      "rect": [
+        110.55,
+        333.25,
+        1218.91,
+        32
+      ],
+      "txt": "Biểu thức đại số & tính giá trị"
+    },
+    {
+      "cls": "",
+      "tag": "UL",
+      "rect": [
+        110.55,
+        372.2,
+        1218.91,
+        94.63
+      ],
+      "txt": "Biểu thức đại số là biểu thức gồm các số, các chữ (biến) liên kết bởi các phép toán cộng, trừ, nhân, chia, nâng lên lũy thừa.\nMuốn tính giá trị c",
+      "inner": [
+        129.7,
+        372.2,
+        1199.75,
+        94.63
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        129.7,
+        372.2,
+        1199.75,
+        28.06
+      ],
+      "txt": "Biểu thức đại số là biểu thức gồm các số, các chữ (biến) liên kết bởi các phép toán cộng, trừ, nhân, chia, nâng lên lũy thừa."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        129.7,
+        374.2,
+        145.16,
+        23
+      ],
+      "txt": "Biểu thức đại số"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        129.7,
+        405.48,
+        1199.75,
+        28.06
+      ],
+      "txt": "Muốn tính giá trị của biểu thức tại x = a, ta thay x bằng a (số âm đặt trong ngoặc) rồi thực hiện các phép tính theo thứ tự."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        219.61,
+        407.48,
+        181.84,
+        23
+      ],
+      "txt": "giá trị của biểu thức"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        510.22,
+        407.48,
+        123.53,
+        23
+      ],
+      "txt": "thay x bằng a"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        129.7,
+        438.77,
+        1199.75,
+        28.06
+      ],
+      "txt": "Giá trị của biểu thức thay đổi khi giá trị của biến thay đổi."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        312.58,
+        440.77,
+        75.19,
+        23
+      ],
+      "txt": "thay đổi"
+    },
+    {
+      "cls": "ex",
+      "tag": "DIV",
+      "rect": [
+        110.55,
+        476.41,
+        1218.91,
+        37.91
+      ],
+      "txt": "Tại x = 2: 3x + 5 = 3 · 2 + 5 = 11"
+    },
+    {
+      "cls": "trap",
+      "tag": "DIV",
+      "rect": [
+        110.55,
+        523.02,
+        1218.91,
+        25.38
+      ],
+      "txt": "Cẩn thận: 2x + 3 không gộp thành 5x: tại x = 4, 2x + 3 = 11 còn 5x = 20. Và 3x tại x = 2 là 3 · 2 = 6, không phải “32”.",
+      "inner": [
+        110.55,
+        525.02,
+        904.39,
+        20
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        110.55,
+        525.02,
+        80.44,
+        20
+      ],
+      "txt": "Cẩn thận:"
+    }
+  ],
+  "core": {
+    "x": 1050.779382127029,
+    "y": 238.1729022760419,
+    "t": "x = −6"
+  },
+  "crystal": {
+    "x": 918.5738791601655,
+    "y": 326.04274172642926
+  },
+  "stage": 1,
+  "phase": 4,
+  "correct": 1,
+  "round": {
+    "type": "forge",
+    "seeded": true,
+    "poly": [
+      -6,
+      2
+    ],
+    "turns": [
+      -6,
+      -2,
+      -4
+    ],
+    "fixed": true,
+    "fixedOpts": [
+      24,
+      -6,
+      -18,
+      6
+    ],
+    "fixedChoices": [
+      {
+        "v": 24,
+        "code": "ERR_COMBINE_UNLIKE"
+      },
+      {
+        "v": -6,
+        "code": "ERR_SIGN_FLIP"
+      },
+      {
+        "v": -18,
+        "code": null,
+        "ok": true
+      },
+      {
+        "v": 6,
+        "code": "ERR_SIGN_FLIP"
+      }
+    ],
+    "hand": [
+      {
+        "v": 1
+      },
+      {
+        "v": 3
+      },
+      {
+        "v": -6
+      },
+      {
+        "x": 1
+      },
+      {
+        "v": 2
+      },
+      {
+        "v": 6
+      }
+    ],
+    "say": "Khiên Golem bằng 2 lần x rồi bớt 6.",
+    "hint": "Nhân x với hệ số, rồi cộng hằng số. “Bớt” tương ứng với hằng số âm."
+  }
+}

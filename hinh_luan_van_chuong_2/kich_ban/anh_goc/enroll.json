@@ -1,0 +1,319 @@
+{
+  "els": [
+    {
+      "cls": "title25",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "b25-canvas",
+      "tag": "CANVAS",
+      "rect": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "title-shade",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "opening-step opening-setup",
+      "tag": "DIV",
+      "step": "enroll",
+      "rect": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "txt": "Màu trang phục\n\nXanh Hoàng Gia — Nguyên bản\n\nGhi Danh Học Viện\nTên / Mã học sinh\nLớp\n\n‹ Đổi nhân vật\nBẮT ĐẦU HÀNH TRÌNH ›"
+    },
+    {
+      "cls": "opening-glass enrollment",
+      "tag": "SECTION",
+      "rect": [
+        296.75,
+        155.7,
+        1006.48,
+        588.59
+      ],
+      "txt": "Màu trang phục\n\nXanh Hoàng Gia — Nguyên bản\n\nGhi Danh Học Viện\nTên / Mã học sinh\nLớp\n\n‹ Đổi nhân vật\nBẮT ĐẦU HÀNH TRÌNH ›"
+    },
+    {
+      "cls": "enroll-preview",
+      "tag": "DIV",
+      "rect": [
+        334.34,
+        193.3,
+        442.77,
+        513.41
+      ],
+      "txt": "Màu trang phục\n\nXanh Hoàng Gia — Nguyên bản"
+    },
+    {
+      "cls": "enroll-art",
+      "tag": "DIV",
+      "rect": [
+        335.34,
+        194.3,
+        440.77,
+        387
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "enroll-hero",
+      "tag": "CANVAS",
+      "rect": [
+        359.81,
+        213.5,
+        307.13,
+        359.56
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "enroll-lumi",
+      "tag": "IMG",
+      "rect": [
+        653.22,
+        328.56,
+        98.42,
+        129.44
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "enroll-palettes",
+      "tag": "FIELDSET",
+      "rect": [
+        335.34,
+        581.3,
+        440.77,
+        124.41
+      ],
+      "txt": "Màu trang phục\n\nXanh Hoàng Gia — Nguyên bản"
+    },
+    {
+      "cls": "",
+      "tag": "LEGEND",
+      "rect": [
+        488.56,
+        581.3,
+        134.31,
+        22.5
+      ],
+      "txt": "Màu trang phục"
+    },
+    {
+      "cls": "palette-swatches",
+      "tag": "DIV",
+      "rect": [
+        345.41,
+        606.53,
+        420.64,
+        60.38
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "palette-swatch",
+      "tag": "BUTTON",
+      "palette": "royal",
+      "rect": [
+        438.28,
+        616.59,
+        40.25,
+        40.25
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "palette-swatch",
+      "tag": "BUTTON",
+      "palette": "jade",
+      "rect": [
+        486.94,
+        616.59,
+        40.25,
+        40.25
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "palette-swatch",
+      "tag": "BUTTON",
+      "palette": "nebula",
+      "rect": [
+        535.59,
+        616.59,
+        40.25,
+        40.25
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "palette-swatch",
+      "tag": "BUTTON",
+      "palette": "blossom",
+      "rect": [
+        584.25,
+        616.59,
+        40.25,
+        40.25
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "palette-swatch",
+      "tag": "BUTTON",
+      "palette": "sunset",
+      "rect": [
+        632.91,
+        616.59,
+        40.25,
+        40.25
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "palette-name",
+      "tag": "P",
+      "rect": [
+        345.41,
+        666.91,
+        420.64,
+        21.42
+      ],
+      "txt": "Xanh Hoàng Gia — Nguyên bản"
+    },
+    {
+      "cls": "enroll-form",
+      "tag": "FORM",
+      "rect": [
+        822.86,
+        256.78,
+        442.78,
+        386.42
+      ],
+      "txt": "Ghi Danh Học Viện\nTên / Mã học sinh\nLớp\n\n‹ Đổi nhân vật\nBẮT ĐẦU HÀNH TRÌNH ›"
+    },
+    {
+      "cls": "",
+      "tag": "H2",
+      "rect": [
+        822.86,
+        256.78,
+        442.78,
+        71.03
+      ],
+      "txt": "Ghi Danh Học Viện"
+    },
+    {
+      "cls": "fld",
+      "tag": "LABEL",
+      "rect": [
+        822.86,
+        353.42,
+        442.78,
+        81.78
+      ],
+      "txt": "Tên / Mã học sinh"
+    },
+    {
+      "cls": "",
+      "tag": "INPUT",
+      "rect": [
+        822.86,
+        383.97,
+        442.78,
+        51.23
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fld",
+      "tag": "LABEL",
+      "rect": [
+        822.86,
+        452.58,
+        442.78,
+        81.78
+      ],
+      "txt": "Lớp"
+    },
+    {
+      "cls": "",
+      "tag": "INPUT",
+      "rect": [
+        822.86,
+        483.13,
+        442.78,
+        51.23
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "enroll-error",
+      "tag": "P",
+      "rect": [
+        822.86,
+        551.73,
+        442.78,
+        21.95
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "enroll-actions",
+      "tag": "DIV",
+      "rect": [
+        822.86,
+        591.06,
+        442.78,
+        52.14
+      ],
+      "txt": "‹ Đổi nhân vật\nBẮT ĐẦU HÀNH TRÌNH ›"
+    },
+    {
+      "cls": "opening-back",
+      "tag": "BUTTON",
+      "a": "back",
+      "rect": [
+        822.86,
+        600.11,
+        113.11,
+        34.03
+      ],
+      "txt": "‹ Đổi nhân vật"
+    },
+    {
+      "cls": "btn btn-gold opening-primary",
+      "tag": "BUTTON",
+      "rect": [
+        945.11,
+        591.06,
+        320.53,
+        52.14
+      ],
+      "txt": "BẮT ĐẦU HÀNH TRÌNH ›"
+    }
+  ]
+}

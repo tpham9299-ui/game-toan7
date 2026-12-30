@@ -1,0 +1,995 @@
+{
+  "els": [
+    {
+      "cls": "hud",
+      "tag": "HEADER",
+      "rect": [
+        0,
+        0,
+        1600,
+        83.34
+      ],
+      "txt": "Trang chủ\n1\n2\n3\nHợp thức hóa\n4\nThủ Lĩnh Lò Luyện Giả Kim\nMàn 5 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "BUTTON",
+      "a": "quit",
+      "rect": [
+        24.14,
+        14.5,
+        222.59,
+        67.63
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "lbl",
+      "tag": "SPAN",
+      "rect": [
+        95.16,
+        30.19,
+        122.81,
+        36.23
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "phases",
+      "tag": "DIV",
+      "rect": [
+        263.64,
+        22.08,
+        328.94,
+        52.45
+      ],
+      "txt": "1\n2\n3\nHợp thức hóa\n4",
+      "inner": [
+        269.47,
+        27.91,
+        317.28,
+        40.8
+      ]
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        269.47,
+        27.91,
+        42.23,
+        40.8
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        273.08,
+        30.8,
+        35.02,
+        35.02
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        315.31,
+        27.91,
+        42.23,
+        40.8
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        318.92,
+        30.8,
+        35.02,
+        35.02
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "ph on",
+      "tag": "SPAN",
+      "rect": [
+        361.16,
+        27.91,
+        179.75,
+        40.8
+      ],
+      "txt": "3\nHợp thức hóa"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        364.77,
+        30.8,
+        35.02,
+        35.02
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        407.02,
+        36.3,
+        125.44,
+        24
+      ],
+      "txt": "Hợp thức hóa"
+    },
+    {
+      "cls": "ph ",
+      "tag": "SPAN",
+      "rect": [
+        544.52,
+        27.91,
+        42.23,
+        40.8
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        548.13,
+        30.8,
+        35.02,
+        35.02
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "foe",
+      "tag": "DIV",
+      "rect": [
+        720.95,
+        13.28,
+        458.95,
+        70.06
+      ],
+      "txt": "Thủ Lĩnh Lò Luyện Giả Kim"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        740.06,
+        22,
+        420.73,
+        28
+      ],
+      "txt": "Thủ Lĩnh Lò Luyện Giả Kim"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        740.06,
+        22,
+        286.19,
+        28
+      ],
+      "txt": "Thủ Lĩnh Lò Luyện Giả Kim"
+    },
+    {
+      "cls": "pips",
+      "tag": "SPAN",
+      "rect": [
+        1065.45,
+        23,
+        95.34,
+        26
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1065.45,
+        23,
+        19.31,
+        26
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1090.8,
+        23,
+        19.31,
+        26
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1116.14,
+        23,
+        19.31,
+        26
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1141.48,
+        23,
+        19.31,
+        26
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp boss",
+      "tag": "DIV",
+      "rect": [
+        740.06,
+        53.61,
+        420.73,
+        17.88
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        743.69,
+        57.23,
+        413.48,
+        10.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        743.69,
+        57.23,
+        413.48,
+        10.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        743.69,
+        57.23,
+        413.48,
+        10.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hud-r",
+      "tag": "DIV",
+      "rect": [
+        1196.81,
+        14.5,
+        379.05,
+        67.63
+      ],
+      "txt": "Màn 5 ▾"
+    },
+    {
+      "cls": "btn btn-ghost icon-btn",
+      "tag": "BUTTON",
+      "a": "book",
+      "rect": [
+        1196.81,
+        14.5,
+        55.55,
+        67.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "demo-pick",
+      "tag": "DETAILS",
+      "rect": [
+        1260.81,
+        14.5,
+        123.05,
+        67.63
+      ],
+      "txt": "Màn 5 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "SUMMARY",
+      "rect": [
+        1260.81,
+        14.5,
+        123.05,
+        67.63
+      ],
+      "txt": "Màn 5 ▾"
+    },
+    {
+      "cls": "demo-stages",
+      "tag": "NAV",
+      "rect": [
+        1178.63,
+        91.78,
+        205.23,
+        377.53
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "1",
+      "rect": [
+        1195.86,
+        101.23,
+        170.75,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "2",
+      "rect": [
+        1200.11,
+        153.16,
+        162.25,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "3",
+      "rect": [
+        1201.16,
+        205.08,
+        160.16,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "4",
+      "rect": [
+        1193.13,
+        257,
+        176.23,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "5",
+      "rect": [
+        1188.08,
+        308.92,
+        186.33,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "wardrobe",
+      "rect": [
+        1228.09,
+        360.84,
+        106.28,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "gv",
+      "rect": [
+        1204.89,
+        412.77,
+        152.69,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "sfx",
+      "rect": [
+        1392.31,
+        14.5,
+        55.55,
+        67.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "music",
+      "rect": [
+        1456.31,
+        14.5,
+        55.55,
+        67.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "fx",
+      "rect": [
+        1520.31,
+        14.5,
+        55.55,
+        67.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "scene",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ\nTHỦ LĨNH LÒ LUYỆN GIẢ KIM TUYÊN BỐ\n“Nhân (x + 2)(x + 3) chỉ cần lấy đầu nhân đầu, cuối nhân cuối là được x2 + 6.”"
+    },
+    {
+      "cls": "b25-canvas",
+      "tag": "CANVAS",
+      "rect": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-boss",
+      "tag": "DIV",
+      "rect": [
+        1020.89,
+        328,
+        214.89,
+        346.59
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ward",
+      "tag": "DIV",
+      "crack": "3",
+      "rect": [
+        1010.19,
+        293.39,
+        236.39,
+        381.3
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-hero",
+      "tag": "DIV",
+      "rect": [
+        406.09,
+        414.19,
+        161.5,
+        260.39
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "plate hhud",
+      "tag": "DIV",
+      "rect": [
+        18.3,
+        97.89,
+        415.02,
+        84.11
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "ava",
+      "tag": "DIV",
+      "rect": [
+        25.33,
+        104.92,
+        70.05,
+        70.05
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "CANVAS",
+      "rect": [
+        27.33,
+        106.92,
+        66.05,
+        66.05
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hbar",
+      "tag": "DIV",
+      "rect": [
+        108.66,
+        121.22,
+        229.47,
+        37.44
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        108.66,
+        121.22,
+        229.47,
+        22
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        108.66,
+        123.22,
+        65.83,
+        18.59
+      ],
+      "txt": "Học Trò"
+    },
+    {
+      "cls": "hn",
+      "tag": "SPAN",
+      "rect": [
+        262.59,
+        121.22,
+        75.53,
+        22
+      ],
+      "txt": "100/100"
+    },
+    {
+      "cls": "hp hero",
+      "tag": "DIV",
+      "rect": [
+        108.66,
+        145.63,
+        229.47,
+        13.03
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        112.28,
+        149.25,
+        222.22,
+        5.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        112.28,
+        149.25,
+        222.22,
+        5.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        112.28,
+        149.25,
+        222.22,
+        5.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ult",
+      "tag": "BUTTON",
+      "rect": [
+        351.41,
+        104.92,
+        70.05,
+        70.05
+      ],
+      "txt": "0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        372.77,
+        131.25,
+        27.33,
+        17.39
+      ],
+      "txt": "0%"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        342.75,
+        168.64,
+        87.34,
+        21.3
+      ],
+      "txt": "TUYỆT KỸ"
+    },
+    {
+      "cls": "stele",
+      "tag": "DIV",
+      "rect": [
+        441.31,
+        97.89,
+        841.8,
+        116.84
+      ],
+      "txt": "THỦ LĨNH LÒ LUYỆN GIẢ KIM TUYÊN BỐ\n“Nhân (x + 2)(x + 3) chỉ cần lấy đầu nhân đầu, cuối nhân cuối là được x2 + 6.”"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        684.58,
+        107.09,
+        355.25,
+        17.39
+      ],
+      "txt": "THỦ LĨNH LÒ LUYỆN GIẢ KIM TUYÊN BỐ"
+    },
+    {
+      "cls": "pb",
+      "tag": "DIV",
+      "rect": [
+        483.38,
+        128.09,
+        757.67,
+        75.5
+      ],
+      "txt": "“Nhân (x + 2)(x + 3) chỉ cần lấy đầu nhân đầu, cuối nhân cuối là được x2 + 6.”",
+      "inner": [
+        494.06,
+        128.09,
+        736.28,
+        74.75
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        1005.52,
+        168.8,
+        12.45,
+        22
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "panel",
+      "tag": "DIV",
+      "rect": [
+        205.94,
+        692,
+        1188.11,
+        197.45
+      ],
+      "txt": "Kiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng.\n\nSai, vì bỏ sót hai tích chéo 3x và 2x; kết quả đúng là x2 + 5x + 6.\nĐúng, vì chỉ c"
+    },
+    {
+      "cls": "",
+      "tag": "P",
+      "rect": [
+        228.05,
+        700.91,
+        1128.06,
+        24.05
+      ],
+      "txt": "Kiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        526.36,
+        700.91,
+        262.75,
+        23
+      ],
+      "txt": "Kiểm tra lập luận của Thủ lĩnh"
+    },
+    {
+      "cls": "host",
+      "tag": "DIV",
+      "rect": [
+        228.05,
+        732.86,
+        1143.89,
+        145.05
+      ],
+      "txt": "Sai, vì bỏ sót hai tích chéo 3x và 2x; kết quả đúng là x2 + 5x + 6.\nĐúng, vì chỉ cần nhân các hạng tử cùng bậc ở hai ngoặc với nhau.\nSai, vì còn "
+    },
+    {
+      "cls": "stmts reasoning",
+      "tag": "DIV",
+      "rect": [
+        237.7,
+        743.72,
+        1124.58,
+        131.56
+      ],
+      "txt": "Sai, vì bỏ sót hai tích chéo 3x và 2x; kết quả đúng là x2 + 5x + 6.\nĐúng, vì chỉ cần nhân các hạng tử cùng bậc ở hai ngoặc với nhau.\nSai, vì còn "
+    },
+    {
+      "cls": "stmt",
+      "tag": "BUTTON",
+      "i": "1",
+      "rect": [
+        237.7,
+        743.72,
+        364.39,
+        131.56
+      ],
+      "txt": "Sai, vì bỏ sót hai tích chéo 3x và 2x; kết quả đúng là x2 + 5x + 6."
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        570.41,
+        791.94,
+        10.06,
+        19
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "stmt",
+      "tag": "BUTTON",
+      "i": "0",
+      "rect": [
+        617.78,
+        743.72,
+        364.41,
+        131.56
+      ],
+      "txt": "Đúng, vì chỉ cần nhân các hạng tử cùng bậc ở hai ngoặc với nhau."
+    },
+    {
+      "cls": "stmt",
+      "tag": "BUTTON",
+      "i": "2",
+      "rect": [
+        997.88,
+        743.72,
+        364.39,
+        131.56
+      ],
+      "txt": "Sai, vì còn thiếu x·3 = 3x, nên kết quả là x2 + 3x + 6."
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        1201.86,
+        808.84,
+        10.06,
+        19
+      ],
+      "txt": "2"
+    }
+  ],
+  "stage": 5,
+  "phase": 3,
+  "correct": 1,
+  "round": {
+    "type": "area",
+    "pb": {
+      "op": "×",
+      "A": [
+        0,
+        2
+      ],
+      "B": [
+        7,
+        3
+      ]
+    },
+    "cells": [
+      {
+        "pb": {
+          "op": "×",
+          "A": [
+            0,
+            2
+          ],
+          "B": [
+            0,
+            3
+          ]
+        },
+        "answer": [
+          0,
+          0,
+          6
+        ],
+        "options": [
+          {
+            "v": [
+              0,
+              0,
+              6
+            ],
+            "code": null,
+            "ok": true
+          },
+          {
+            "v": [
+              0,
+              0,
+              -6
+            ],
+            "code": "ERR_SIGN_FLIP"
+          },
+          {
+            "v": [
+              0,
+              0,
+              5
+            ],
+            "code": null
+          },
+          {
+            "v": [
+              0,
+              6
+            ],
+            "code": null
+          }
+        ]
+      },
+      {
+        "pb": {
+          "op": "×",
+          "A": [
+            0,
+            2
+          ],
+          "B": [
+            7
+          ]
+        },
+        "answer": [
+          0,
+          14
+        ],
+        "options": [
+          {
+            "v": [
+              0,
+              0,
+              14
+            ],
+            "code": null
+          },
+          {
+            "v": [
+              0,
+              9
+            ],
+            "code": null
+          },
+          {
+            "v": [
+              0,
+              14
+            ],
+            "code": null,
+            "ok": true
+          },
+          {
+            "v": [
+              0,
+              -14
+            ],
+            "code": "ERR_SIGN_FLIP"
+          }
+        ]
+      }
+    ],
+    "options": [
+      {
+        "v": [
+          0,
+          0,
+          6
+        ],
+        "code": "ERR_MISSING_CROSS_TERM"
+      },
+      {
+        "v": [
+          0,
+          14,
+          -6
+        ],
+        "code": "ERR_SIGN_FLIP"
+      },
+      {
+        "v": [
+          0,
+          14,
+          6
+        ],
+        "code": null,
+        "ok": true
+      },
+      {
+        "v": [
+          0,
+          14
+        ],
+        "code": "ERR_MISSING_CROSS_TERM"
+      }
+    ],
+    "finals": [
+      "6x²",
+      "-6x² + 14x",
+      "6x² + 14x",
+      "14x"
+    ],
+    "hint": "Nhân hai hạng tử ở đầu hàng và đầu cột để tìm diện tích ô. Cộng đủ các ô rồi thu gọn."
+  }
+}

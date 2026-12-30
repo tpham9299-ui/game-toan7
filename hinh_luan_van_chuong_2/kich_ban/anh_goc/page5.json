@@ -1,0 +1,1498 @@
+{
+  "els": [
+    {
+      "cls": "hud",
+      "tag": "HEADER",
+      "rect": [
+        0,
+        0,
+        1600,
+        83.34
+      ],
+      "txt": "Trang chủ\n1\n2\n3\n4\nThể chế hóa\nThủ Lĩnh Lò Luyện Giả Kim\nMàn 5 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "BUTTON",
+      "a": "quit",
+      "rect": [
+        24.14,
+        14.5,
+        222.59,
+        67.63
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "lbl",
+      "tag": "SPAN",
+      "rect": [
+        95.16,
+        30.19,
+        122.81,
+        36.23
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "phases",
+      "tag": "DIV",
+      "rect": [
+        263.64,
+        22.08,
+        318.19,
+        52.45
+      ],
+      "txt": "1\n2\n3\n4\nThể chế hóa",
+      "inner": [
+        269.47,
+        27.91,
+        306.53,
+        40.8
+      ]
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        269.47,
+        27.91,
+        42.23,
+        40.8
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        273.08,
+        30.8,
+        35.02,
+        35.02
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        315.31,
+        27.91,
+        42.23,
+        40.8
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        318.92,
+        30.8,
+        35.02,
+        35.02
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        361.16,
+        27.91,
+        42.23,
+        40.8
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        364.77,
+        30.8,
+        35.02,
+        35.02
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "ph on",
+      "tag": "SPAN",
+      "rect": [
+        407,
+        27.91,
+        169,
+        40.8
+      ],
+      "txt": "4\nThể chế hóa"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        410.61,
+        30.8,
+        35.02,
+        35.02
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        452.86,
+        36.3,
+        114.69,
+        24
+      ],
+      "txt": "Thể chế hóa"
+    },
+    {
+      "cls": "foe",
+      "tag": "DIV",
+      "rect": [
+        720.95,
+        13.28,
+        458.95,
+        70.06
+      ],
+      "txt": "Thủ Lĩnh Lò Luyện Giả Kim"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        740.06,
+        22,
+        420.73,
+        28
+      ],
+      "txt": "Thủ Lĩnh Lò Luyện Giả Kim"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        740.06,
+        22,
+        286.19,
+        28
+      ],
+      "txt": "Thủ Lĩnh Lò Luyện Giả Kim"
+    },
+    {
+      "cls": "pips",
+      "tag": "SPAN",
+      "rect": [
+        1065.45,
+        23,
+        95.34,
+        26
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1065.45,
+        23,
+        19.31,
+        26
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1090.8,
+        23,
+        19.31,
+        26
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1116.14,
+        23,
+        19.31,
+        26
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1141.48,
+        23,
+        19.31,
+        26
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp boss",
+      "tag": "DIV",
+      "rect": [
+        740.06,
+        53.61,
+        420.73,
+        17.88
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        743.69,
+        57.23,
+        413.48,
+        10.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        743.69,
+        57.23,
+        413.48,
+        10.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        743.69,
+        57.23,
+        413.48,
+        10.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hud-r",
+      "tag": "DIV",
+      "rect": [
+        1196.81,
+        14.5,
+        379.05,
+        67.63
+      ],
+      "txt": "Màn 5 ▾"
+    },
+    {
+      "cls": "btn btn-ghost icon-btn",
+      "tag": "BUTTON",
+      "a": "book",
+      "rect": [
+        1196.81,
+        14.5,
+        55.55,
+        67.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "demo-pick",
+      "tag": "DETAILS",
+      "rect": [
+        1260.81,
+        14.5,
+        123.05,
+        67.63
+      ],
+      "txt": "Màn 5 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "SUMMARY",
+      "rect": [
+        1260.81,
+        14.5,
+        123.05,
+        67.63
+      ],
+      "txt": "Màn 5 ▾"
+    },
+    {
+      "cls": "demo-stages",
+      "tag": "NAV",
+      "rect": [
+        1178.63,
+        91.78,
+        205.23,
+        377.53
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "1",
+      "rect": [
+        1195.86,
+        101.23,
+        170.75,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "2",
+      "rect": [
+        1200.11,
+        153.16,
+        162.25,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "3",
+      "rect": [
+        1201.16,
+        205.08,
+        160.16,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "4",
+      "rect": [
+        1193.13,
+        257,
+        176.23,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "5",
+      "rect": [
+        1188.08,
+        308.92,
+        186.33,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "wardrobe",
+      "rect": [
+        1228.09,
+        360.84,
+        106.28,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "gv",
+      "rect": [
+        1204.89,
+        412.77,
+        152.69,
+        47.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "sfx",
+      "rect": [
+        1392.31,
+        14.5,
+        55.55,
+        67.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "music",
+      "rect": [
+        1456.31,
+        14.5,
+        55.55,
+        67.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "fx",
+      "rect": [
+        1520.31,
+        14.5,
+        55.55,
+        67.63
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "scene",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ\nQUY LUẬT ĐÃ TÌM THẤY"
+    },
+    {
+      "cls": "b25-canvas",
+      "tag": "CANVAS",
+      "rect": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-boss",
+      "tag": "DIV",
+      "rect": [
+        950.59,
+        263.5,
+        148.19,
+        239.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ward",
+      "tag": "DIV",
+      "crack": "3",
+      "rect": [
+        943.19,
+        239.59,
+        163.09,
+        263
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-hero",
+      "tag": "DIV",
+      "rect": [
+        526.5,
+        322.89,
+        111.39,
+        179.59
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "plate hhud",
+      "tag": "DIV",
+      "rect": [
+        18.3,
+        97.89,
+        415.02,
+        84.11
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "ava",
+      "tag": "DIV",
+      "rect": [
+        25.33,
+        104.92,
+        70.05,
+        70.05
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "CANVAS",
+      "rect": [
+        27.33,
+        106.92,
+        66.05,
+        66.05
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hbar",
+      "tag": "DIV",
+      "rect": [
+        108.66,
+        121.22,
+        229.47,
+        37.44
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        108.66,
+        121.22,
+        229.47,
+        22
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        108.66,
+        123.22,
+        65.83,
+        18.59
+      ],
+      "txt": "Học Trò"
+    },
+    {
+      "cls": "hn",
+      "tag": "SPAN",
+      "rect": [
+        262.59,
+        121.22,
+        75.53,
+        22
+      ],
+      "txt": "100/100"
+    },
+    {
+      "cls": "hp hero",
+      "tag": "DIV",
+      "rect": [
+        108.66,
+        145.63,
+        229.47,
+        13.03
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        112.28,
+        149.25,
+        222.22,
+        5.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        112.28,
+        149.25,
+        222.22,
+        5.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        112.28,
+        149.25,
+        222.22,
+        5.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ult",
+      "tag": "BUTTON",
+      "rect": [
+        351.41,
+        104.92,
+        70.05,
+        70.05
+      ],
+      "txt": "0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        372.77,
+        131.25,
+        27.33,
+        17.39
+      ],
+      "txt": "0%"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        342.75,
+        168.64,
+        87.34,
+        21.3
+      ],
+      "txt": "TUYỆT KỸ"
+    },
+    {
+      "cls": "stele",
+      "tag": "DIV",
+      "rect": [
+        594.67,
+        97.89,
+        410.64,
+        41.34
+      ],
+      "txt": "QUY LUẬT ĐÃ TÌM THẤY"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        690.98,
+        107.09,
+        218,
+        17.39
+      ],
+      "txt": "QUY LUẬT ĐÃ TÌM THẤY"
+    },
+    {
+      "cls": "panel",
+      "tag": "DIV",
+      "rect": [
+        205.94,
+        519.67,
+        1188.11,
+        369.78
+      ],
+      "txt": "Viện Trưởng chốt lại quy luật em vừa khám phá và ghi vào Sổ tay Ma pháp.\n\nTRANG 5 · BÍ KÍP CỔ NGỮ MÀN 5\nNhân, chia đa thức một biến\nNhân đơn thức"
+    },
+    {
+      "cls": "",
+      "tag": "P",
+      "rect": [
+        228.05,
+        528.58,
+        1128.06,
+        24.05
+      ],
+      "txt": "Viện Trưởng chốt lại quy luật em vừa khám phá và ghi vào Sổ tay Ma pháp."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        463.78,
+        528.58,
+        107.84,
+        23
+      ],
+      "txt": "Viện Trưởng"
+    },
+    {
+      "cls": "host b25-scroll",
+      "tag": "DIV",
+      "rect": [
+        228.05,
+        560.53,
+        1143.89,
+        317.38
+      ],
+      "txt": "TRANG 5 · BÍ KÍP CỔ NGỮ MÀN 5\nNhân, chia đa thức một biến\nNhân đơn thức: nhân hệ số với hệ số, cộng số mũ của biến.\nNhân hai đa thức: nhân từng h"
+    },
+    {
+      "cls": "page",
+      "tag": "ARTICLE",
+      "page": "5",
+      "rect": [
+        237.7,
+        481.39,
+        1124.58,
+        344.22
+      ],
+      "txt": "TRANG 5 · BÍ KÍP CỔ NGỮ MÀN 5\nNhân, chia đa thức một biến\nNhân đơn thức: nhân hệ số với hệ số, cộng số mũ của biến.\nNhân hai đa thức: nhân từng h"
+    },
+    {
+      "cls": "pgno",
+      "tag": "SMALL",
+      "rect": [
+        256.23,
+        498.33,
+        1087.52,
+        17.69
+      ],
+      "txt": "TRANG 5 · BÍ KÍP CỔ NGỮ MÀN 5"
+    },
+    {
+      "cls": "",
+      "tag": "H3",
+      "rect": [
+        256.23,
+        518.41,
+        1087.52,
+        23.91
+      ],
+      "txt": "Nhân, chia đa thức một biến"
+    },
+    {
+      "cls": "",
+      "tag": "UL",
+      "rect": [
+        256.23,
+        548.69,
+        1087.52,
+        162.56
+      ],
+      "txt": "Nhân đơn thức: nhân hệ số với hệ số, cộng số mũ của biến.\nNhân hai đa thức: nhân từng hạng tử của đa thức này với từng hạng tử của đa thức kia rồ",
+      "inner": [
+        273.77,
+        548.69,
+        1069.98,
+        162.56
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        273.77,
+        548.69,
+        1069.98,
+        23.91
+      ],
+      "txt": "Nhân đơn thức: nhân hệ số với hệ số, cộng số mũ của biến."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        558.94,
+        549.69,
+        90.7,
+        20
+      ],
+      "txt": "cộng số mũ"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        273.77,
+        577.38,
+        1069.98,
+        47.81
+      ],
+      "txt": "Nhân hai đa thức: nhân từng hạng tử của đa thức này với từng hạng tử của đa thức kia rồi cộng các tích (bảng ô diện tích giúp không sót tích chéo"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        454.97,
+        578.38,
+        100.61,
+        20
+      ],
+      "txt": "từng hạng tử"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        715.48,
+        578.38,
+        100.61,
+        20
+      ],
+      "txt": "từng hạng tử"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        273.77,
+        629.97,
+        1069.98,
+        23.91
+      ],
+      "txt": "Chia đơn thức: chia hệ số, trừ số mũ của biến. Chia đa thức cho đơn thức: chia từng hạng tử rồi cộng các thương."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        477.8,
+        630.97,
+        73.66,
+        20
+      ],
+      "txt": "trừ số mũ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        880.64,
+        630.97,
+        100.61,
+        20
+      ],
+      "txt": "từng hạng tử"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        273.77,
+        658.66,
+        1069.98,
+        23.91
+      ],
+      "txt": "Chia đa thức cho đa thức: đặt tính, mỗi bước lấy hạng tử bậc cao nhất chia cho hạng tử bậc cao nhất, rồi nhân ngược và trừ."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        713.5,
+        659.66,
+        106.36,
+        20
+      ],
+      "txt": "bậc cao nhất"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        273.77,
+        687.34,
+        1069.98,
+        23.91
+      ],
+      "txt": "Phép chia có dư: A = B · Q + R. Phép chia dừng khi bậc của R nhỏ hơn bậc của B."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        273.77,
+        688.34,
+        132.59,
+        20
+      ],
+      "txt": "Phép chia có dư:"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        661.19,
+        688.34,
+        230.59,
+        20
+      ],
+      "txt": "bậc của R nhỏ hơn bậc của B"
+    },
+    {
+      "cls": "ex",
+      "tag": "DIV",
+      "rect": [
+        256.23,
+        720.02,
+        1087.52,
+        35.75
+      ],
+      "txt": "(x + 2)(x + 3) = x2 + 5x + 6; (2x2 + 5x + 4) : (x + 2) được thương 2x + 1, dư 2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        407.2,
+        727.11,
+        7.31,
+        14
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        523.5,
+        727.11,
+        7.31,
+        14
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "trap",
+      "tag": "DIV",
+      "rect": [
+        256.23,
+        763.73,
+        1087.52,
+        44.94
+      ],
+      "txt": "Cẩn thận: Sót tích chéo: (x + 2)(x + 3) không phải x2 + 6. Chia chưa dừng đúng lúc: thương 2x, dư x + 4 chưa xong vì bậc của dư (1) chưa nhỏ hơn ",
+      "inner": [
+        256.23,
+        764.38,
+        1073.8,
+        41.83
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        256.23,
+        764.73,
+        73.61,
+        19
+      ],
+      "txt": "Cẩn thận:"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        629.17,
+        764.38,
+        6.25,
+        13
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "row end",
+      "tag": "DIV",
+      "rect": [
+        237.7,
+        843.14,
+        1124.58,
+        31.36
+      ],
+      "txt": "Ghi vào sổ và làm bài kiểm tra"
+    },
+    {
+      "cls": "btn btn-gold",
+      "tag": "BUTTON",
+      "a": "quiz",
+      "rect": [
+        1142.81,
+        843.14,
+        219.47,
+        31.36
+      ],
+      "txt": "Ghi vào sổ và làm bài kiểm tra"
+    },
+    {
+      "cls": "",
+      "tag": "H2",
+      "rect": [
+        131.2,
+        134.61,
+        1337.58,
+        34.03
+      ],
+      "txt": "Sổ tay Ma pháp: trang 5 vừa được viết"
+    },
+    {
+      "cls": "bk-tabs",
+      "tag": "DIV",
+      "rect": [
+        131.2,
+        198.91,
+        1337.58,
+        49.41
+      ],
+      "txt": "Trang 1\nTrang 2\nTrang 3\nTrang 4\nTrang 5\nmới\n🏅 Huy hiệu 4/8"
+    },
+    {
+      "cls": "bk-pane",
+      "tag": "DIV",
+      "p": "5",
+      "rect": [
+        131.2,
+        264.78,
+        1337.58,
+        421.92
+      ],
+      "txt": "Trang mới\nTRANG 5 · BÍ KÍP CỔ NGỮ MÀN 5\nNhân, chia đa thức một biến\nNhân đơn thức: nhân hệ số với hệ số, cộng số mũ của biến.\nNhân hai đa thức: n"
+    },
+    {
+      "cls": "page fresh",
+      "tag": "ARTICLE",
+      "page": "5",
+      "rect": [
+        131.2,
+        264.78,
+        1337.58,
+        421.92
+      ],
+      "txt": "Trang mới\nTRANG 5 · BÍ KÍP CỔ NGỮ MÀN 5\nNhân, chia đa thức một biến\nNhân đơn thức: nhân hệ số với hệ số, cộng số mũ của biến.\nNhân hai đa thức: n"
+    },
+    {
+      "cls": "ribbon",
+      "tag": "SPAN",
+      "rect": [
+        1353.86,
+        252.06,
+        101.13,
+        23.38
+      ],
+      "txt": "Trang mới"
+    },
+    {
+      "cls": "pgno",
+      "tag": "SMALL",
+      "rect": [
+        159.64,
+        287.73,
+        1280.7,
+        20.98
+      ],
+      "txt": "TRANG 5 · BÍ KÍP CỔ NGỮ MÀN 5"
+    },
+    {
+      "cls": "",
+      "tag": "H3",
+      "rect": [
+        159.64,
+        311.45,
+        1280.7,
+        34
+      ],
+      "txt": "Nhân, chia đa thức một biến"
+    },
+    {
+      "cls": "",
+      "tag": "UL",
+      "rect": [
+        159.64,
+        352.77,
+        1280.7,
+        198.84
+      ],
+      "txt": "Nhân đơn thức: nhân hệ số với hệ số, cộng số mũ của biến.\nNhân hai đa thức: nhân từng hạng tử của đa thức này với từng hạng tử của đa thức kia rồ",
+      "inner": [
+        179.77,
+        352.77,
+        1260.58,
+        198.84
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        179.77,
+        352.77,
+        1260.58,
+        29.48
+      ],
+      "txt": "Nhân đơn thức: nhân hệ số với hệ số, cộng số mũ của biến."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        520.22,
+        354.77,
+        108.28,
+        24
+      ],
+      "txt": "cộng số mũ"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        179.77,
+        387.73,
+        1260.58,
+        58.97
+      ],
+      "txt": "Nhân hai đa thức: nhân từng hạng tử của đa thức này với từng hạng tử của đa thức kia rồi cộng các tích (bảng ô diện tích giúp không sót tích chéo"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        396.09,
+        389.73,
+        120.11,
+        24
+      ],
+      "txt": "từng hạng tử"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        707.09,
+        389.73,
+        120.11,
+        24
+      ],
+      "txt": "từng hạng tử"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        179.77,
+        452.19,
+        1260.58,
+        29.48
+      ],
+      "txt": "Chia đơn thức: chia hệ số, trừ số mũ của biến. Chia đa thức cho đơn thức: chia từng hạng tử rồi cộng các thương."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        423.34,
+        454.19,
+        87.92,
+        24
+      ],
+      "txt": "trừ số mũ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        904.27,
+        454.19,
+        120.11,
+        24
+      ],
+      "txt": "từng hạng tử"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        179.77,
+        487.16,
+        1260.58,
+        29.48
+      ],
+      "txt": "Chia đa thức cho đa thức: đặt tính, mỗi bước lấy hạng tử bậc cao nhất chia cho hạng tử bậc cao nhất, rồi nhân ngược và trừ."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        704.73,
+        489.16,
+        126.97,
+        24
+      ],
+      "txt": "bậc cao nhất"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        179.77,
+        522.13,
+        1260.58,
+        29.48
+      ],
+      "txt": "Phép chia có dư: A = B · Q + R. Phép chia dừng khi bậc của R nhỏ hơn bậc của B."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        179.77,
+        524.13,
+        158.3,
+        24
+      ],
+      "txt": "Phép chia có dư:"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        642.28,
+        524.13,
+        275.3,
+        24
+      ],
+      "txt": "bậc của R nhỏ hơn bậc của B"
+    },
+    {
+      "cls": "ex",
+      "tag": "DIV",
+      "rect": [
+        159.64,
+        561.67,
+        1280.7,
+        39.63
+      ],
+      "txt": "(x + 2)(x + 3) = x2 + 5x + 6; (2x2 + 5x + 4) : (x + 2) được thương 2x + 1, dư 2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        332.91,
+        568.78,
+        8.39,
+        16
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        466.39,
+        568.78,
+        8.39,
+        16
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "trap",
+      "tag": "DIV",
+      "rect": [
+        159.64,
+        610.44,
+        1280.7,
+        53.31
+      ],
+      "txt": "Cẩn thận: Sót tích chéo: (x + 2)(x + 3) không phải x2 + 6. Chia chưa dừng đúng lúc: thương 2x, dư x + 4 chưa xong vì bậc của dư (1) chưa nhỏ hơn ",
+      "inner": [
+        159.64,
+        612.28,
+        1268.64,
+        48.81
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        159.64,
+        612.44,
+        84.52,
+        22
+      ],
+      "txt": "Cẩn thận:"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        587.84,
+        612.28,
+        7.17,
+        14
+      ],
+      "txt": "2"
+    }
+  ],
+  "stage": 5,
+  "phase": 4,
+  "correct": 1,
+  "round": {
+    "type": "area",
+    "pb": {
+      "op": "×",
+      "A": [
+        0,
+        2
+      ],
+      "B": [
+        7,
+        3
+      ]
+    },
+    "cells": [
+      {
+        "pb": {
+          "op": "×",
+          "A": [
+            0,
+            2
+          ],
+          "B": [
+            0,
+            3
+          ]
+        },
+        "answer": [
+          0,
+          0,
+          6
+        ],
+        "options": [
+          {
+            "v": [
+              0,
+              0,
+              6
+            ],
+            "code": null,
+            "ok": true
+          },
+          {
+            "v": [
+              0,
+              0,
+              -6
+            ],
+            "code": "ERR_SIGN_FLIP"
+          },
+          {
+            "v": [
+              0,
+              0,
+              5
+            ],
+            "code": null
+          },
+          {
+            "v": [
+              0,
+              6
+            ],
+            "code": null
+          }
+        ]
+      },
+      {
+        "pb": {
+          "op": "×",
+          "A": [
+            0,
+            2
+          ],
+          "B": [
+            7
+          ]
+        },
+        "answer": [
+          0,
+          14
+        ],
+        "options": [
+          {
+            "v": [
+              0,
+              0,
+              14
+            ],
+            "code": null
+          },
+          {
+            "v": [
+              0,
+              9
+            ],
+            "code": null
+          },
+          {
+            "v": [
+              0,
+              14
+            ],
+            "code": null,
+            "ok": true
+          },
+          {
+            "v": [
+              0,
+              -14
+            ],
+            "code": "ERR_SIGN_FLIP"
+          }
+        ]
+      }
+    ],
+    "options": [
+      {
+        "v": [
+          0,
+          0,
+          6
+        ],
+        "code": "ERR_MISSING_CROSS_TERM"
+      },
+      {
+        "v": [
+          0,
+          14,
+          -6
+        ],
+        "code": "ERR_SIGN_FLIP"
+      },
+      {
+        "v": [
+          0,
+          14,
+          6
+        ],
+        "code": null,
+        "ok": true
+      },
+      {
+        "v": [
+          0,
+          14
+        ],
+        "code": "ERR_MISSING_CROSS_TERM"
+      }
+    ],
+    "finals": [
+      "6x²",
+      "-6x² + 14x",
+      "6x² + 14x",
+      "14x"
+    ],
+    "hint": "Nhân hai hạng tử ở đầu hàng và đầu cột để tìm diện tích ô. Cộng đủ các ô rồi thu gọn."
+  }
+}

@@ -1,0 +1,1353 @@
+{
+  "body": "x\nx²\n+\n=\nx²\n−\n3\nx\n3x²\n−2x\n5\n2x²\nx³\n+\nx²\n?\nx\n+\nx²\n+\n∑\nx³\n−\nπ\nπ\nTrang chủ\n1\n2\n3\n4\nThể chế hóa\nĐại Ma Vương Zero\nMàn 3 ▾\nHọc Trò\n100/100\n0%\nTUYỆT KỸ\nQUY LUẬT ĐÃ TÌM THẤY\n\nViện Trưởng chốt lại quy luật em vừa khám phá và ghi vào Sổ tay Ma pháp.\n\nTRANG 3 · BÍ KÍP CỔ NGỮ MÀN 3\nNghiệm của đa thức một biến\nNếu tại x = a đa thức P(x) có giá trị bằng 0, tức P(a) = 0, thì a được gọi là một nghiệm của đa thức P(x).\nMuốn kiểm tra a có phải nghiệm không: thay x = a vào P(x) rồi tính. Muốn tìm nghiệm: giải P(x) = 0, hoặc thử các giá trị.\nMột đa thức (khác đa thức không) có thể có một nghiệm, nhiều nghiệm hoặc không có nghiệm nào; số nghiệm không vượt quá bậc của đa thức.\n2x − 6 có nghiệm x = 3; x2 − 4 có hai nghiệm x = 2 và x = −2; x2 + 1 không có nghiệm\nCẩn thận: Nghiệm không mặc định là x = 0: với 2x − 6, P(0) = −6 ≠ 0. Và x − 3 = 0 thì x = 3, không phải −3. Đa thức bậc hai không chỉ có một nghiệm: x2 − 4 có cả 2 và −2.\nGhi vào sổ và làm bài kiểm tra\nSổ tay Ma pháp: trang 3 vừa được viết\nTrang 1\nTrang 2\nTrang 3\nmới\nTrang 4\nTrang 5\n🏅 Huy hiệu 2/8\nTrang mới\nTRANG 3 · BÍ KÍP CỔ NGỮ MÀN 3\nNghiệm của đa thức một biến\nNếu tại x = a đa thức P(x) có giá trị bằng 0, tức P(a) = 0, thì a được gọi là một nghiệm của đa thức P(x).\nMuốn kiểm tra a có phải nghiệm không: thay x = a vào P(x) rồi tính. Muốn tìm nghiệm: giải P(x) = 0, hoặc thử các giá trị.\nMột đa thức (khác đa thức không) có thể có một nghiệm, nhiều nghiệm hoặc không có nghiệm nào; số nghiệm không vượt quá bậc của đa thức.\n2x − 6 có nghiệm x = 3; x2 − 4 có hai nghiệm x = 2 và x = −2; x2 + 1 không có nghiệm\nCẩn thận: Nghiệm không mặc định là x = 0: với 2x − 6, P(0) = −6 ≠ 0. Và x − 3 = 0 thì x = 3, không phải −3. Đa thức bậc hai không chỉ có một nghiệm: x2 − 4 có cả 2 và −2.\nLàm bài kiểm tra",
+  "els": [
+    {
+      "cls": "hud",
+      "tag": "HEADER",
+      "rect": [
+        0,
+        0,
+        1440,
+        61.47
+      ],
+      "txt": "Trang chủ\n1\n2\n3\n4\nThể chế hóa\nĐại Ma Vương Zero\nMàn 3 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "BUTTON",
+      "a": "quit",
+      "rect": [
+        17.27,
+        11.14,
+        161.13,
+        48.77
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "lbl",
+      "tag": "SPAN",
+      "rect": [
+        68.77,
+        22.45,
+        88.59,
+        26.13
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "phases",
+      "tag": "DIV",
+      "rect": [
+        190.58,
+        16.34,
+        230.02,
+        38.34
+      ],
+      "txt": "1\n2\n3\n4\nThể chế hóa",
+      "inner": [
+        195.05,
+        20.81,
+        221.08,
+        29.41
+      ]
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        195.05,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        197.66,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        228.13,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        230.73,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        261.2,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        263.81,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "ph on",
+      "tag": "SPAN",
+      "rect": [
+        294.28,
+        20.81,
+        121.84,
+        29.41
+      ],
+      "txt": "4\nThể chế hóa"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        296.89,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        327.36,
+        26.52,
+        82.67,
+        18
+      ],
+      "txt": "Thể chế hóa"
+    },
+    {
+      "cls": "foe",
+      "tag": "DIV",
+      "rect": [
+        805.72,
+        9.58,
+        330.97,
+        51.89
+      ],
+      "txt": "Đại Ma Vương Zero"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        819.78,
+        16.14,
+        302.84,
+        21
+      ],
+      "txt": "Đại Ma Vương Zero"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        819.78,
+        16.14,
+        142.94,
+        21
+      ],
+      "txt": "Đại Ma Vương Zero"
+    },
+    {
+      "cls": "pips",
+      "tag": "SPAN",
+      "rect": [
+        1053.91,
+        17.41,
+        68.72,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1053.91,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1072.17,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1090.44,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1108.7,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp boss",
+      "tag": "DIV",
+      "rect": [
+        819.78,
+        39.75,
+        302.84,
+        12.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        822.78,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        822.78,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        822.78,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hud-r",
+      "tag": "DIV",
+      "rect": [
+        1148.88,
+        11.14,
+        273.86,
+        48.77
+      ],
+      "txt": "Màn 3 ▾"
+    },
+    {
+      "cls": "btn btn-ghost icon-btn",
+      "tag": "BUTTON",
+      "a": "book",
+      "rect": [
+        1148.88,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "demo-pick",
+      "tag": "DETAILS",
+      "rect": [
+        1195.03,
+        11.14,
+        89.23,
+        48.77
+      ],
+      "txt": "Màn 3 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "SUMMARY",
+      "rect": [
+        1195.03,
+        11.14,
+        89.23,
+        48.77
+      ],
+      "txt": "Màn 3 ▾"
+    },
+    {
+      "cls": "demo-stages",
+      "tag": "NAV",
+      "rect": [
+        1135.77,
+        66.86,
+        148.5,
+        272.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "1",
+      "rect": [
+        1148.47,
+        73.95,
+        123.09,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "2",
+      "rect": [
+        1151.53,
+        111.39,
+        116.95,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "3",
+      "rect": [
+        1152.28,
+        148.83,
+        115.45,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "4",
+      "rect": [
+        1146.48,
+        186.27,
+        127.05,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "5",
+      "rect": [
+        1142.86,
+        223.7,
+        134.31,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "wardrobe",
+      "rect": [
+        1171.69,
+        261.14,
+        76.64,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "gv",
+      "rect": [
+        1154.97,
+        298.58,
+        110.08,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "sfx",
+      "rect": [
+        1290.36,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "music",
+      "rect": [
+        1336.52,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "fx",
+      "rect": [
+        1382.67,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "scene",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ\nQUY LUẬT ĐÃ TÌM THẤY"
+    },
+    {
+      "cls": "b25-canvas",
+      "tag": "CANVAS",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-boss",
+      "tag": "DIV",
+      "rect": [
+        872,
+        198.69,
+        176.5,
+        284.59
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ward",
+      "tag": "DIV",
+      "crack": "3",
+      "rect": [
+        863.09,
+        170.19,
+        194.09,
+        313.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-hero",
+      "tag": "DIV",
+      "rect": [
+        420.8,
+        288.8,
+        120.59,
+        194.5
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "plate hhud",
+      "tag": "DIV",
+      "rect": [
+        17.27,
+        72.28,
+        299.84,
+        61.2
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "ava",
+      "tag": "DIV",
+      "rect": [
+        22.61,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "CANVAS",
+      "rect": [
+        24.61,
+        79.63,
+        46.52,
+        46.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hbar",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        27.14
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        16
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        82.7,
+        91.31,
+        47.48,
+        13.41
+      ],
+      "txt": "Học Trò"
+    },
+    {
+      "cls": "hn",
+      "tag": "SPAN",
+      "rect": [
+        193.72,
+        89.31,
+        54.47,
+        16
+      ],
+      "txt": "100/100"
+    },
+    {
+      "cls": "hp hero",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        107.05,
+        165.48,
+        9.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ult",
+      "tag": "BUTTON",
+      "rect": [
+        257.77,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": "0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        273.17,
+        96.61,
+        19.7,
+        12.55
+      ],
+      "txt": "0%"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        251.23,
+        123.03,
+        63.58,
+        15.91
+      ],
+      "txt": "TUYỆT KỸ"
+    },
+    {
+      "cls": "stele",
+      "tag": "DIV",
+      "rect": [
+        571.94,
+        72.28,
+        296.13,
+        30.36
+      ],
+      "txt": "QUY LUẬT ĐÃ TÌM THẤY"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        641.39,
+        79.2,
+        157.22,
+        12.53
+      ],
+      "txt": "QUY LUẬT ĐÃ TÌM THẤY"
+    },
+    {
+      "cls": "panel",
+      "tag": "DIV",
+      "rect": [
+        110.3,
+        497.39,
+        1219.39,
+        304.61
+      ],
+      "txt": "Viện Trưởng chốt lại quy luật em vừa khám phá và ghi vào Sổ tay Ma pháp.\n\nTRANG 3 · BÍ KÍP CỔ NGỮ MÀN 3\nNghiệm của đa thức một biến\nNếu tại x = a"
+    },
+    {
+      "cls": "",
+      "tag": "P",
+      "rect": [
+        127.3,
+        504.39,
+        1173.39,
+        18.22
+      ],
+      "txt": "Viện Trưởng chốt lại quy luật em vừa khám phá và ghi vào Sổ tay Ma pháp."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        465.28,
+        504.39,
+        81.7,
+        18
+      ],
+      "txt": "Viện Trưởng"
+    },
+    {
+      "cls": "host",
+      "tag": "DIV",
+      "rect": [
+        127.3,
+        528.61,
+        1185.39,
+        264.39
+      ],
+      "txt": "TRANG 3 · BÍ KÍP CỔ NGỮ MÀN 3\nNghiệm của đa thức một biến\nNếu tại x = a đa thức P(x) có giá trị bằng 0, tức P(a) = 0, thì a được gọi là một nghiệ"
+    },
+    {
+      "cls": "page",
+      "tag": "ARTICLE",
+      "page": "3",
+      "rect": [
+        134.25,
+        536.44,
+        1171.48,
+        210.23
+      ],
+      "txt": "TRANG 3 · BÍ KÍP CỔ NGỮ MÀN 3\nNghiệm của đa thức một biến\nNếu tại x = a đa thức P(x) có giá trị bằng 0, tức P(a) = 0, thì a được gọi là một nghiệ"
+    },
+    {
+      "cls": "pgno",
+      "tag": "SMALL",
+      "rect": [
+        150.64,
+        551.44,
+        1138.7,
+        15.53
+      ],
+      "txt": "TRANG 3 · BÍ KÍP CỔ NGỮ MÀN 3"
+    },
+    {
+      "cls": "",
+      "tag": "H3",
+      "rect": [
+        150.64,
+        569.06,
+        1138.7,
+        21.02
+      ],
+      "txt": "Nghiệm của đa thức một biến"
+    },
+    {
+      "cls": "",
+      "tag": "UL",
+      "rect": [
+        150.64,
+        595.67,
+        1138.7,
+        71.38
+      ],
+      "txt": "Nếu tại x = a đa thức P(x) có giá trị bằng 0, tức P(a) = 0, thì a được gọi là một nghiệm của đa thức P(x).\nMuốn kiểm tra a có phải nghiệm không: ",
+      "inner": [
+        166.03,
+        595.67,
+        1123.31,
+        71.38
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        166.03,
+        595.67,
+        1123.31,
+        21
+      ],
+      "txt": "Nếu tại x = a đa thức P(x) có giá trị bằng 0, tức P(a) = 0, thì a được gọi là một nghiệm của đa thức P(x)."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        218,
+        596.67,
+        34.7,
+        18
+      ],
+      "txt": "x = a"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        447.06,
+        596.67,
+        9.81,
+        18
+      ],
+      "txt": "0"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        490.41,
+        596.67,
+        58.17,
+        18
+      ],
+      "txt": "P(a) = 0"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        577.28,
+        596.67,
+        9.22,
+        18
+      ],
+      "txt": "a"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        699.81,
+        596.67,
+        51.38,
+        18
+      ],
+      "txt": "nghiệm"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        166.03,
+        620.86,
+        1123.31,
+        21
+      ],
+      "txt": "Muốn kiểm tra a có phải nghiệm không: thay x = a vào P(x) rồi tính. Muốn tìm nghiệm: giải P(x) = 0, hoặc thử các giá trị."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        206.28,
+        621.86,
+        58,
+        18
+      ],
+      "txt": "kiểm tra"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        663.91,
+        621.86,
+        77.5,
+        18
+      ],
+      "txt": "tìm nghiệm"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        166.03,
+        646.05,
+        1123.31,
+        21
+      ],
+      "txt": "Một đa thức (khác đa thức không) có thể có một nghiệm, nhiều nghiệm hoặc không có nghiệm nào; số nghiệm không vượt quá bậc của đa thức."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        469.97,
+        647.05,
+        374.5,
+        18
+      ],
+      "txt": "một nghiệm, nhiều nghiệm hoặc không có nghiệm nào"
+    },
+    {
+      "cls": "ex",
+      "tag": "DIV",
+      "rect": [
+        150.64,
+        674.73,
+        1138.7,
+        30.19
+      ],
+      "txt": "2x − 6 có nghiệm x = 3; x2 − 4 có hai nghiệm x = 2 và x = −2; x2 + 1 không có nghiệm"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        343.89,
+        679.81,
+        6.42,
+        13
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        615.72,
+        679.81,
+        6.42,
+        13
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "trap",
+      "tag": "DIV",
+      "rect": [
+        150.64,
+        711.92,
+        1138.7,
+        19.75
+      ],
+      "txt": "Cẩn thận: Nghiệm không mặc định là x = 0: với 2x − 6, P(0) = −6 ≠ 0. Và x − 3 = 0 thì x = 3, không phải −3. Đa thức bậc hai không chỉ có một nghi",
+      "inner": [
+        150.64,
+        712.92,
+        1076.77,
+        16
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        150.64,
+        712.92,
+        64.66,
+        16
+      ],
+      "txt": "Cẩn thận:"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        1104.53,
+        713.22,
+        5.48,
+        10
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "row end",
+      "tag": "DIV",
+      "rect": [
+        134.25,
+        762.06,
+        1171.48,
+        28.94
+      ],
+      "txt": "Ghi vào sổ và làm bài kiểm tra"
+    },
+    {
+      "cls": "btn btn-gold",
+      "tag": "BUTTON",
+      "a": "quiz",
+      "rect": [
+        1102.98,
+        762.06,
+        202.75,
+        28.94
+      ],
+      "txt": "Ghi vào sổ và làm bài kiểm tra"
+    },
+    {
+      "cls": "",
+      "tag": "H2",
+      "rect": [
+        83.42,
+        138.11,
+        1273.16,
+        32.39
+      ],
+      "txt": "Sổ tay Ma pháp: trang 3 vừa được viết"
+    },
+    {
+      "cls": "bk-tabs",
+      "tag": "DIV",
+      "rect": [
+        83.42,
+        199.36,
+        1273.16,
+        47.03
+      ],
+      "txt": "Trang 1\nTrang 2\nTrang 3\nmới\nTrang 4\nTrang 5\n🏅 Huy hiệu 2/8"
+    },
+    {
+      "cls": "bk-pane",
+      "tag": "DIV",
+      "p": "3",
+      "rect": [
+        83.42,
+        262.06,
+        1273.16,
+        334.94
+      ],
+      "txt": "Trang mới\nTRANG 3 · BÍ KÍP CỔ NGỮ MÀN 3\nNghiệm của đa thức một biến\nNếu tại x = a đa thức P(x) có giá trị bằng 0, tức P(a) = 0, thì a được gọi là"
+    },
+    {
+      "cls": "page fresh",
+      "tag": "ARTICLE",
+      "page": "3",
+      "rect": [
+        83.42,
+        262.06,
+        1273.16,
+        334.94
+      ],
+      "txt": "Trang mới\nTRANG 3 · BÍ KÍP CỔ NGỮ MÀN 3\nNghiệm của đa thức một biến\nNếu tại x = a đa thức P(x) có giá trị bằng 0, tức P(a) = 0, thì a được gọi là"
+    },
+    {
+      "cls": "ribbon",
+      "tag": "SPAN",
+      "rect": [
+        1247.14,
+        250,
+        96.25,
+        22.16
+      ],
+      "txt": "Trang mới"
+    },
+    {
+      "cls": "pgno",
+      "tag": "SMALL",
+      "rect": [
+        110.55,
+        283.95,
+        1218.91,
+        19.97
+      ],
+      "txt": "TRANG 3 · BÍ KÍP CỔ NGỮ MÀN 3"
+    },
+    {
+      "cls": "",
+      "tag": "H3",
+      "rect": [
+        110.55,
+        306.53,
+        1218.91,
+        32
+      ],
+      "txt": "Nghiệm của đa thức một biến"
+    },
+    {
+      "cls": "",
+      "tag": "UL",
+      "rect": [
+        110.55,
+        345.48,
+        1218.91,
+        122.69
+      ],
+      "txt": "Nếu tại x = a đa thức P(x) có giá trị bằng 0, tức P(a) = 0, thì a được gọi là một nghiệm của đa thức P(x).\nMuốn kiểm tra a có phải nghiệm không: ",
+      "inner": [
+        129.7,
+        345.48,
+        1199.75,
+        122.69
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        129.7,
+        345.48,
+        1199.75,
+        28.06
+      ],
+      "txt": "Nếu tại x = a đa thức P(x) có giá trị bằng 0, tức P(a) = 0, thì a được gọi là một nghiệm của đa thức P(x)."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        196.94,
+        347.48,
+        44.89,
+        23
+      ],
+      "txt": "x = a"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        493.23,
+        347.48,
+        12.69,
+        23
+      ],
+      "txt": "0"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        549.3,
+        347.48,
+        75.25,
+        23
+      ],
+      "txt": "P(a) = 0"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        661.69,
+        347.48,
+        11.92,
+        23
+      ],
+      "txt": "a"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        820.19,
+        347.48,
+        66.45,
+        23
+      ],
+      "txt": "nghiệm"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        129.7,
+        378.77,
+        1199.75,
+        28.06
+      ],
+      "txt": "Muốn kiểm tra a có phải nghiệm không: thay x = a vào P(x) rồi tính. Muốn tìm nghiệm: giải P(x) = 0, hoặc thử các giá trị."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        181.77,
+        380.77,
+        75.02,
+        23
+      ],
+      "txt": "kiểm tra"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        773.72,
+        380.77,
+        100.25,
+        23
+      ],
+      "txt": "tìm nghiệm"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        129.7,
+        412.05,
+        1199.75,
+        56.13
+      ],
+      "txt": "Một đa thức (khác đa thức không) có thể có một nghiệm, nhiều nghiệm hoặc không có nghiệm nào; số nghiệm không vượt quá bậc của đa thức."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        522.86,
+        414.05,
+        484.44,
+        23
+      ],
+      "txt": "một nghiệm, nhiều nghiệm hoặc không có nghiệm nào"
+    },
+    {
+      "cls": "ex",
+      "tag": "DIV",
+      "rect": [
+        110.55,
+        477.75,
+        1218.91,
+        37.91
+      ],
+      "txt": "2x − 6 có nghiệm x = 3; x2 − 4 có hai nghiệm x = 2 và x = −2; x2 + 1 không có nghiệm"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        350.97,
+        484.84,
+        7.98,
+        15
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        689.17,
+        484.84,
+        7.98,
+        15
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "trap",
+      "tag": "DIV",
+      "rect": [
+        110.55,
+        524.36,
+        1218.91,
+        50.75
+      ],
+      "txt": "Cẩn thận: Nghiệm không mặc định là x = 0: với 2x − 6, P(0) = −6 ≠ 0. Và x − 3 = 0 thì x = 3, không phải −3. Đa thức bậc hai không chỉ có một nghi",
+      "inner": [
+        110.55,
+        526.36,
+        1207.58,
+        45.38
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        110.55,
+        526.36,
+        80.44,
+        20
+      ],
+      "txt": "Cẩn thận:"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        1297.11,
+        526.5,
+        6.83,
+        13
+      ],
+      "txt": "2"
+    }
+  ],
+  "stage": 3,
+  "phase": 4,
+  "correct": 2,
+  "round": {
+    "type": "seal",
+    "poly": [
+      3,
+      3
+    ],
+    "gems": [
+      5,
+      1,
+      -4,
+      0,
+      -6,
+      3,
+      -1
+    ],
+    "options": [
+      {
+        "v": 5,
+        "code": "ERR_WRONG_ROOT",
+        "ok": false
+      },
+      {
+        "v": 1,
+        "code": "ERR_WRONG_ROOT",
+        "ok": false
+      },
+      {
+        "v": -4,
+        "code": "ERR_WRONG_ROOT",
+        "ok": false
+      },
+      {
+        "v": 0,
+        "code": "ERR_WRONG_ROOT",
+        "ok": false
+      },
+      {
+        "v": -6,
+        "code": "ERR_WRONG_ROOT",
+        "ok": false
+      },
+      {
+        "v": 3,
+        "code": "ERR_WRONG_ROOT",
+        "ok": false
+      },
+      {
+        "v": -1,
+        "code": null,
+        "ok": true
+      }
+    ],
+    "need": 1,
+    "hint": "Thế từng giá trị vào đa thức. Với x², em có thể dùng tính chất bình phương không âm."
+  }
+}

@@ -1,0 +1,1093 @@
+{
+  "body": "x\nx²\n+\n=\nx²\n−\n3\nx\n3x²\n−2x\n5\n2x²\nx³\n+\nx²\n?\nx\n+\nx²\n+\n∑\nx³\n−\nπ\nπ\nTrang chủ\n1\nHành động\n2\n3\n4\nGolem Đá Cổ Ngữ\nMàn 1 ▾\nHọc Trò\n100/100\n0%\nTUYỆT KỸ\nBIA ĐÁ THỬ THÁCH\nKhiên Golem bằng 5 lần x rồi bớt 3.\nx = −3\n\nKhám phá 1/2. Lõi phép thuật hiện giá trị của x và nó đổi sau mỗi lượt. Hãy tìm cách phá khiên dù x thay đổi.\n\nGợi ý\n\nGolem đang có x = −3. Chọn thẻ số bằng sức mạnh của khiên.\n\n−12\nthẻ số\n12\nthẻ số\n−6\nthẻ số\n−18\nthẻ số",
+  "els": [
+    {
+      "cls": "hud",
+      "tag": "HEADER",
+      "rect": [
+        0,
+        0,
+        1440,
+        61.47
+      ],
+      "txt": "Trang chủ\n1\nHành động\n2\n3\n4\nGolem Đá Cổ Ngữ\nMàn 1 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "BUTTON",
+      "a": "quit",
+      "rect": [
+        17.27,
+        11.14,
+        161.13,
+        48.77
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "lbl",
+      "tag": "SPAN",
+      "rect": [
+        68.77,
+        22.45,
+        88.59,
+        26.13
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "phases",
+      "tag": "DIV",
+      "rect": [
+        190.58,
+        16.34,
+        220.36,
+        38.34
+      ],
+      "txt": "1\nHành động\n2\n3\n4",
+      "inner": [
+        195.05,
+        20.81,
+        211.42,
+        29.41
+      ]
+    },
+    {
+      "cls": "ph on",
+      "tag": "SPAN",
+      "rect": [
+        195.05,
+        20.81,
+        112.19,
+        29.41
+      ],
+      "txt": "1\nHành động"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        197.66,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        228.13,
+        26.52,
+        73.02,
+        18
+      ],
+      "txt": "Hành động"
+    },
+    {
+      "cls": "ph ",
+      "tag": "SPAN",
+      "rect": [
+        309.84,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        312.45,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "ph ",
+      "tag": "SPAN",
+      "rect": [
+        342.92,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        345.53,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "ph ",
+      "tag": "SPAN",
+      "rect": [
+        376,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        378.61,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "foe",
+      "tag": "DIV",
+      "rect": [
+        809.41,
+        9.58,
+        330.97,
+        51.89
+      ],
+      "txt": "Golem Đá Cổ Ngữ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        823.47,
+        16.14,
+        302.84,
+        21
+      ],
+      "txt": "Golem Đá Cổ Ngữ"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        823.47,
+        16.14,
+        131.2,
+        21
+      ],
+      "txt": "Golem Đá Cổ Ngữ"
+    },
+    {
+      "cls": "pips",
+      "tag": "SPAN",
+      "rect": [
+        1075.86,
+        17.41,
+        50.45,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        1075.86,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        1094.13,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        1112.39,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp boss",
+      "tag": "DIV",
+      "rect": [
+        823.47,
+        39.75,
+        302.84,
+        12.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        826.47,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        826.47,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        826.47,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hud-r",
+      "tag": "DIV",
+      "rect": [
+        1152.56,
+        11.14,
+        270.17,
+        48.77
+      ],
+      "txt": "Màn 1 ▾"
+    },
+    {
+      "cls": "btn btn-ghost icon-btn",
+      "tag": "BUTTON",
+      "a": "book",
+      "rect": [
+        1152.56,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "demo-pick",
+      "tag": "DETAILS",
+      "rect": [
+        1198.72,
+        11.14,
+        85.55,
+        48.77
+      ],
+      "txt": "Màn 1 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "SUMMARY",
+      "rect": [
+        1198.72,
+        11.14,
+        85.55,
+        48.77
+      ],
+      "txt": "Màn 1 ▾"
+    },
+    {
+      "cls": "demo-stages",
+      "tag": "NAV",
+      "rect": [
+        1135.77,
+        66.86,
+        148.5,
+        272.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "1",
+      "rect": [
+        1148.47,
+        73.95,
+        123.09,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "2",
+      "rect": [
+        1151.53,
+        111.39,
+        116.95,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "3",
+      "rect": [
+        1152.28,
+        148.83,
+        115.45,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "4",
+      "rect": [
+        1146.48,
+        186.27,
+        127.05,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "5",
+      "rect": [
+        1142.86,
+        223.7,
+        134.31,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "wardrobe",
+      "rect": [
+        1171.69,
+        261.14,
+        76.64,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "gv",
+      "rect": [
+        1154.97,
+        298.58,
+        110.08,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "sfx",
+      "rect": [
+        1290.36,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "music",
+      "rect": [
+        1336.52,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "fx",
+      "rect": [
+        1382.67,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "scene",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ\nBIA ĐÁ THỬ THÁCH\nKhiên Golem bằng 5 lần x rồi bớt 3.\nx = −3"
+    },
+    {
+      "cls": "b25-canvas",
+      "tag": "CANVAS",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-boss",
+      "tag": "DIV",
+      "rect": [
+        949.89,
+        269.8,
+        229.69,
+        370.59
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ward",
+      "tag": "DIV",
+      "crack": "0",
+      "rect": [
+        938.39,
+        232.69,
+        252.69,
+        407.59
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-hero",
+      "tag": "DIV",
+      "rect": [
+        305.19,
+        366.5,
+        169.8,
+        273.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "plate hhud",
+      "tag": "DIV",
+      "rect": [
+        17.27,
+        72.28,
+        299.84,
+        61.2
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "ava",
+      "tag": "DIV",
+      "rect": [
+        22.61,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "CANVAS",
+      "rect": [
+        24.61,
+        79.63,
+        46.52,
+        46.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hbar",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        27.14
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        16
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        82.7,
+        91.31,
+        47.48,
+        13.41
+      ],
+      "txt": "Học Trò"
+    },
+    {
+      "cls": "hn",
+      "tag": "SPAN",
+      "rect": [
+        193.72,
+        89.31,
+        54.47,
+        16
+      ],
+      "txt": "100/100"
+    },
+    {
+      "cls": "hp hero",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        107.05,
+        165.48,
+        9.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ult",
+      "tag": "BUTTON",
+      "rect": [
+        257.77,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": "0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        273.17,
+        96.61,
+        19.7,
+        12.55
+      ],
+      "txt": "0%"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        251.23,
+        123.03,
+        63.58,
+        15.91
+      ],
+      "txt": "TUYỆT KỸ"
+    },
+    {
+      "cls": "stele",
+      "tag": "DIV",
+      "rect": [
+        558.63,
+        72.28,
+        322.73,
+        86.81
+      ],
+      "txt": "BIA ĐÁ THỬ THÁCH\nKhiên Golem bằng 5 lần x rồi bớt 3.\nx = −3"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        657.39,
+        79.2,
+        125.19,
+        12.53
+      ],
+      "txt": "BIA ĐÁ THỬ THÁCH"
+    },
+    {
+      "cls": "pb",
+      "tag": "DIV",
+      "rect": [
+        589.23,
+        94.33,
+        261.52,
+        27.13
+      ],
+      "txt": "Khiên Golem bằng 5 lần x rồi bớt 3.",
+      "inner": [
+        589.23,
+        100.33,
+        261.52,
+        19
+      ]
+    },
+    {
+      "cls": "rule-say",
+      "tag": "SPAN",
+      "rect": [
+        589.23,
+        100.33,
+        261.52,
+        19
+      ],
+      "txt": "Khiên Golem bằng 5 lần x rồi bớt 3."
+    },
+    {
+      "cls": "challenge-badge",
+      "tag": "SPAN",
+      "rect": [
+        687.86,
+        123.19,
+        64.27,
+        27.59
+      ],
+      "txt": "x = −3"
+    },
+    {
+      "cls": "panel",
+      "tag": "DIV",
+      "rect": [
+        110.3,
+        660.19,
+        1219.39,
+        141.81
+      ],
+      "txt": "Khám phá 1/2. Lõi phép thuật hiện giá trị của x và nó đổi sau mỗi lượt. Hãy tìm cách phá khiên dù x thay đổi.\n\nGợi ý\n\nGolem đang có x = −3. Chọn "
+    },
+    {
+      "cls": "",
+      "tag": "P",
+      "rect": [
+        127.3,
+        674.14,
+        1084.11,
+        18.22
+      ],
+      "txt": "Khám phá 1/2. Lõi phép thuật hiện giá trị của x và nó đổi sau mỗi lượt. Hãy tìm cách phá khiên dù x thay đổi."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        309.81,
+        674.14,
+        97.45,
+        18
+      ],
+      "txt": "Khám phá 1/2."
+    },
+    {
+      "cls": "row acts-top",
+      "tag": "SPAN",
+      "rect": [
+        1223.41,
+        667.19,
+        89.28,
+        32.14
+      ],
+      "txt": "Gợi ý"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "BUTTON",
+      "a": "hint",
+      "rect": [
+        1223.41,
+        667.19,
+        89.28,
+        32.14
+      ],
+      "txt": "Gợi ý"
+    },
+    {
+      "cls": "host",
+      "tag": "DIV",
+      "rect": [
+        127.3,
+        705.33,
+        1185.39,
+        87.67
+      ],
+      "txt": "Golem đang có x = −3. Chọn thẻ số bằng sức mạnh của khiên.\n\n−12\nthẻ số\n12\nthẻ số\n−6\nthẻ số\n−18\nthẻ số"
+    },
+    {
+      "cls": "center muted",
+      "tag": "P",
+      "rect": [
+        134.25,
+        713.16,
+        1171.48,
+        17.48
+      ],
+      "txt": "Golem đang có x = −3. Chọn thẻ số bằng sức mạnh của khiên."
+    },
+    {
+      "cls": "m",
+      "tag": "B",
+      "rect": [
+        633.28,
+        714.16,
+        38.58,
+        15
+      ],
+      "txt": "x = −3"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        710.66,
+        714.16,
+        36,
+        15
+      ],
+      "txt": "thẻ số"
+    },
+    {
+      "cls": "hand",
+      "tag": "DIV",
+      "rect": [
+        134.25,
+        733.8,
+        1171.48,
+        57.2
+      ],
+      "txt": "−12\nthẻ số\n12\nthẻ số\n−6\nthẻ số\n−18\nthẻ số",
+      "inner": [
+        626.19,
+        740.13,
+        187.61,
+        50.88
+      ]
+    },
+    {
+      "cls": "card d0 deal",
+      "tag": "BUTTON",
+      "v": "-12",
+      "rect": [
+        626.19,
+        740.13,
+        42.16,
+        50.88
+      ],
+      "txt": "−12\nthẻ số"
+    },
+    {
+      "cls": "face",
+      "tag": "SPAN",
+      "rect": [
+        630.09,
+        744.75,
+        34.34,
+        30.44
+      ],
+      "txt": "−12"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        633.86,
+        752.33,
+        26.8,
+        15.27
+      ],
+      "txt": "−12"
+    },
+    {
+      "cls": "deg",
+      "tag": "SPAN",
+      "rect": [
+        634.26,
+        776.89,
+        26.02,
+        9.94
+      ],
+      "txt": "thẻ số"
+    },
+    {
+      "cls": "card d0 deal",
+      "tag": "BUTTON",
+      "v": "12",
+      "rect": [
+        674.67,
+        740.13,
+        42.16,
+        50.88
+      ],
+      "txt": "12\nthẻ số"
+    },
+    {
+      "cls": "face",
+      "tag": "SPAN",
+      "rect": [
+        678.58,
+        744.75,
+        34.34,
+        30.44
+      ],
+      "txt": "12"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        687.39,
+        752.33,
+        16.72,
+        15.27
+      ],
+      "txt": "12"
+    },
+    {
+      "cls": "deg",
+      "tag": "SPAN",
+      "rect": [
+        682.74,
+        776.89,
+        26.02,
+        9.94
+      ],
+      "txt": "thẻ số"
+    },
+    {
+      "cls": "card d0 deal",
+      "tag": "BUTTON",
+      "v": "-6",
+      "rect": [
+        723.16,
+        740.13,
+        42.16,
+        50.88
+      ],
+      "txt": "−6\nthẻ số"
+    },
+    {
+      "cls": "face",
+      "tag": "SPAN",
+      "rect": [
+        727.06,
+        744.75,
+        34.34,
+        30.44
+      ],
+      "txt": "−6"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        733.84,
+        752.33,
+        20.78,
+        15.27
+      ],
+      "txt": "−6"
+    },
+    {
+      "cls": "deg",
+      "tag": "SPAN",
+      "rect": [
+        731.23,
+        776.89,
+        26.02,
+        9.94
+      ],
+      "txt": "thẻ số"
+    },
+    {
+      "cls": "card d0 deal",
+      "tag": "BUTTON",
+      "v": "-18",
+      "rect": [
+        771.64,
+        740.13,
+        42.16,
+        50.88
+      ],
+      "txt": "−18\nthẻ số"
+    },
+    {
+      "cls": "face",
+      "tag": "SPAN",
+      "rect": [
+        775.55,
+        744.75,
+        34.34,
+        30.44
+      ],
+      "txt": "−18"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        779.28,
+        752.33,
+        26.86,
+        15.27
+      ],
+      "txt": "−18"
+    },
+    {
+      "cls": "deg",
+      "tag": "SPAN",
+      "rect": [
+        779.71,
+        776.89,
+        26.02,
+        9.94
+      ],
+      "txt": "thẻ số"
+    }
+  ],
+  "core": {
+    "x": 1250.2716130341694,
+    "y": 330.3954184144698,
+    "t": "x = −3"
+  },
+  "crystal": {
+    "x": 1037.938471633625,
+    "y": 467.0429399848555
+  },
+  "stage": 1,
+  "phase": 1,
+  "correct": 1,
+  "round": {
+    "type": "forge",
+    "seeded": true,
+    "poly": [
+      -3,
+      5
+    ],
+    "turns": [
+      -3,
+      5,
+      -7
+    ],
+    "fixed": true,
+    "fixedOpts": [
+      -12,
+      12,
+      -6,
+      -18
+    ],
+    "fixedChoices": [
+      {
+        "v": -12,
+        "code": "ERR_SIGN_FLIP"
+      },
+      {
+        "v": 12,
+        "code": "ERR_SIGN_FLIP"
+      },
+      {
+        "v": -6,
+        "code": "ERR_COMBINE_UNLIKE"
+      },
+      {
+        "v": -18,
+        "code": null,
+        "ok": true
+      }
+    ],
+    "hand": [
+      {
+        "x": 1
+      },
+      {
+        "v": 5
+      },
+      {
+        "v": 4
+      },
+      {
+        "v": 6
+      },
+      {
+        "v": 3
+      },
+      {
+        "v": -3
+      }
+    ],
+    "say": "Khiên Golem bằng 5 lần x rồi bớt 3.",
+    "hint": "Nhân x với hệ số, rồi cộng hằng số. “Bớt” tương ứng với hằng số âm."
+  }
+}

@@ -1,0 +1,2 @@
+﻿student_code,class_name,stage_id,timestamp,time_discovery_sec,time_total_stage_sec,attempts_wrong,error_log,hints_used,formulation_first_try,post_quiz_score,post_quiz_time_sec,self_understanding,engagement
+HS02,7A ĐỀ THỬ,2,2026-12-15T16:49:00.269Z,2,22,7,ERR_COMBINE_UNLIKE:1; ERR_ADD_EXPONENT:2; ERR_UNSIMPLIFIED_DEGREE:3; ERR_SIGN_FLIP:0; ERR_MISSING_CROSS_TERM:0; ERR_WRONG_ROOT:0,2,false,2,2,4,5

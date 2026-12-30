@@ -1,0 +1,26 @@
+2026-12-03 16:37:05.637: [INFO] CurrentProfilePath: E:\Luận Văn\.test-edge-arena-profile2\Default
+2026-12-03 16:37:05.637: [INFO] Profiles total count: 1
+2026-12-03 16:37:05.637: [INFO] Profile: name=Profile 1 path=E:\Luận Văn\.test-edge-arena-profile2\Default lastActive=null
+2026-12-03 16:37:05.637: [INFO] LastUsedProfileDir: E:\Luận Văn\.test-edge-arena-profile2\Default
+2026-12-03 16:37:05.637: [INFO] VisibilityChanged: 0
+2026-12-03 16:37:05.670: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-03 16:37:05.670: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-03 16:37:05.670: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-03 16:37:05.670: [INFO] OnDoneLoading sync enabled: 0
+2026-12-03 16:37:05.670: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-03 16:37:05.670: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-03 16:37:05.670: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 16:37:05.673: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-03 16:38:10.547: [INFO] BookmarksSnapshot Shutdown total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 16:38:32.937: [INFO] CurrentProfilePath: E:\Luận Văn\.test-edge-arena-profile2\Default
+2026-12-03 16:38:32.937: [INFO] Profiles total count: 1
+2026-12-03 16:38:32.937: [INFO] Profile: name=Profile 1 path=E:\Luận Văn\.test-edge-arena-profile2\Default lastActive=2026-12-03T16:37:05.651Z
+2026-12-03 16:38:32.937: [INFO] LastUsedProfileDir: E:\Luận Văn\.test-edge-arena-profile2\Default
+2026-12-03 16:38:32.937: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Luận Văn\.test-edge-arena-profile2\Default lastActive=2026-12-03T16:37:05.651Z
+2026-12-03 16:38:32.937: [INFO] VisibilityChanged: 0
+2026-12-03 16:38:32.975: [INFO] OnDoneLoading sync enabled: 0
+2026-12-03 16:38:32.975: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-03 16:38:32.975: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-03 16:38:32.975: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 16:38:32.976: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-03 16:40:08.325: [INFO] BookmarksSnapshot Shutdown total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1

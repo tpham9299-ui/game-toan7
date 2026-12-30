@@ -1,0 +1,218 @@
+{
+  "els": [
+    {
+      "cls": "title25",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "b25-canvas",
+      "tag": "CANVAS",
+      "rect": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "title-shade",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "opening-step opening-setup",
+      "tag": "DIV",
+      "step": "choose",
+      "rect": [
+        0,
+        0,
+        1600,
+        900
+      ],
+      "txt": "‹ Quay lại\nChọn Anh Hùng Của Bạn\nNữ Pháp Sư Học Viện\nNam Pháp Sư Học Viện\nTiếp tục tùy chỉnh ›"
+    },
+    {
+      "cls": "opening-glass choose-hero",
+      "tag": "SECTION",
+      "rect": [
+        296.75,
+        80.97,
+        1006.48,
+        738.06
+      ],
+      "txt": "‹ Quay lại\nChọn Anh Hùng Của Bạn\nNữ Pháp Sư Học Viện\nNam Pháp Sư Học Viện\nTiếp tục tùy chỉnh ›"
+    },
+    {
+      "cls": "opening-back",
+      "tag": "BUTTON",
+      "a": "back",
+      "rect": [
+        334.34,
+        118.56,
+        79.44,
+        34.03
+      ],
+      "txt": "‹ Quay lại"
+    },
+    {
+      "cls": "",
+      "tag": "H2",
+      "rect": [
+        525.05,
+        169.69,
+        549.89,
+        71.03
+      ],
+      "txt": "Chọn Anh Hùng Của Bạn"
+    },
+    {
+      "cls": "hero-cards",
+      "tag": "DIV",
+      "rect": [
+        334.34,
+        257.81,
+        931.3,
+        454.39
+      ],
+      "txt": "Nữ Pháp Sư Học Viện\nNam Pháp Sư Học Viện"
+    },
+    {
+      "cls": "hero-card",
+      "tag": "BUTTON",
+      "gender": "female",
+      "rect": [
+        334.34,
+        257.81,
+        453.3,
+        454.39
+      ],
+      "txt": "Nữ Pháp Sư Học Viện"
+    },
+    {
+      "cls": "hero-card-art",
+      "tag": "SPAN",
+      "rect": [
+        347.23,
+        270.7,
+        427.52,
+        387
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hero-idle",
+      "tag": "IMG",
+      "rect": [
+        347.23,
+        270.7,
+        427.52,
+        387
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hero-cast",
+      "tag": "IMG",
+      "rect": [
+        347.23,
+        270.7,
+        427.52,
+        387
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "STRONG",
+      "rect": [
+        450.44,
+        665.94,
+        221.09,
+        29.72
+      ],
+      "txt": "Nữ Pháp Sư Học Viện"
+    },
+    {
+      "cls": "hero-card",
+      "tag": "BUTTON",
+      "gender": "male",
+      "rect": [
+        812.34,
+        257.81,
+        453.3,
+        454.39
+      ],
+      "txt": "Nam Pháp Sư Học Viện"
+    },
+    {
+      "cls": "hero-card-art",
+      "tag": "SPAN",
+      "rect": [
+        825.23,
+        270.7,
+        427.52,
+        387
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hero-idle",
+      "tag": "IMG",
+      "rect": [
+        825.23,
+        270.7,
+        427.52,
+        387
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hero-cast",
+      "tag": "IMG",
+      "rect": [
+        825.23,
+        270.7,
+        427.52,
+        387
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "STRONG",
+      "rect": [
+        918.36,
+        665.94,
+        241.25,
+        29.72
+      ],
+      "txt": "Nam Pháp Sư Học Viện"
+    },
+    {
+      "cls": "btn btn-gold opening-primary",
+      "tag": "BUTTON",
+      "a": "customize",
+      "rect": [
+        694.34,
+        729.3,
+        211.3,
+        52.14
+      ],
+      "txt": "Tiếp tục tùy chỉnh ›"
+    }
+  ]
+}

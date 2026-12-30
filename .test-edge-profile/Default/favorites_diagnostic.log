@@ -1,0 +1,12 @@
+2026-12-03 14:48:27.395: [INFO] CurrentProfilePath: E:\Luận Văn\.test-edge-profile\Default
+2026-12-03 14:48:27.395: [INFO] Profiles total count: 1
+2026-12-03 14:48:27.395: [INFO] Profile: name=Profile 1 path=E:\Luận Văn\.test-edge-profile\Default lastActive=2026-12-03T14:48:27.383Z
+2026-12-03 14:48:27.395: [INFO] LastUsedProfileDir: E:\Luận Văn\.test-edge-profile\Default
+2026-12-03 14:48:27.395: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Luận Văn\.test-edge-profile\Default lastActive=2026-12-03T14:48:27.383Z
+2026-12-03 14:48:27.395: [INFO] OnDoneLoading sync enabled: 0
+2026-12-03 14:48:27.395: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-03 14:48:27.395: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-03 14:48:27.395: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-03 14:48:27.438: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-03 14:48:39.755: [INFO] VisibilityChanged: 0
+2026-12-03 14:51:16.165: [INFO] BookmarksSnapshot Shutdown total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1

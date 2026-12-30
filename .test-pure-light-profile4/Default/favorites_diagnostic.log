@@ -1,0 +1,50 @@
+2026-12-04 04:41:34.355: [INFO] CurrentProfilePath: E:\Luận Văn\.test-pure-light-profile4\Default
+2026-12-04 04:41:34.355: [INFO] Profiles total count: 1
+2026-12-04 04:41:34.355: [INFO] Profile: name=Profile 1 path=E:\Luận Văn\.test-pure-light-profile4\Default lastActive=null
+2026-12-04 04:41:34.355: [INFO] LastUsedProfileDir: E:\Luận Văn\.test-pure-light-profile4\Default
+2026-12-04 04:41:34.355: [INFO] VisibilityChanged: 0
+2026-12-04 04:41:34.384: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 04:41:34.384: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 04:41:34.384: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 04:41:34.384: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 04:41:34.384: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 04:41:34.384: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 04:41:34.384: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 04:41:34.388: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-04 04:47:13.237: [INFO] BookmarksSnapshot Shutdown total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 04:47:27.612: [INFO] CurrentProfilePath: E:\Luận Văn\.test-pure-light-profile4\Default
+2026-12-04 04:47:27.612: [INFO] Profiles total count: 1
+2026-12-04 04:47:27.612: [INFO] Profile: name=Profile 1 path=E:\Luận Văn\.test-pure-light-profile4\Default lastActive=2026-12-04T04:41:34.368Z
+2026-12-04 04:47:27.612: [INFO] LastUsedProfileDir: E:\Luận Văn\.test-pure-light-profile4\Default
+2026-12-04 04:47:27.612: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Luận Văn\.test-pure-light-profile4\Default lastActive=2026-12-04T04:41:34.368Z
+2026-12-04 04:47:27.612: [INFO] VisibilityChanged: 0
+2026-12-04 04:47:27.640: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 04:47:27.640: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 04:47:27.640: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 04:47:27.640: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 04:47:27.641: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-04 04:47:36.377: [INFO] BookmarksSnapshot Shutdown total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 04:47:46.004: [INFO] CurrentProfilePath: E:\Luận Văn\.test-pure-light-profile4\Default
+2026-12-04 04:47:46.004: [INFO] Profiles total count: 1
+2026-12-04 04:47:46.004: [INFO] Profile: name=Profile 1 path=E:\Luận Văn\.test-pure-light-profile4\Default lastActive=2026-12-04T04:47:27.624Z
+2026-12-04 04:47:46.004: [INFO] LastUsedProfileDir: E:\Luận Văn\.test-pure-light-profile4\Default
+2026-12-04 04:47:46.004: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Luận Văn\.test-pure-light-profile4\Default lastActive=2026-12-04T04:47:27.624Z
+2026-12-04 04:47:46.004: [INFO] VisibilityChanged: 0
+2026-12-04 04:47:46.037: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 04:47:46.037: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 04:47:46.037: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 04:47:46.037: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 04:47:46.037: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-04 04:48:26.571: [INFO] BookmarksSnapshot Shutdown total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 04:48:44.774: [INFO] CurrentProfilePath: E:\Luận Văn\.test-pure-light-profile4\Default
+2026-12-04 04:48:44.774: [INFO] Profiles total count: 1
+2026-12-04 04:48:44.774: [INFO] Profile: name=Profile 1 path=E:\Luận Văn\.test-pure-light-profile4\Default lastActive=2026-12-04T04:47:46.018Z
+2026-12-04 04:48:44.774: [INFO] LastUsedProfileDir: E:\Luận Văn\.test-pure-light-profile4\Default
+2026-12-04 04:48:44.774: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Luận Văn\.test-pure-light-profile4\Default lastActive=2026-12-04T04:47:46.018Z
+2026-12-04 04:48:44.774: [INFO] VisibilityChanged: 0
+2026-12-04 04:48:44.801: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 04:48:44.801: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 04:48:44.801: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 04:48:44.801: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 04:48:44.802: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-04 04:49:21.236: [INFO] BookmarksSnapshot Shutdown total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1

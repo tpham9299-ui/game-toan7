@@ -1,0 +1,1344 @@
+{
+  "body": "x\nx²\n+\n=\nx²\n−\n3\nx\n3x²\n−2x\n5\n2x²\nx³\n+\nx²\n?\nx\n+\nx²\n+\n∑\nx³\n−\nπ\nπ\nTrang chủ\n1\n2\n3\n4\nThể chế hóa\nKỵ Sĩ Gương Đảo Chiều\nMàn 4 ▾\nHọc Trò\n100/100\n0%\nTUYỆT KỸ\nQUY LUẬT ĐÃ TÌM THẤY\n\nViện Trưởng chốt lại quy luật em vừa khám phá và ghi vào Sổ tay Ma pháp.\n\nTRANG 4 · BÍ KÍP CỔ NGỮ MÀN 4\nCộng, trừ đa thức một biến\nDấu “+” trước ngoặc: bỏ ngoặc, giữ nguyên dấu các hạng tử trong ngoặc.\nDấu “−” trước ngoặc: bỏ ngoặc và đổi dấu tất cả các hạng tử trong ngoặc.\nSau đó nhóm các hạng tử cùng bậc rồi thu gọn (cách viết theo hàng ngang).\nCách đặt theo cột dọc: viết hai đa thức thẳng cột theo từng bậc (bậc khuyết viết 0), rồi cộng hoặc trừ từng cột.\n3x2\t+ 2x\t− 1\n− x2\t+ 4x\t− 5\t(đã đổi dấu của Q)\n2x2\t+ 6x\t− 6\n(3x2 + 2x − 1) − (x2 − 4x + 5) = 3x2 + 2x − 1 − x2 + 4x − 5 = 2x2 + 6x − 6\nCẩn thận: 5x − (x − 2) = 4x + 2, không phải 4x − 2 (quên đổi dấu số 2). Và x3 + 2x − 5 cộng 3x2 − x + 4: hạng tử x3 không gộp với 3x2.\nGhi vào sổ và làm bài kiểm tra",
+  "els": [
+    {
+      "cls": "hud",
+      "tag": "HEADER",
+      "rect": [
+        0,
+        0,
+        1440,
+        61.47
+      ],
+      "txt": "Trang chủ\n1\n2\n3\n4\nThể chế hóa\nKỵ Sĩ Gương Đảo Chiều\nMàn 4 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "BUTTON",
+      "a": "quit",
+      "rect": [
+        17.27,
+        11.14,
+        161.13,
+        48.77
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "lbl",
+      "tag": "SPAN",
+      "rect": [
+        68.77,
+        22.45,
+        88.59,
+        26.13
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "phases",
+      "tag": "DIV",
+      "rect": [
+        190.58,
+        16.34,
+        230.02,
+        38.34
+      ],
+      "txt": "1\n2\n3\n4\nThể chế hóa",
+      "inner": [
+        195.05,
+        20.81,
+        221.08,
+        29.41
+      ]
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        195.05,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        197.66,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        228.13,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        230.73,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        261.2,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        263.81,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "ph on",
+      "tag": "SPAN",
+      "rect": [
+        294.28,
+        20.81,
+        121.84,
+        29.41
+      ],
+      "txt": "4\nThể chế hóa"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        296.89,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        327.36,
+        26.52,
+        82.67,
+        18
+      ],
+      "txt": "Thể chế hóa"
+    },
+    {
+      "cls": "foe",
+      "tag": "DIV",
+      "rect": [
+        805.13,
+        9.58,
+        330.97,
+        51.89
+      ],
+      "txt": "Kỵ Sĩ Gương Đảo Chiều"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        819.19,
+        16.14,
+        302.84,
+        21
+      ],
+      "txt": "Kỵ Sĩ Gương Đảo Chiều"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        819.19,
+        16.14,
+        174,
+        21
+      ],
+      "txt": "Kỵ Sĩ Gương Đảo Chiều"
+    },
+    {
+      "cls": "pips",
+      "tag": "SPAN",
+      "rect": [
+        1071.58,
+        17.41,
+        50.45,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1071.58,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1089.84,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1108.11,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp boss",
+      "tag": "DIV",
+      "rect": [
+        819.19,
+        39.75,
+        302.84,
+        12.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        822.19,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        822.19,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        822.19,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hud-r",
+      "tag": "DIV",
+      "rect": [
+        1148.28,
+        11.14,
+        274.45,
+        48.77
+      ],
+      "txt": "Màn 4 ▾"
+    },
+    {
+      "cls": "btn btn-ghost icon-btn",
+      "tag": "BUTTON",
+      "a": "book",
+      "rect": [
+        1148.28,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "demo-pick",
+      "tag": "DETAILS",
+      "rect": [
+        1194.44,
+        11.14,
+        89.83,
+        48.77
+      ],
+      "txt": "Màn 4 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "SUMMARY",
+      "rect": [
+        1194.44,
+        11.14,
+        89.83,
+        48.77
+      ],
+      "txt": "Màn 4 ▾"
+    },
+    {
+      "cls": "demo-stages",
+      "tag": "NAV",
+      "rect": [
+        1135.77,
+        66.86,
+        148.5,
+        272.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "1",
+      "rect": [
+        1148.47,
+        73.95,
+        123.09,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "2",
+      "rect": [
+        1151.53,
+        111.39,
+        116.95,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "3",
+      "rect": [
+        1152.28,
+        148.83,
+        115.45,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "4",
+      "rect": [
+        1146.48,
+        186.27,
+        127.05,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "5",
+      "rect": [
+        1142.86,
+        223.7,
+        134.31,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "wardrobe",
+      "rect": [
+        1171.69,
+        261.14,
+        76.64,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "gv",
+      "rect": [
+        1154.97,
+        298.58,
+        110.08,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "sfx",
+      "rect": [
+        1290.36,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "music",
+      "rect": [
+        1336.52,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "fx",
+      "rect": [
+        1382.67,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "scene",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ\nQUY LUẬT ĐÃ TÌM THẤY"
+    },
+    {
+      "cls": "b25-canvas",
+      "tag": "CANVAS",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-boss",
+      "tag": "DIV",
+      "rect": [
+        864.19,
+        202.59,
+        147.59,
+        238.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ward",
+      "tag": "DIV",
+      "crack": "3",
+      "rect": [
+        856.8,
+        178.8,
+        162.39,
+        261.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-hero",
+      "tag": "DIV",
+      "rect": [
+        460.39,
+        268.39,
+        106.8,
+        172.19
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "plate hhud",
+      "tag": "DIV",
+      "rect": [
+        17.27,
+        72.28,
+        299.84,
+        61.2
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "ava",
+      "tag": "DIV",
+      "rect": [
+        22.61,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "CANVAS",
+      "rect": [
+        24.61,
+        79.63,
+        46.52,
+        46.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hbar",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        27.14
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        16
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        82.7,
+        91.31,
+        47.48,
+        13.41
+      ],
+      "txt": "Học Trò"
+    },
+    {
+      "cls": "hn",
+      "tag": "SPAN",
+      "rect": [
+        193.72,
+        89.31,
+        54.47,
+        16
+      ],
+      "txt": "100/100"
+    },
+    {
+      "cls": "hp hero",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        107.05,
+        165.48,
+        9.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ult",
+      "tag": "BUTTON",
+      "rect": [
+        257.77,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": "0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        273.17,
+        96.61,
+        19.7,
+        12.55
+      ],
+      "txt": "0%"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        251.23,
+        123.03,
+        63.58,
+        15.91
+      ],
+      "txt": "TUYỆT KỸ"
+    },
+    {
+      "cls": "stele",
+      "tag": "DIV",
+      "rect": [
+        571.94,
+        72.28,
+        296.13,
+        30.36
+      ],
+      "txt": "QUY LUẬT ĐÃ TÌM THẤY"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        641.39,
+        79.2,
+        157.22,
+        12.53
+      ],
+      "txt": "QUY LUẬT ĐÃ TÌM THẤY"
+    },
+    {
+      "cls": "panel",
+      "tag": "DIV",
+      "rect": [
+        110.3,
+        458.88,
+        1219.39,
+        343.13
+      ],
+      "txt": "Viện Trưởng chốt lại quy luật em vừa khám phá và ghi vào Sổ tay Ma pháp.\n\nTRANG 4 · BÍ KÍP CỔ NGỮ MÀN 4\nCộng, trừ đa thức một biến\nDấu “+” trước "
+    },
+    {
+      "cls": "",
+      "tag": "P",
+      "rect": [
+        127.3,
+        465.88,
+        1173.39,
+        18.22
+      ],
+      "txt": "Viện Trưởng chốt lại quy luật em vừa khám phá và ghi vào Sổ tay Ma pháp."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        465.28,
+        465.88,
+        81.7,
+        18
+      ],
+      "txt": "Viện Trưởng"
+    },
+    {
+      "cls": "host b25-scroll",
+      "tag": "DIV",
+      "rect": [
+        127.3,
+        490.09,
+        1185.39,
+        302.91
+      ],
+      "txt": "TRANG 4 · BÍ KÍP CỔ NGỮ MÀN 4\nCộng, trừ đa thức một biến\nDấu “+” trước ngoặc: bỏ ngoặc, giữ nguyên dấu các hạng tử trong ngoặc.\nDấu “−” trước ngo"
+    },
+    {
+      "cls": "page",
+      "tag": "ARTICLE",
+      "page": "4",
+      "rect": [
+        134.25,
+        497.92,
+        1171.48,
+        260.81
+      ],
+      "txt": "TRANG 4 · BÍ KÍP CỔ NGỮ MÀN 4\nCộng, trừ đa thức một biến\nDấu “+” trước ngoặc: bỏ ngoặc, giữ nguyên dấu các hạng tử trong ngoặc.\nDấu “−” trước ngo"
+    },
+    {
+      "cls": "pgno",
+      "tag": "SMALL",
+      "rect": [
+        147.89,
+        510.41,
+        1144.2,
+        12.77
+      ],
+      "txt": "TRANG 4 · BÍ KÍP CỔ NGỮ MÀN 4"
+    },
+    {
+      "cls": "",
+      "tag": "H3",
+      "rect": [
+        147.89,
+        524.89,
+        1144.2,
+        17.23
+      ],
+      "txt": "Cộng, trừ đa thức một biến"
+    },
+    {
+      "cls": "",
+      "tag": "UL",
+      "rect": [
+        147.89,
+        546.72,
+        1144.2,
+        146.08
+      ],
+      "txt": "Dấu “+” trước ngoặc: bỏ ngoặc, giữ nguyên dấu các hạng tử trong ngoặc.\nDấu “−” trước ngoặc: bỏ ngoặc và đổi dấu tất cả các hạng tử trong ngoặc.\nS",
+      "inner": [
+        160.53,
+        546.72,
+        1131.56,
+        146.08
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        160.53,
+        546.72,
+        1131.56,
+        17.25
+      ],
+      "txt": "Dấu “+” trước ngoặc: bỏ ngoặc, giữ nguyên dấu các hạng tử trong ngoặc."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        338.33,
+        547.72,
+        86.75,
+        14
+      ],
+      "txt": "giữ nguyên dấu"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        160.53,
+        567.41,
+        1131.56,
+        17.25
+      ],
+      "txt": "Dấu “−” trước ngoặc: bỏ ngoặc và đổi dấu tất cả các hạng tử trong ngoặc."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        351.7,
+        568.41,
+        81.33,
+        14
+      ],
+      "txt": "đổi dấu tất cả"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        160.53,
+        588.09,
+        1131.56,
+        17.25
+      ],
+      "txt": "Sau đó nhóm các hạng tử cùng bậc rồi thu gọn (cách viết theo hàng ngang)."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        202.09,
+        589.09,
+        158.81,
+        14
+      ],
+      "txt": "nhóm các hạng tử cùng bậc"
+    },
+    {
+      "cls": "",
+      "tag": "LI",
+      "rect": [
+        160.53,
+        608.78,
+        1131.56,
+        84.02
+      ],
+      "txt": "Cách đặt theo cột dọc: viết hai đa thức thẳng cột theo từng bậc (bậc khuyết viết 0), rồi cộng hoặc trừ từng cột.\n3x2\t+ 2x\t− 1\n− x2\t+ 4x\t− 5\t(đã đ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        160.53,
+        609.78,
+        134.64,
+        14
+      ],
+      "txt": "Cách đặt theo cột dọc:"
+    },
+    {
+      "cls": "colcalc",
+      "tag": "TABLE",
+      "rect": [
+        160.53,
+        631.77,
+        208.47,
+        61.03
+      ],
+      "txt": "3x2\t+ 2x\t− 1\n− x2\t+ 4x\t− 5\t(đã đổi dấu của Q)\n2x2\t+ 6x\t− 6"
+    },
+    {
+      "cls": "",
+      "tag": "TBODY",
+      "rect": [
+        160.53,
+        631.77,
+        208.47,
+        61.03
+      ],
+      "txt": "3x2\t+ 2x\t− 1\n− x2\t+ 4x\t− 5\t(đã đổi dấu của Q)\n2x2\t+ 6x\t− 6"
+    },
+    {
+      "cls": "",
+      "tag": "TR",
+      "rect": [
+        160.53,
+        631.77,
+        208.47,
+        19.44
+      ],
+      "txt": "3x2\t+ 2x\t− 1"
+    },
+    {
+      "cls": "",
+      "tag": "TD",
+      "rect": [
+        160.53,
+        631.77,
+        36.86,
+        19.44
+      ],
+      "txt": "3x2"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        178.09,
+        633.48,
+        7.3,
+        16
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        185.39,
+        634.17,
+        5.11,
+        10
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "TD",
+      "rect": [
+        197.39,
+        631.77,
+        40.19,
+        19.44
+      ],
+      "txt": "+ 2x"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        223.39,
+        633.48,
+        7.3,
+        16
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "",
+      "tag": "TD",
+      "rect": [
+        237.58,
+        631.77,
+        32.81,
+        19.44
+      ],
+      "txt": "− 1"
+    },
+    {
+      "cls": "",
+      "tag": "TR",
+      "rect": [
+        160.53,
+        651.2,
+        208.47,
+        19.94
+      ],
+      "txt": "− x2\t+ 4x\t− 5\t(đã đổi dấu của Q)"
+    },
+    {
+      "cls": "",
+      "tag": "TD",
+      "rect": [
+        160.53,
+        651.2,
+        36.86,
+        19.94
+      ],
+      "txt": "− x2"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        178.09,
+        652.92,
+        7.3,
+        16
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        185.39,
+        653.61,
+        5.11,
+        10
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "TD",
+      "rect": [
+        197.39,
+        651.2,
+        40.19,
+        19.94
+      ],
+      "txt": "+ 4x"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        223.39,
+        652.92,
+        7.3,
+        16
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "",
+      "tag": "TD",
+      "rect": [
+        237.58,
+        651.2,
+        32.81,
+        19.94
+      ],
+      "txt": "− 5"
+    },
+    {
+      "cls": "cm",
+      "tag": "TD",
+      "rect": [
+        270.39,
+        651.2,
+        98.61,
+        19.94
+      ],
+      "txt": "(đã đổi dấu của Q)"
+    },
+    {
+      "cls": "sum",
+      "tag": "TR",
+      "rect": [
+        160.53,
+        671.14,
+        208.47,
+        21.66
+      ],
+      "txt": "2x2\t+ 6x\t− 6"
+    },
+    {
+      "cls": "",
+      "tag": "TD",
+      "rect": [
+        160.53,
+        671.14,
+        36.86,
+        21.66
+      ],
+      "txt": "2x2"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        178.09,
+        675.08,
+        7.3,
+        16
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        185.39,
+        675.77,
+        5.11,
+        10
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "TD",
+      "rect": [
+        197.39,
+        671.14,
+        40.19,
+        21.66
+      ],
+      "txt": "+ 6x"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        223.39,
+        675.08,
+        7.3,
+        16
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "",
+      "tag": "TD",
+      "rect": [
+        237.58,
+        671.14,
+        32.81,
+        21.66
+      ],
+      "txt": "− 6"
+    },
+    {
+      "cls": "ex",
+      "tag": "DIV",
+      "rect": [
+        147.89,
+        699.11,
+        1144.2,
+        25.19
+      ],
+      "txt": "(3x2 + 2x − 1) − (x2 − 4x + 5) = 3x2 + 2x − 1 − x2 + 4x − 5 = 2x2 + 6x − 6"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        175.56,
+        704.17,
+        5.28,
+        10
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        260.38,
+        704.17,
+        5.28,
+        10
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        353.16,
+        704.17,
+        5.28,
+        10
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        426.88,
+        704.17,
+        5.28,
+        10
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        514.19,
+        704.17,
+        5.28,
+        10
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "trap",
+      "tag": "DIV",
+      "rect": [
+        147.89,
+        730.03,
+        1144.2,
+        16.22
+      ],
+      "txt": "Cẩn thận: 5x − (x − 2) = 4x + 2, không phải 4x − 2 (quên đổi dấu số 2). Và x3 + 2x − 5 cộng 3x2 − x + 4: hạng tử x3 không gộp với 3x2.",
+      "inner": [
+        147.89,
+        731.03,
+        685.2,
+        14
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        147.89,
+        731.03,
+        53.06,
+        14
+      ],
+      "txt": "Cẩn thận:"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        539.83,
+        731.17,
+        4.56,
+        9
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        632.73,
+        731.17,
+        4.5,
+        9
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        728.39,
+        731.17,
+        4.56,
+        9
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        825.5,
+        731.17,
+        4.5,
+        9
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "row end",
+      "tag": "DIV",
+      "rect": [
+        134.25,
+        771.38,
+        1171.48,
+        23.75
+      ],
+      "txt": "Ghi vào sổ và làm bài kiểm tra"
+    },
+    {
+      "cls": "btn btn-gold",
+      "tag": "BUTTON",
+      "a": "quiz",
+      "rect": [
+        1138.92,
+        771.38,
+        166.81,
+        23.75
+      ],
+      "txt": "Ghi vào sổ và làm bài kiểm tra"
+    }
+  ],
+  "stage": 4,
+  "phase": 4,
+  "correct": 0,
+  "round": {
+    "choiceSeed": [
+      "HS01",
+      "7A1",
+      1,
+      3
+    ],
+    "type": "merge",
+    "pb": {
+      "op": "+",
+      "A": [
+        -3,
+        -2,
+        5
+      ],
+      "B": [
+        -2,
+        3,
+        -4
+      ]
+    },
+    "terms": [
+      {
+        "c": 5,
+        "d": 2
+      },
+      {
+        "c": -2,
+        "d": 1
+      },
+      {
+        "c": -3,
+        "d": 0
+      },
+      {
+        "c": -4,
+        "d": 2
+      },
+      {
+        "c": 3,
+        "d": 1
+      },
+      {
+        "c": -2,
+        "d": 0
+      }
+    ],
+    "hint": "Cộng hệ số của các hạng tử cùng bậc."
+  }
+}

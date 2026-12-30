@@ -1,0 +1,872 @@
+{
+  "body": "x\nx²\n+\n=\nx²\n−\n3\nx\n3x²\n−2x\n5\n2x²\nx³\n+\nx²\n?\nx\n+\nx²\n+\n∑\nx³\n−\nπ\nπ\nTrang chủ\n1\n2\n3\nHợp thức hóa\n4\nĐại Ma Vương Zero\n\n⚠ SẮP TUNG CHIÊU CUỐI — Trả lời đúng để cắt chiêu\n\nMàn 3 ▾\nHọc Trò\n90/100\n0%\nTUYỆT KỸ\nĐẠI MA VƯƠNG ZERO TUYÊN BỐ\n“Muốn tìm nghiệm của P(x) = 2x − 6, ta thay x = 0 được P(0) = −6, vậy −6 là nghiệm.”\n\nKiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng.\n\nSai, vì nghiệm là giá trị của x làm P(x) = 0; ở đây P(3) = 2·3 − 6 = 0 nên x = 3 mới là nghiệm.\nSai, vì phải chọn x = 0 làm nghiệm để hạng tử 2x bằng 0.\nĐúng, vì giá trị của đa thức khi thay x = 0 chính là nghiệm của đa thức.",
+  "els": [
+    {
+      "cls": "hud",
+      "tag": "HEADER",
+      "rect": [
+        0,
+        0,
+        1440,
+        92.78
+      ],
+      "txt": "Trang chủ\n1\n2\n3\nHợp thức hóa\n4\nĐại Ma Vương Zero\n\n⚠ SẮP TUNG CHIÊU CUỐI — Trả lời đúng để cắt chiêu\n\nMàn 3 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "BUTTON",
+      "a": "quit",
+      "rect": [
+        17.27,
+        26.8,
+        161.13,
+        48.77
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "lbl",
+      "tag": "SPAN",
+      "rect": [
+        68.77,
+        38.11,
+        88.59,
+        26.13
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "phases",
+      "tag": "DIV",
+      "rect": [
+        190.58,
+        32,
+        237.77,
+        38.34
+      ],
+      "txt": "1\n2\n3\nHợp thức hóa\n4",
+      "inner": [
+        195.05,
+        36.47,
+        228.83,
+        29.41
+      ]
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        195.05,
+        36.47,
+        30.47,
+        29.41
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        197.66,
+        38.55,
+        25.25,
+        25.25
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        228.13,
+        36.47,
+        30.47,
+        29.41
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        230.73,
+        38.55,
+        25.25,
+        25.25
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "ph on",
+      "tag": "SPAN",
+      "rect": [
+        261.2,
+        36.47,
+        129.59,
+        29.41
+      ],
+      "txt": "3\nHợp thức hóa"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        263.81,
+        38.55,
+        25.25,
+        25.25
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        294.28,
+        42.17,
+        90.42,
+        18
+      ],
+      "txt": "Hợp thức hóa"
+    },
+    {
+      "cls": "ph ",
+      "tag": "SPAN",
+      "rect": [
+        393.41,
+        36.47,
+        30.47,
+        29.41
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        396.02,
+        38.55,
+        25.25,
+        25.25
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "foe",
+      "tag": "DIV",
+      "rect": [
+        805.72,
+        9.58,
+        330.97,
+        83.2
+      ],
+      "txt": "Đại Ma Vương Zero\n\n⚠ SẮP TUNG CHIÊU CUỐI — Trả lời đúng để cắt chiêu"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        819.78,
+        16.14,
+        302.84,
+        21
+      ],
+      "txt": "Đại Ma Vương Zero"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        819.78,
+        16.14,
+        142.94,
+        21
+      ],
+      "txt": "Đại Ma Vương Zero"
+    },
+    {
+      "cls": "pips",
+      "tag": "SPAN",
+      "rect": [
+        1053.91,
+        17.41,
+        68.72,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1053.91,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1072.17,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1090.44,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1108.7,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp boss",
+      "tag": "DIV",
+      "rect": [
+        819.78,
+        39.75,
+        302.84,
+        12.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        822.78,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        822.78,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        822.78,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "warn",
+      "tag": "P",
+      "rect": [
+        819.78,
+        56.98,
+        302.84,
+        26.97
+      ],
+      "txt": "⚠ SẮP TUNG CHIÊU CUỐI — Trả lời đúng để cắt chiêu"
+    },
+    {
+      "cls": "hud-r",
+      "tag": "DIV",
+      "rect": [
+        1148.88,
+        26.8,
+        273.86,
+        48.77
+      ],
+      "txt": "Màn 3 ▾"
+    },
+    {
+      "cls": "btn btn-ghost icon-btn",
+      "tag": "BUTTON",
+      "a": "book",
+      "rect": [
+        1148.88,
+        26.8,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "demo-pick",
+      "tag": "DETAILS",
+      "rect": [
+        1195.03,
+        26.8,
+        89.23,
+        48.77
+      ],
+      "txt": "Màn 3 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "SUMMARY",
+      "rect": [
+        1195.03,
+        26.8,
+        89.23,
+        48.77
+      ],
+      "txt": "Màn 3 ▾"
+    },
+    {
+      "cls": "demo-stages",
+      "tag": "NAV",
+      "rect": [
+        1135.77,
+        82.52,
+        148.5,
+        272.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "1",
+      "rect": [
+        1148.47,
+        89.61,
+        123.09,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "2",
+      "rect": [
+        1151.53,
+        127.05,
+        116.95,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "3",
+      "rect": [
+        1152.28,
+        164.48,
+        115.45,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "4",
+      "rect": [
+        1146.48,
+        201.92,
+        127.05,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "5",
+      "rect": [
+        1142.86,
+        239.36,
+        134.31,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "wardrobe",
+      "rect": [
+        1171.69,
+        276.8,
+        76.64,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "gv",
+      "rect": [
+        1154.97,
+        314.23,
+        110.08,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "sfx",
+      "rect": [
+        1290.36,
+        26.8,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "music",
+      "rect": [
+        1336.52,
+        26.8,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "fx",
+      "rect": [
+        1382.67,
+        26.8,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "scene",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": "Học Trò\n90/100\n0%\nTUYỆT KỸ\nĐẠI MA VƯƠNG ZERO TUYÊN BỐ\n“Muốn tìm nghiệm của P(x) = 2x − 6, ta thay x = 0 được P(0) = −6, vậy −6 là nghiệm.”"
+    },
+    {
+      "cls": "b25-canvas",
+      "tag": "CANVAS",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-boss",
+      "tag": "DIV",
+      "rect": [
+        920.5,
+        224.8,
+        254.19,
+        410
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ward",
+      "tag": "DIV",
+      "crack": "3",
+      "rect": [
+        907.69,
+        183.8,
+        279.59,
+        451
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-hero",
+      "tag": "DIV",
+      "rect": [
+        321.3,
+        372.89,
+        162.39,
+        261.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "plate hhud",
+      "tag": "DIV",
+      "rect": [
+        17.27,
+        91.45,
+        299.84,
+        61.2
+      ],
+      "txt": "Học Trò\n90/100\n0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "ava",
+      "tag": "DIV",
+      "rect": [
+        22.61,
+        96.8,
+        50.52,
+        50.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "CANVAS",
+      "rect": [
+        24.61,
+        98.8,
+        46.52,
+        46.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hbar",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        108.48,
+        165.48,
+        27.14
+      ],
+      "txt": "Học Trò\n90/100"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        82.7,
+        108.48,
+        165.48,
+        16
+      ],
+      "txt": "Học Trò\n90/100"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        82.7,
+        110.48,
+        47.48,
+        13.41
+      ],
+      "txt": "Học Trò"
+    },
+    {
+      "cls": "hn",
+      "tag": "SPAN",
+      "rect": [
+        199.38,
+        108.48,
+        48.81,
+        16
+      ],
+      "txt": "90/100"
+    },
+    {
+      "cls": "hp hero",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        126.22,
+        165.48,
+        9.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        85.7,
+        129.22,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        85.7,
+        129.22,
+        143.53,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        85.7,
+        129.22,
+        143.53,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ult",
+      "tag": "BUTTON",
+      "rect": [
+        257.77,
+        96.8,
+        50.52,
+        50.52
+      ],
+      "txt": "0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        273.17,
+        115.78,
+        19.7,
+        12.55
+      ],
+      "txt": "0%"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        251.23,
+        142.2,
+        63.58,
+        15.91
+      ],
+      "txt": "TUYỆT KỸ"
+    },
+    {
+      "cls": "stele",
+      "tag": "DIV",
+      "rect": [
+        325.11,
+        91.45,
+        801.31,
+        84.61
+      ],
+      "txt": "ĐẠI MA VƯƠNG ZERO TUYÊN BỐ\n“Muốn tìm nghiệm của P(x) = 2x − 6, ta thay x = 0 được P(0) = −6, vậy −6 là nghiệm.”"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        621.7,
+        98.38,
+        208.13,
+        12.53
+      ],
+      "txt": "ĐẠI MA VƯƠNG ZERO TUYÊN BỐ"
+    },
+    {
+      "cls": "pb",
+      "tag": "DIV",
+      "rect": [
+        355.72,
+        113.5,
+        740.09,
+        54.25
+      ],
+      "txt": "“Muốn tìm nghiệm của P(x) = 2x − 6, ta thay x = 0 được P(0) = −6, vậy −6 là nghiệm.”",
+      "inner": [
+        366.39,
+        113.5,
+        718.73,
+        54.13
+      ]
+    },
+    {
+      "cls": "panel",
+      "tag": "DIV",
+      "rect": [
+        110.3,
+        656.38,
+        1219.39,
+        145.63
+      ],
+      "txt": "Kiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng.\n\nSai, vì nghiệm là giá trị của x làm P(x) = 0; ở đây P(3) = 2·3 − 6 = 0 nên x = 3 m"
+    },
+    {
+      "cls": "",
+      "tag": "P",
+      "rect": [
+        127.3,
+        663.38,
+        1173.39,
+        18.22
+      ],
+      "txt": "Kiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        512.69,
+        663.38,
+        199.05,
+        18
+      ],
+      "txt": "Kiểm tra lập luận của Thủ lĩnh"
+    },
+    {
+      "cls": "host",
+      "tag": "DIV",
+      "rect": [
+        127.3,
+        687.59,
+        1185.39,
+        105.41
+      ],
+      "txt": "Sai, vì nghiệm là giá trị của x làm P(x) = 0; ở đây P(3) = 2·3 − 6 = 0 nên x = 3 mới là nghiệm.\nSai, vì phải chọn x = 0 làm nghiệm để hạng tử 2x "
+    },
+    {
+      "cls": "stmts reasoning",
+      "tag": "DIV",
+      "rect": [
+        134.25,
+        695.42,
+        1171.48,
+        95.58
+      ],
+      "txt": "Sai, vì nghiệm là giá trị của x làm P(x) = 0; ở đây P(3) = 2·3 − 6 = 0 nên x = 3 mới là nghiệm.\nSai, vì phải chọn x = 0 làm nghiệm để hạng tử 2x "
+    },
+    {
+      "cls": "stmt",
+      "tag": "BUTTON",
+      "i": "2",
+      "rect": [
+        134.25,
+        695.42,
+        382.95,
+        95.58
+      ],
+      "txt": "Sai, vì nghiệm là giá trị của x làm P(x) = 0; ở đây P(3) = 2·3 − 6 = 0 nên x = 3 mới là nghiệm."
+    },
+    {
+      "cls": "stmt",
+      "tag": "BUTTON",
+      "i": "1",
+      "rect": [
+        528.52,
+        695.42,
+        382.95,
+        95.58
+      ],
+      "txt": "Sai, vì phải chọn x = 0 làm nghiệm để hạng tử 2x bằng 0."
+    },
+    {
+      "cls": "stmt",
+      "tag": "BUTTON",
+      "i": "0",
+      "rect": [
+        922.78,
+        695.42,
+        382.95,
+        95.58
+      ],
+      "txt": "Đúng, vì giá trị của đa thức khi thay x = 0 chính là nghiệm của đa thức."
+    }
+  ],
+  "stage": 3,
+  "phase": 3,
+  "correct": 2,
+  "round": {
+    "type": "seal",
+    "poly": [
+      8,
+      2
+    ],
+    "gems": [
+      2,
+      -4,
+      0,
+      -1,
+      3,
+      6,
+      5
+    ],
+    "options": [
+      {
+        "v": 2,
+        "code": "ERR_WRONG_ROOT",
+        "ok": false
+      },
+      {
+        "v": -4,
+        "code": null,
+        "ok": true
+      },
+      {
+        "v": 0,
+        "code": "ERR_WRONG_ROOT",
+        "ok": false
+      },
+      {
+        "v": -1,
+        "code": "ERR_WRONG_ROOT",
+        "ok": false
+      },
+      {
+        "v": 3,
+        "code": "ERR_WRONG_ROOT",
+        "ok": false
+      },
+      {
+        "v": 6,
+        "code": "ERR_WRONG_ROOT",
+        "ok": false
+      },
+      {
+        "v": 5,
+        "code": "ERR_WRONG_ROOT",
+        "ok": false
+      }
+    ],
+    "need": 1,
+    "hint": "Thế từng giá trị vào đa thức. Với x², em có thể dùng tính chất bình phương không âm."
+  }
+}

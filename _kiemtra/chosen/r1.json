@@ -1,0 +1,920 @@
+{
+  "body": "x\nx²\n+\n=\nx²\n−\n3\nx\n3x²\n−2x\n5\n2x²\nx³\n+\nx²\n?\nx\n+\nx²\n+\n∑\nx³\n−\nπ\nπ\nTrang chủ\n1\n2\n3\nHợp thức hóa\n4\nGolem Đá Cổ Ngữ\nMàn 1 ▾\nHọc Trò\n100/100\n0%\nTUYỆT KỸ\nGOLEM ĐÁ CỔ NGỮ TUYÊN BỐ\n“Khi x = −3, giá trị của x2 + 2x là −32 + 2·(−3) = −9 − 6 = −15.”\n\nKiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng.\n\nSai, vì (−3)2 = 9 và 2·(−3) = 6 nên kết quả là 15.\nĐúng, vì bình phương một số âm vẫn là số âm nên (−3)2 = −9.\nSai, vì (−3)2 = 9 nên giá trị đúng là 9 − 6 = 3.",
+  "els": [
+    {
+      "cls": "hud",
+      "tag": "HEADER",
+      "rect": [
+        0,
+        0,
+        1440,
+        61.47
+      ],
+      "txt": "Trang chủ\n1\n2\n3\nHợp thức hóa\n4\nGolem Đá Cổ Ngữ\nMàn 1 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "BUTTON",
+      "a": "quit",
+      "rect": [
+        17.27,
+        11.14,
+        161.13,
+        48.77
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "lbl",
+      "tag": "SPAN",
+      "rect": [
+        68.77,
+        22.45,
+        88.59,
+        26.13
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "phases",
+      "tag": "DIV",
+      "rect": [
+        190.58,
+        16.34,
+        237.77,
+        38.34
+      ],
+      "txt": "1\n2\n3\nHợp thức hóa\n4",
+      "inner": [
+        195.05,
+        20.81,
+        228.83,
+        29.41
+      ]
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        195.05,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        197.66,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        228.13,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        230.73,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "ph on",
+      "tag": "SPAN",
+      "rect": [
+        261.2,
+        20.81,
+        129.59,
+        29.41
+      ],
+      "txt": "3\nHợp thức hóa"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        263.81,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        294.28,
+        26.52,
+        90.42,
+        18
+      ],
+      "txt": "Hợp thức hóa"
+    },
+    {
+      "cls": "ph ",
+      "tag": "SPAN",
+      "rect": [
+        393.41,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        396.02,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "foe",
+      "tag": "DIV",
+      "rect": [
+        809.41,
+        9.58,
+        330.97,
+        51.89
+      ],
+      "txt": "Golem Đá Cổ Ngữ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        823.47,
+        16.14,
+        302.84,
+        21
+      ],
+      "txt": "Golem Đá Cổ Ngữ"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        823.47,
+        16.14,
+        131.2,
+        21
+      ],
+      "txt": "Golem Đá Cổ Ngữ"
+    },
+    {
+      "cls": "pips",
+      "tag": "SPAN",
+      "rect": [
+        1075.86,
+        17.41,
+        50.45,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1075.86,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1094.13,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1112.39,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp boss",
+      "tag": "DIV",
+      "rect": [
+        823.47,
+        39.75,
+        302.84,
+        12.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        826.47,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        826.47,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        826.47,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hud-r",
+      "tag": "DIV",
+      "rect": [
+        1152.56,
+        11.14,
+        270.17,
+        48.77
+      ],
+      "txt": "Màn 1 ▾"
+    },
+    {
+      "cls": "btn btn-ghost icon-btn",
+      "tag": "BUTTON",
+      "a": "book",
+      "rect": [
+        1152.56,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "demo-pick",
+      "tag": "DETAILS",
+      "rect": [
+        1198.72,
+        11.14,
+        85.55,
+        48.77
+      ],
+      "txt": "Màn 1 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "SUMMARY",
+      "rect": [
+        1198.72,
+        11.14,
+        85.55,
+        48.77
+      ],
+      "txt": "Màn 1 ▾"
+    },
+    {
+      "cls": "demo-stages",
+      "tag": "NAV",
+      "rect": [
+        1135.77,
+        66.86,
+        148.5,
+        272.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "1",
+      "rect": [
+        1148.47,
+        73.95,
+        123.09,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "2",
+      "rect": [
+        1151.53,
+        111.39,
+        116.95,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "3",
+      "rect": [
+        1152.28,
+        148.83,
+        115.45,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "4",
+      "rect": [
+        1146.48,
+        186.27,
+        127.05,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "5",
+      "rect": [
+        1142.86,
+        223.7,
+        134.31,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "wardrobe",
+      "rect": [
+        1171.69,
+        261.14,
+        76.64,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "gv",
+      "rect": [
+        1154.97,
+        298.58,
+        110.08,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "sfx",
+      "rect": [
+        1290.36,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "music",
+      "rect": [
+        1336.52,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "fx",
+      "rect": [
+        1382.67,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "scene",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ\nGOLEM ĐÁ CỔ NGỮ TUYÊN BỐ\n“Khi x = −3, giá trị của x2 + 2x là −32 + 2·(−3) = −9 − 6 = −15.”"
+    },
+    {
+      "cls": "b25-canvas",
+      "tag": "CANVAS",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-boss",
+      "tag": "DIV",
+      "rect": [
+        967.09,
+        258.8,
+        252.19,
+        406.69
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ward",
+      "tag": "DIV",
+      "crack": "3",
+      "rect": [
+        954.5,
+        218.09,
+        277.39,
+        447.39
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-hero",
+      "tag": "DIV",
+      "rect": [
+        259.5,
+        364.89,
+        186.39,
+        300.59
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "plate hhud",
+      "tag": "DIV",
+      "rect": [
+        17.27,
+        72.28,
+        299.84,
+        61.2
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "ava",
+      "tag": "DIV",
+      "rect": [
+        22.61,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "CANVAS",
+      "rect": [
+        24.61,
+        79.63,
+        46.52,
+        46.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hbar",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        27.14
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        16
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        82.7,
+        91.31,
+        47.48,
+        13.41
+      ],
+      "txt": "Học Trò"
+    },
+    {
+      "cls": "hn",
+      "tag": "SPAN",
+      "rect": [
+        193.72,
+        89.31,
+        54.47,
+        16
+      ],
+      "txt": "100/100"
+    },
+    {
+      "cls": "hp hero",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        107.05,
+        165.48,
+        9.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ult",
+      "tag": "BUTTON",
+      "rect": [
+        257.77,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": "0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        273.17,
+        96.61,
+        19.7,
+        12.55
+      ],
+      "txt": "0%"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        251.23,
+        123.03,
+        63.58,
+        15.91
+      ],
+      "txt": "TUYỆT KỸ"
+    },
+    {
+      "cls": "stele",
+      "tag": "DIV",
+      "rect": [
+        331.84,
+        72.28,
+        776.31,
+        57.48
+      ],
+      "txt": "GOLEM ĐÁ CỔ NGỮ TUYÊN BỐ\n“Khi x = −3, giá trị của x2 + 2x là −32 + 2·(−3) = −9 − 6 = −15.”"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        622.09,
+        79.2,
+        195.8,
+        12.53
+      ],
+      "txt": "GOLEM ĐÁ CỔ NGỮ TUYÊN BỐ"
+    },
+    {
+      "cls": "pb",
+      "tag": "DIV",
+      "rect": [
+        362.45,
+        94.33,
+        715.09,
+        27.13
+      ],
+      "txt": "“Khi x = −3, giá trị của x2 + 2x là −32 + 2·(−3) = −9 − 6 = −15.”",
+      "inner": [
+        362.45,
+        94.33,
+        715.09,
+        27
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        643.09,
+        95.83,
+        8.95,
+        16
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        774.78,
+        95.83,
+        8.95,
+        16
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "panel",
+      "tag": "DIV",
+      "rect": [
+        110.3,
+        680.77,
+        1219.39,
+        121.23
+      ],
+      "txt": "Kiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng.\n\nSai, vì (−3)2 = 9 và 2·(−3) = 6 nên kết quả là 15.\nĐúng, vì bình phương một số âm "
+    },
+    {
+      "cls": "",
+      "tag": "P",
+      "rect": [
+        127.3,
+        687.77,
+        1173.39,
+        18.22
+      ],
+      "txt": "Kiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        512.69,
+        687.77,
+        199.05,
+        18
+      ],
+      "txt": "Kiểm tra lập luận của Thủ lĩnh"
+    },
+    {
+      "cls": "host",
+      "tag": "DIV",
+      "rect": [
+        127.3,
+        711.98,
+        1185.39,
+        81.02
+      ],
+      "txt": "Sai, vì (−3)2 = 9 và 2·(−3) = 6 nên kết quả là 15.\nĐúng, vì bình phương một số âm vẫn là số âm nên (−3)2 = −9.\nSai, vì (−3)2 = 9 nên giá trị đúng"
+    },
+    {
+      "cls": "stmts reasoning",
+      "tag": "DIV",
+      "rect": [
+        134.25,
+        719.81,
+        1171.48,
+        71.19
+      ],
+      "txt": "Sai, vì (−3)2 = 9 và 2·(−3) = 6 nên kết quả là 15.\nĐúng, vì bình phương một số âm vẫn là số âm nên (−3)2 = −9.\nSai, vì (−3)2 = 9 nên giá trị đúng"
+    },
+    {
+      "cls": "stmt",
+      "tag": "BUTTON",
+      "i": "2",
+      "rect": [
+        134.25,
+        719.81,
+        382.95,
+        71.19
+      ],
+      "txt": "Sai, vì (−3)2 = 9 và 2·(−3) = 6 nên kết quả là 15."
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        242.03,
+        730.28,
+        7.27,
+        14
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "stmt",
+      "tag": "BUTTON",
+      "i": "0",
+      "rect": [
+        528.52,
+        719.81,
+        382.95,
+        71.19
+      ],
+      "txt": "Đúng, vì bình phương một số âm vẫn là số âm nên (−3)2 = −9."
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        646.83,
+        754.67,
+        7.27,
+        14
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "stmt",
+      "tag": "BUTTON",
+      "i": "1",
+      "rect": [
+        922.78,
+        719.81,
+        382.95,
+        71.19
+      ],
+      "txt": "Sai, vì (−3)2 = 9 nên giá trị đúng là 9 − 6 = 3."
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        1030.56,
+        730.28,
+        7.27,
+        14
+      ],
+      "txt": "2"
+    }
+  ],
+  "core": {
+    "x": 1296.654005083365,
+    "y": 323.75255830417706,
+    "t": "x = −6"
+  },
+  "crystal": {
+    "x": 1063.7864078333948,
+    "y": 474.42988601825317
+  },
+  "stage": 1,
+  "phase": 3,
+  "correct": 1,
+  "round": {
+    "type": "forge",
+    "seeded": true,
+    "poly": [
+      -6,
+      2
+    ],
+    "turns": [
+      -6,
+      -2,
+      -4
+    ],
+    "fixed": true,
+    "fixedOpts": [
+      24,
+      -6,
+      -18,
+      6
+    ],
+    "fixedChoices": [
+      {
+        "v": 24,
+        "code": "ERR_COMBINE_UNLIKE"
+      },
+      {
+        "v": -6,
+        "code": "ERR_SIGN_FLIP"
+      },
+      {
+        "v": -18,
+        "code": null,
+        "ok": true
+      },
+      {
+        "v": 6,
+        "code": "ERR_SIGN_FLIP"
+      }
+    ],
+    "hand": [
+      {
+        "v": 1
+      },
+      {
+        "v": 3
+      },
+      {
+        "v": -6
+      },
+      {
+        "x": 1
+      },
+      {
+        "v": 2
+      },
+      {
+        "v": 6
+      }
+    ],
+    "say": "Khiên Golem bằng 2 lần x rồi bớt 6.",
+    "hint": "Nhân x với hệ số, rồi cộng hằng số. “Bớt” tương ứng với hằng số âm."
+  }
+}

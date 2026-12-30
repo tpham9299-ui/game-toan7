@@ -1,0 +1,202 @@
+/* battle-3d.css — Giao diện chiến đấu kiểu Honkai: Star Rail cho Sân đấu 3D WebGL (lớp .arena.m3d, js/battle-3d.js)
+   Nạp SAU arena-3d.css: ghi đè chỗ nào cần; sân 2D cũ (dự phòng khi máy không có WebGL) không bị ảnh hưởng.
+   Bố cục: canvas 3D TRÀN 100vw×100vh; HUD mảnh nổi phía trên; vùng thao tác là "Floating Glass Dock" nổi ở đáy.
+   --dock-h (px) do app.js đặt = chiều cao thực của Dock để Phụ đề / thanh Hộ thể luôn nằm ngay trên Dock. */
+
+.arena.m3d{display:block;position:absolute;inset:0;width:100vw;height:100vh;background:#080B1A;overflow:hidden;--dock-h:0px;--cw:clamp(50px,min(5.3vw,9.6vh),94px)}
+.arena.m3d>.scene{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;min-height:0;background:#080B1A;z-index:0}
+.b3d-canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block;z-index:0;outline:0}
+.b3d-load{position:absolute;left:50%;top:40%;translate:-50% -50%;z-index:2;padding:.5rem 1rem;border-radius:2rem;background:rgba(8,10,28,.72);border:1px solid rgba(231,190,98,.5);color:#FFE9A6;font:600 .9rem var(--display);letter-spacing:.04em;animation:b3dpulse 1.4s ease-in-out infinite;pointer-events:none}
+.b3d-load.err{animation:none;color:#FFB4C0;border-color:#F43F5E}
+@keyframes b3dpulse{50%{opacity:.45}}
+/* viền tối nhẹ quanh màn hình cho chiều sâu (không che nhân vật) */
+.arena.m3d>.scene::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,transparent 48%,rgba(3,4,12,.54) 100%),linear-gradient(180deg,rgba(3,4,12,.38),transparent 16%,transparent 62%,rgba(3,4,12,.5))}
+.fx-low .arena.m3d>.scene::after{opacity:.7}
+
+
+/* ---------- HUD mảnh trên cùng ---------- */
+.arena.m3d>.hud{position:absolute;left:0;right:0;top:0;z-index:6;display:grid;grid-template-columns:auto auto minmax(0,1fr) minmax(11rem,19rem) auto;column-gap:.7rem;align-items:center;padding:.55rem clamp(.6rem,1.5vw,1.5rem);background:none;pointer-events:none}
+.arena.m3d>.hud>*{pointer-events:auto}
+.arena.m3d>.hud>[data-a=quit]{grid-column:1}
+.arena.m3d .phases{grid-column:2}
+.arena.m3d .foe{grid-column:4}
+.arena.m3d .hud-r{grid-column:5}
+.arena.m3d .hud .icon-btn{width:2.3rem;min-height:2.3rem;border-radius:50%;background:rgba(8,12,28,.55);backdrop-filter:none;-webkit-backdrop-filter:none;border:1px solid rgba(255,255,255,.16);box-shadow:none}
+.arena.m3d .hud .icon-btn:hover:not(:disabled){transform:none;filter:brightness(1.3)}
+.arena.m3d .hud-r{gap:.35rem}
+
+/* 4 pha: thanh mảnh tối giản — chỉ pha đang chạy hiện tên */
+.arena.m3d .phases{gap:.15rem;padding:.2rem;border-radius:2rem;background:rgba(8,12,28,.5);backdrop-filter:none;-webkit-backdrop-filter:none;border:1px solid rgba(255,255,255,.14);box-shadow:none}
+.arena.m3d .ph{padding:.12rem .35rem .12rem .15rem;border:0;background:none;font:600 .78rem var(--body);gap:.3rem}
+.arena.m3d .ph i{width:1.3rem;height:1.3rem;font-size:.72rem;background:rgba(255,255,255,.14)}
+.arena.m3d .ph:not(.on){padding-right:.15rem}
+.arena.m3d .ph:not(.on)>span{display:none}
+.arena.m3d .ph.on{background:rgba(245,196,81,.16);border-radius:2rem;color:#FFE9A6}
+.arena.m3d .ph.on i{background:var(--gold);color:#2B1803}
+.arena.m3d .ph.done i{background:var(--jade);color:#04231A}
+
+/* thanh máu Boss: thanh kim loại sắc nét */
+.arena.m3d .foe{justify-self:end;width:100%;padding:0;background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none}
+.arena.m3d .foe b{font:700 .88rem var(--display);letter-spacing:.03em;text-shadow:0 1px 4px #000;align-items:center}
+.arena.m3d .foe .pips{font-size:.8rem}
+.arena.m3d .foe .pips .ico{width:1em;height:1em}
+.arena.m3d .hp{height:.6rem;margin-top:.15rem;border-radius:.15rem;transform:skewX(-14deg);background:#05060F;border:1px solid #9AA3C9;box-shadow:0 0 0 1px #05060F,0 2px 8px rgba(0,0,0,.6),inset 0 1px 3px rgba(0,0,0,.8)}
+.arena.m3d .hp i{background:linear-gradient(180deg,#FFB3C1,#F43F5E 45%,#8E1230)}
+.arena.m3d .hp.hero i.cur{background:linear-gradient(180deg,#C7F0FF,#38BDF8 45%,#1B6A99)}
+
+/* neo DOM: vô hình, nhưng có kích thước thật (được đặt theo hình chiếu 3D mỗi khung hình) */
+.arena.m3d .fig,.arena.m3d .ward{position:absolute;left:0;top:0;bottom:auto;right:auto;width:0;height:0;translate:none;transform:none;aspect-ratio:auto;filter:none;animation:none!important;visibility:hidden;pointer-events:none;border:0;background:none;box-shadow:none;border-radius:0;opacity:1}
+.arena.m3d .fig>.core-x{display:none!important}
+@keyframes b3dfloat{50%{translate:-50% calc(-50% - 5px)}}
+
+/* ---------- Cụm Trạng thái Hero (góc dưới-trái, bố cục Honkai: Star Rail): chân dung tròn · thanh Hộ thể mảnh · Vòng Năng Lượng Tuyệt kỹ ---------- */
+.arena.m3d>.scene>.plate.hhud{position:absolute;left:clamp(.6rem,1.6vw,1.6rem);right:auto;top:auto;bottom:calc(var(--dock-h) + clamp(.5rem,1.6vh,1.2rem) + .4rem);width:auto;z-index:5;padding:0;background:none;border:0;box-shadow:none;
+  display:grid;grid-template-columns:auto minmax(8.5rem,12rem) auto;align-items:center;gap:.7rem;transition:bottom .35s}
+.hhud .ava{width:clamp(2.9rem,6.4vh,3.9rem);aspect-ratio:1;border-radius:50%;overflow:hidden;border:2px solid #E7BE62;background:#0b1030;box-shadow:0 0 0 2px rgba(5,6,15,.85),0 0 16px rgba(245,196,81,.45),0 5px 12px rgba(0,0,0,.65)}
+.hhud .ava img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transform:scale(1.55);transform-origin:50% 10%}
+.arena.m3d>.scene>.plate.hhud .hbar>b{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;margin-bottom:.05rem;font:600 .7rem/1.1 var(--body);color:#C7F0FF;text-shadow:0 1px 4px #000}
+.hhud .hbar .hn{font:700 .72rem var(--body);color:#fff;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.arena.m3d .hhud .hp{height:.42rem;margin-top:.1rem;background:rgba(5,6,15,.85)}
+.hhud .ult{position:relative;width:clamp(2.9rem,6.4vh,3.9rem);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,rgba(8,12,34,.92) 52%,rgba(8,12,34,.45));box-shadow:0 0 0 1px rgba(255,255,255,.1),0 5px 12px rgba(0,0,0,.65)}
+.hhud .ult svg{position:absolute;inset:0;width:100%;height:100%;rotate:-90deg;overflow:visible}
+.hhud .ult circle{fill:none;stroke-width:3.4}
+.hhud .ult .t{stroke:rgba(255,255,255,.14)}
+.hhud .ult .f{stroke:#38BDF8;stroke-linecap:round;filter:drop-shadow(0 0 3px rgba(56,189,248,.8));transition:stroke-dasharray .7s cubic-bezier(.3,.8,.3,1),stroke .3s}
+.arena.m3d>.scene>.plate.hhud .ult b{display:block;font:700 .72rem/1 var(--body);color:#E6F7FF;text-shadow:0 1px 3px #000}
+.hhud .ult small{position:absolute;top:-1.05rem;left:50%;translate:-50% 0;font:700 .54rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:#E7BE62;text-shadow:0 1px 3px #000}
+.hhud .ult.full{animation:ultPulse .9s ease-in-out infinite alternate}
+.hhud .ult.full .f{stroke:#FFD86B;filter:drop-shadow(0 0 5px #FFD86B) drop-shadow(0 0 10px #38BDF8)}
+.hhud .ult.full b{color:#FFF1B8;text-shadow:0 0 8px #FFD86B}
+@keyframes ultPulse{from{box-shadow:0 0 0 1px rgba(255,216,107,.5),0 0 10px rgba(255,216,107,.5),0 0 22px rgba(56,189,248,.35)}to{box-shadow:0 0 0 2px rgba(255,236,160,.95),0 0 22px rgba(255,216,107,.95),0 0 44px rgba(56,189,248,.75)}}
+
+/* ---------- Bia đá thử thách: thanh ngang bán trong suốt, dải nhấn vàng kim bên trái (kiểu thẻ nhiệm vụ góc màn hình) ---------- */
+.arena.m3d .stele{position:absolute;left:auto;right:0;top:4.7rem;width:min(40%,34rem);padding:.4rem clamp(.8rem,1.6vw,1.6rem) .5rem .95rem;z-index:5;border:0;border-left:3px solid #F5C451;border-radius:0;animation:none;
+  background:linear-gradient(90deg,rgba(8,12,30,.74),rgba(8,12,30,.5) 70%,rgba(8,12,30,0));backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}
+.arena.m3d .stele::before,.arena.m3d .stele::after{display:none}
+.arena.m3d .stele small{margin:0 0 .15rem;text-align:left;font:600 .64rem/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:#E7BE62;text-shadow:none}
+.arena.m3d .stele .pb{font:600 clamp(1.1rem,1.7vw,1.7rem)/1.35 var(--math);text-align:left;color:#FFF6DC;text-shadow:0 2px 8px rgba(0,0,0,.6);letter-spacing:.03em;word-spacing:.12em}
+.arena.m3d .stele .pb .rule-say{font:600 clamp(.82rem,1.05vw,1rem)/1.45 var(--body);letter-spacing:0;word-spacing:0}
+.arena.m3d .stele .mirror{margin-top:.3rem;font-size:.82rem;border-top:0}
+
+/* ---------- Thoại Boss: một dòng phụ đề mảnh, không viền, tự ẩn sau 3 giây (app.js) ---------- */
+.arena.m3d .say{position:absolute;left:50%;right:auto;top:auto;bottom:calc(var(--dock-h) + clamp(.5rem,1.6vh,1.2rem) + 1rem);translate:-50% 0;width:max-content;max-width:min(44rem,88%);padding:0;border:0;border-radius:0;background:none;text-align:center;
+  font:600 clamp(.92rem,1.2vw,1.15rem)/1.4 var(--body);color:#F4ECFF;text-shadow:0 1px 3px #000,0 0 12px rgba(0,0,0,.95),0 0 28px rgba(0,0,0,.8);z-index:5;animation:b3dsub .35s backwards;transition:opacity .45s,bottom .35s}
+.arena.m3d .say b{display:inline;margin-right:.55em;font:700 .74em var(--body);letter-spacing:.12em;text-transform:uppercase;filter:none;color:#E5A6FF}
+.arena.m3d .say.out{opacity:0}
+@keyframes b3dsub{from{opacity:0;translate:-50% 8px}}
+
+/* ---------- Floating Glass Dock: ô ghép + khay thẻ + nút bấm ---------- */
+/* (Phiên 2.11) KHÔNG còn hộp/khung: chỉ một lớp gradient mờ bám mép đáy, thẻ bài nổi trực tiếp trên sân 3D */
+.arena.m3d>.panel{position:absolute;left:0;right:0;bottom:0;translate:0 0;width:100%;max-height:min(52vh,calc(100% - 6rem));display:flex;flex-direction:column;z-index:7;
+  padding:clamp(1.6rem,5vh,3rem) clamp(.9rem,3vw,3rem) clamp(.5rem,1.6vh,1.1rem);border-radius:0;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;
+  background:linear-gradient(to top,rgba(4,7,18,.82) 0%,rgba(4,7,18,.35) 55%,transparent 100%);overflow:hidden;
+  pointer-events:none;transition:translate .45s cubic-bezier(.3,.8,.3,1),opacity .35s}
+.arena.m3d>.panel>*{pointer-events:auto}
+.arena.m3d>.panel>.host{pointer-events:auto}
+.arena.m3d>.panel::before{content:none}
+.arena.m3d .panel-top{flex:none;margin-bottom:.15rem;gap:.7rem;justify-content:center;position:relative}
+.arena.m3d .panel-top p{font:600 clamp(.95rem,1.25vw,1.15rem)/1.4 var(--body);color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.95),0 0 3px rgba(0,0,0,.9);text-align:center}
+.arena.m3d .panel-top .acts-top{position:absolute;right:0;bottom:-.1rem;z-index:3}
+.arena.m3d .panel-top .acts-top .btn{min-height:0;padding:.28rem .8rem;font-size:.78rem;border-radius:999px;background:rgba(8,12,28,.55);backdrop-filter:none}
+.arena.m3d .panel-top p b{color:var(--gold);font-weight:700}
+.arena.m3d .panel .host{flex:1 1 auto;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;padding:1.1rem .5rem .35rem;margin:-.4rem -.5rem 0;scrollbar-width:thin;scrollbar-color:rgba(245,196,81,.4) transparent}
+.arena.m3d .work{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) auto;gap:clamp(.6rem,1.2vw,1.2rem)}
+.arena.m3d .tray,.arena.m3d .mtable{padding:.55rem;min-height:calc(var(--cw)*1.4 + 1.3rem);border:0;border-radius:.9rem;background:none;box-shadow:none}
+/* thẻ bài nổi trực tiếp trên không gian 3D: bóng đổ sâu, ánh sáng dịu dưới chân thẻ, hover nhấc cao mượt */
+.arena.m3d .tray::before,.arena.m3d .mtable::before,.arena.m3d .hand::before{content:"";position:absolute;left:6%;right:6%;bottom:-.1rem;height:1.5rem;background:radial-gradient(ellipse at 50% 50%,rgba(245,196,81,.34),rgba(245,196,81,.1) 55%,transparent 75%);filter:blur(7px);pointer-events:none;z-index:0}
+.arena.m3d .hand,.arena.m3d .mtable{position:relative}
+.arena.m3d .card,.arena.m3d .chip{filter:drop-shadow(0 12px 10px rgba(0,0,0,.6));transition:translate .28s cubic-bezier(.3,.8,.3,1),filter .28s}
+.arena.m3d .card:hover,.arena.m3d .chip:hover{translate:0 -.8rem;filter:drop-shadow(0 22px 16px rgba(0,0,0,.65)) drop-shadow(0 0 12px rgba(245,196,81,.35))}
+.arena.m3d .slot{border:1px solid rgba(245,196,81,.55);box-shadow:inset 0 0 14px rgba(245,196,81,.14)}
+.arena.m3d .tray .card{--cw:clamp(44px,min(4.6vw,8.4vh),80px)}
+.arena.m3d .hand{gap:.5rem;padding-top:.5rem}
+.arena.m3d .acts{gap:.4rem}
+.arena.m3d .acts .btn,.arena.m3d .acts-row .btn{min-height:2.5rem}
+.arena.m3d .slot{width:calc(var(--cw)*1)}
+.arena.m3d .wheel{width:clamp(8rem,23vh,13.5rem)}
+.arena.m3d .hp-n{display:none}
+/* chữ trong Dock rõ, thoáng */
+.arena.m3d .panel .btn{border-radius:.7rem}
+.arena.m3d .panel .chip{font-family:var(--body)}
+
+/* Khi tung chiêu 3D: Dock trượt xuống + mờ ~1,3s (app.js: dockAway), xong tự trượt lên lại */
+.arena.m3d.away>.panel{translate:0 calc(100% + 2rem);opacity:0;pointer-events:none}
+.arena.m3d.away>.scene>.plate,.arena.m3d.away .say{bottom:clamp(.6rem,2vh,1.4rem)}
+
+@media(max-width:760px){
+  .arena.m3d{--cw:clamp(44px,13vw,64px)}
+  .arena.m3d>.hud{grid-template-columns:auto minmax(0,1fr) auto;row-gap:.3rem}
+  .arena.m3d>.hud>[data-a=quit]{grid-column:1;grid-row:1}
+  .arena.m3d .phases{grid-column:2;grid-row:1;justify-self:start}
+  .arena.m3d .hud-r{grid-column:3;grid-row:1}
+  .arena.m3d .foe{grid-column:1/-1;grid-row:2}
+  .arena.m3d .stele{top:5.2rem;width:min(62%,17rem);padding:.35rem .6rem}
+  .arena.m3d .stele .pb{font-size:1.15rem}
+  .arena.m3d>.panel{width:100%;bottom:0;max-height:58vh;padding:1.4rem .6rem .5rem;border-radius:0}
+  .arena.m3d .work{grid-template-columns:1fr;gap:.5rem}
+  .arena.m3d .tray .card{--cw:clamp(40px,11.5vw,56px)}
+  .arena.m3d>.scene>.plate{width:30%}
+  .arena.m3d .say{max-width:94%;font-size:.85rem}
+}
+@media(min-width:761px) and (max-height:800px){
+  .arena.m3d .stele{top:3.3rem}
+  .arena.m3d>.panel{padding-top:1.3rem;padding-bottom:.5rem}
+  .arena.m3d .panel-top p{font-size:.9rem}
+}
+/* ---------- Cutscene Boss xuất hiện (battle-3d.js: playBossEntrance) ---------- */
+.be{position:absolute;inset:0;z-index:30;pointer-events:auto;overflow:hidden;cursor:pointer}
+.be-bar{position:absolute;left:0;right:0;height:11vh;background:#000;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.be-bar.t{top:0;transform:translateY(-101%)}.be-bar.b{bottom:0;transform:translateY(101%)}
+.be.in .be-bar{transform:none}
+.be.out .be-bar{transform:translateY(0);transition:transform .5s cubic-bezier(.6,0,.4,1)}
+.be.out .be-bar.t{transform:translateY(-101%)}.be.out .be-bar.b{transform:translateY(101%)}
+.be-ban{position:absolute;left:0;top:50%;translate:0 -50%;padding:.5rem clamp(1.2rem,5vw,5rem) .7rem;opacity:0;clip-path:inset(0 100% 0 0);transition:clip-path .55s cubic-bezier(.2,.8,.2,1),opacity .3s;
+  background:linear-gradient(90deg,rgba(4,7,18,.85) 0%,rgba(4,7,18,.55) 70%,transparent 100%);max-width:min(78%,52rem)}
+.be-ban.on{opacity:1;clip-path:inset(0 0 0 0)}.be-ban.off{opacity:0;transition:opacity .3s}
+.be-ban small{display:block;font:700 clamp(.72rem,1.05vw,.95rem)/1.2 var(--body);letter-spacing:.28em;color:#F5C451;text-shadow:0 2px 10px rgba(0,0,0,.95)}
+.be-ban b{display:block;margin-top:.25rem;font:700 clamp(1.6rem,4.4vw,4rem)/1.05 var(--display,serif);letter-spacing:.04em;color:#fff;text-transform:uppercase;text-shadow:0 0 22px var(--be-glow,rgba(245,196,81,.55)),0 3px 12px rgba(0,0,0,.95)}
+.be-ban::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:linear-gradient(90deg,#F5C451,rgba(245,196,81,.2),transparent)}
+.be-sweep{position:absolute;top:0;bottom:0;width:18%;left:-25%;background:linear-gradient(100deg,transparent,rgba(255,236,170,.55),transparent);transform:skewX(-14deg);opacity:0;pointer-events:none}
+.be-ban.on~.be-sweep{animation:besweep .75s ease-out forwards}
+@keyframes besweep{0%{left:-25%;opacity:.9}100%{left:105%;opacity:0}}
+.be-skip{position:absolute;right:1rem;bottom:calc(11vh + .5rem);font:600 .75rem var(--body);letter-spacing:.14em;color:#c8cee8;opacity:.75;text-shadow:0 1px 4px #000}
+.arena.m3d.ent>.hud,.arena.m3d.ent>.panel,.arena.m3d.ent .stele,.arena.m3d.ent .plate,.arena.m3d.ent .say,.arena.m3d.ent .fig,.arena.m3d.ent .ward{visibility:hidden!important}
+.arena.m3d.ent .core-x{display:none!important}
+.arena.m3d.ent-in>.panel{animation:bedock .7s cubic-bezier(.2,.8,.2,1) backwards}
+.arena.m3d.ent-in>.hud,.arena.m3d.ent-in .stele,.arena.m3d.ent-in .plate{animation:befade .6s ease-out backwards}
+@keyframes bedock{from{translate:0 70%;opacity:0}}
+@keyframes befade{from{opacity:0}}
+@media(max-width:760px){.be-bar{height:7vh}.be-skip{bottom:calc(7vh + .4rem)}.be-ban b{font-size:clamp(1.4rem,8vw,2.2rem)}}
+@media(prefers-reduced-motion:reduce){.b3d-load,.arena.m3d .fig>.core-x{animation:none!important}.arena.m3d>.panel{transition:none}}
+
+/* (Phiên 2.12) mobile: cụm Hero gọn hơn */
+@media(max-width:760px){.arena.m3d>.scene>.plate.hhud{grid-template-columns:auto minmax(6rem,9rem) auto;gap:.45rem}.hhud .ult small{display:none}}
+
+/* Dải chữ điện ảnh chéo khi Tuyệt kỹ Tối thượng */
+.ult-ban{position:absolute;left:-8%;right:-8%;top:36%;height:clamp(3.2rem,11vh,5.4rem);z-index:60;pointer-events:none;display:flex;align-items:center;justify-content:center;rotate:-5deg;
+  background:linear-gradient(90deg,transparent,rgba(8,5,34,.9) 10%,rgba(8,5,34,.9) 90%,transparent);animation:ubIn .24s cubic-bezier(.2,.9,.3,1) both;transition:opacity .3s,translate .3s}
+.ult-ban b{font:700 clamp(1.4rem,4.2vw,3.4rem)/1 var(--display);letter-spacing:.12em;white-space:nowrap;color:#FFE9A6;text-shadow:0 0 18px rgba(245,196,81,.85),0 0 42px rgba(56,189,248,.6),0 3px 0 #3a2206}
+.ult-ban em{color:#38BDF8;font-style:normal;margin:0 .25em}
+.ult-ban .ub-line{position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,#F5C451 20%,#F5C451 80%,transparent)}
+.ult-ban .ub-line:last-child{top:auto;bottom:0}
+.ult-ban.out{opacity:0;translate:10% 0}
+@keyframes ubIn{from{opacity:0;translate:-24% 0}}
+
+/* (Phiên 2.13) Boss tụ lực: dòng cảnh báo mảnh dưới thanh máu Boss + viền đỏ nhịp thở */
+.arena.m3d .foe{position:relative}
+.arena.m3d .foe .warn{display:none;margin:.2rem 0 0;font:700 .62rem/1.2 var(--body);letter-spacing:.06em;color:#FFB347;text-shadow:0 0 8px rgba(255,74,26,.9),0 1px 3px #000;white-space:nowrap}
+.arena.m3d.charged .foe .warn{display:block;animation:warnBlink .8s ease-in-out infinite alternate}
+.arena.m3d.charged .foe .hp{border-color:#FF6A3A;box-shadow:0 0 0 1px #05060F,0 0 12px rgba(255,74,26,.8)}
+@keyframes warnBlink{from{opacity:.55}to{opacity:1}}
+.ult-ban.boss{background:linear-gradient(90deg,transparent,rgba(40,5,5,.92) 10%,rgba(40,5,5,.92) 90%,transparent)}
+.ult-ban.boss b{color:#FFD27A;text-shadow:0 0 18px rgba(255,74,26,.95),0 0 42px rgba(255,120,30,.7),0 3px 0 #3a0a06}
+.ult-ban.boss .ub-line{background:linear-gradient(90deg,transparent,#FF4A1A 20%,#FFB347 80%,transparent)}
+@media(max-width:760px){.arena.m3d .foe .warn{white-space:normal;font-size:.56rem}}
+
+/* ===== Phiên 3: Bảng nháp Giả kim = ngăn kéo trượt ở mép phải (không che sân 3D) ===== */
+.arena .drawer{position:absolute;z-index:40;right:0;top:8.2rem;width:min(25rem,92vw);max-height:calc(100% - var(--dock-h,0px) - 9.2rem);display:flex;flex-direction:column;border-radius:.9rem 0 0 .9rem;border:1px solid rgba(245,196,81,.55);border-right:0;background:rgba(8,12,28,.9);backdrop-filter:none;box-shadow:-10px 8px 30px rgba(0,0,0,.55);transform:translateX(104%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.arena .drawer.open{transform:none}
+.arena.away .drawer{transform:translateX(104%)}
+.arena .drawer-h{display:flex;justify-content:space-between;align-items:center;padding:.4rem .5rem .4rem .8rem;border-bottom:1px solid rgba(245,196,81,.3);color:#FFE9A6}
+.arena .drawer-b{padding:.7rem .8rem;overflow:auto}
+.arena.cine .drawer,.arena.ent .drawer{display:none}

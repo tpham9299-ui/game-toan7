@@ -1,0 +1,1375 @@
+{
+  "body": "x\nx²\n+\n=\nx²\n−\n3\nx\n3x²\n−2x\n5\n2x²\nx³\n+\nx²\n?\nx\n+\nx²\n+\n∑\nx³\n−\nπ\nπ\nTrang chủ\n1\n2\nPhát biểu\n3\n4\nThủ Lĩnh Lò Luyện Giả Kim\nMàn 5 ▾\nHọc Trò\n100/100\n0%\nTUYỆT KỸ\nNHỮNG GÌ EM ĐÃ TÌM THẤY\n2x · (3x + 7) = 6x2 + 14x\n(x − 4) · (x + 2) = x2 − 2x − 8\n(x2 − 2x − 8) : (x − 4) = x + 2\n\nEm đã nhận ra điều gì? Ghép các mảnh chữ thành quy luật để phá vỡ lá chắn.\n\nMuốn nhân hai đa thức, ta nhân … của đa thức này với … của đa thức kia (nhân hệ số, … số mũ), rồi … các tích. Phép chia đa thức dừng lại khi … của đa thức dư … bậc của đa thức chia.\nnhỏ hơn\nmỗi hạng tử\nbậc\nnhân\ncộng\nbằng\nlớn hơn\nhệ số\ntừng hạng tử\nhạng tử đầu\ncộng lại\nPhát biểu quy luật",
+  "els": [
+    {
+      "cls": "hud",
+      "tag": "HEADER",
+      "rect": [
+        0,
+        0,
+        1440,
+        61.47
+      ],
+      "txt": "Trang chủ\n1\n2\nPhát biểu\n3\n4\nThủ Lĩnh Lò Luyện Giả Kim\nMàn 5 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "BUTTON",
+      "a": "quit",
+      "rect": [
+        17.27,
+        11.14,
+        161.13,
+        48.77
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "lbl",
+      "tag": "SPAN",
+      "rect": [
+        68.77,
+        22.45,
+        88.59,
+        26.13
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "phases",
+      "tag": "DIV",
+      "rect": [
+        190.58,
+        16.34,
+        211.42,
+        38.34
+      ],
+      "txt": "1\n2\nPhát biểu\n3\n4",
+      "inner": [
+        195.05,
+        20.81,
+        202.48,
+        29.41
+      ]
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        195.05,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        197.66,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "ph on",
+      "tag": "SPAN",
+      "rect": [
+        228.13,
+        20.81,
+        103.25,
+        29.41
+      ],
+      "txt": "2\nPhát biểu"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        230.73,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        261.2,
+        26.52,
+        64.08,
+        18
+      ],
+      "txt": "Phát biểu"
+    },
+    {
+      "cls": "ph ",
+      "tag": "SPAN",
+      "rect": [
+        333.98,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        336.59,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "ph ",
+      "tag": "SPAN",
+      "rect": [
+        367.06,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        369.67,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "foe",
+      "tag": "DIV",
+      "rect": [
+        805.69,
+        9.58,
+        330.97,
+        51.89
+      ],
+      "txt": "Thủ Lĩnh Lò Luyện Giả Kim"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        819.75,
+        16.14,
+        302.84,
+        21
+      ],
+      "txt": "Thủ Lĩnh Lò Luyện Giả Kim"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        819.75,
+        16.14,
+        206.33,
+        21
+      ],
+      "txt": "Thủ Lĩnh Lò Luyện Giả Kim"
+    },
+    {
+      "cls": "pips",
+      "tag": "SPAN",
+      "rect": [
+        1053.88,
+        17.41,
+        68.72,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1053.88,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1072.14,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1090.41,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        1108.67,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp boss",
+      "tag": "DIV",
+      "rect": [
+        819.75,
+        39.75,
+        302.84,
+        12.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        822.75,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        822.75,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        822.75,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hud-r",
+      "tag": "DIV",
+      "rect": [
+        1148.84,
+        11.14,
+        273.89,
+        48.77
+      ],
+      "txt": "Màn 5 ▾"
+    },
+    {
+      "cls": "btn btn-ghost icon-btn",
+      "tag": "BUTTON",
+      "a": "book",
+      "rect": [
+        1148.84,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "demo-pick",
+      "tag": "DETAILS",
+      "rect": [
+        1195,
+        11.14,
+        89.27,
+        48.77
+      ],
+      "txt": "Màn 5 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "SUMMARY",
+      "rect": [
+        1195,
+        11.14,
+        89.27,
+        48.77
+      ],
+      "txt": "Màn 5 ▾"
+    },
+    {
+      "cls": "demo-stages",
+      "tag": "NAV",
+      "rect": [
+        1135.77,
+        66.86,
+        148.5,
+        272.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "1",
+      "rect": [
+        1148.47,
+        73.95,
+        123.09,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "2",
+      "rect": [
+        1151.53,
+        111.39,
+        116.95,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "3",
+      "rect": [
+        1152.28,
+        148.83,
+        115.45,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "4",
+      "rect": [
+        1146.48,
+        186.27,
+        127.05,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "5",
+      "rect": [
+        1142.86,
+        223.7,
+        134.31,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "wardrobe",
+      "rect": [
+        1171.69,
+        261.14,
+        76.64,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "gv",
+      "rect": [
+        1154.97,
+        298.58,
+        110.08,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "sfx",
+      "rect": [
+        1290.36,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "music",
+      "rect": [
+        1336.52,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "fx",
+      "rect": [
+        1382.67,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "scene",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ\nNHỮNG GÌ EM ĐÃ TÌM THẤY\n2x · (3x + 7) = 6x2 + 14x\n(x − 4) · (x + 2) = x2 − 2x − 8\n(x2 − 2x − 8) : (x − 4) = x + 2"
+    },
+    {
+      "cls": "b25-canvas",
+      "tag": "CANVAS",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-boss",
+      "tag": "DIV",
+      "rect": [
+        932.89,
+        262.8,
+        208.59,
+        336.5
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ward",
+      "tag": "DIV",
+      "crack": "3",
+      "rect": [
+        922.5,
+        229.19,
+        229.5,
+        370.19
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-hero",
+      "tag": "DIV",
+      "rect": [
+        336,
+        346.5,
+        156.8,
+        252.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "plate hhud",
+      "tag": "DIV",
+      "rect": [
+        17.27,
+        72.28,
+        299.84,
+        61.2
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "ava",
+      "tag": "DIV",
+      "rect": [
+        22.61,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "CANVAS",
+      "rect": [
+        24.61,
+        79.63,
+        46.52,
+        46.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hbar",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        27.14
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        16
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        82.7,
+        91.31,
+        47.48,
+        13.41
+      ],
+      "txt": "Học Trò"
+    },
+    {
+      "cls": "hn",
+      "tag": "SPAN",
+      "rect": [
+        193.72,
+        89.31,
+        54.47,
+        16
+      ],
+      "txt": "100/100"
+    },
+    {
+      "cls": "hp hero",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        107.05,
+        165.48,
+        9.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ult",
+      "tag": "BUTTON",
+      "rect": [
+        257.77,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": "0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        273.17,
+        96.61,
+        19.7,
+        12.55
+      ],
+      "txt": "0%"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        251.23,
+        123.03,
+        63.58,
+        15.91
+      ],
+      "txt": "TUYỆT KỸ"
+    },
+    {
+      "cls": "stele",
+      "tag": "DIV",
+      "rect": [
+        569.33,
+        72.28,
+        301.34,
+        84.08
+      ],
+      "txt": "NHỮNG GÌ EM ĐÃ TÌM THẤY\n2x · (3x + 7) = 6x2 + 14x\n(x − 4) · (x + 2) = x2 − 2x − 8\n(x2 − 2x − 8) : (x − 4) = x + 2"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        631.42,
+        79.2,
+        177.14,
+        12.53
+      ],
+      "txt": "NHỮNG GÌ EM ĐÃ TÌM THẤY"
+    },
+    {
+      "cls": "pb",
+      "tag": "DIV",
+      "rect": [
+        599.94,
+        94.33,
+        240.13,
+        53.72
+      ],
+      "txt": "2x · (3x + 7) = 6x2 + 14x\n(x − 4) · (x + 2) = x2 − 2x − 8\n(x2 − 2x − 8) : (x − 4) = x + 2",
+      "inner": [
+        599.94,
+        93.33,
+        240.13,
+        54.72
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "DIV",
+      "rect": [
+        599.94,
+        94.33,
+        240.13,
+        17.91
+      ],
+      "txt": "2x · (3x + 7) = 6x2 + 14x"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        631.08,
+        93.33,
+        9.33,
+        18
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        674.34,
+        93.33,
+        9.33,
+        18
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        755,
+        93.33,
+        9.33,
+        18
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        764.33,
+        95.03,
+        6.13,
+        10
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        809.31,
+        93.33,
+        9.33,
+        18
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "",
+      "tag": "DIV",
+      "rect": [
+        599.94,
+        112.23,
+        240.13,
+        17.91
+      ],
+      "txt": "(x − 4) · (x + 2) = x2 − 2x − 8"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        606.97,
+        111.23,
+        9.33,
+        18
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        679.84,
+        111.23,
+        9.33,
+        18
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        751.2,
+        111.23,
+        9.33,
+        18
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        760.53,
+        112.94,
+        6.13,
+        10
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        798.61,
+        111.23,
+        9.33,
+        18
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "",
+      "tag": "DIV",
+      "rect": [
+        599.94,
+        130.14,
+        240.13,
+        17.91
+      ],
+      "txt": "(x2 − 2x − 8) : (x − 4) = x + 2"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        606.77,
+        129.14,
+        9.33,
+        18
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        616.09,
+        130.84,
+        6.13,
+        10
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        654.17,
+        129.14,
+        9.33,
+        18
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        726.66,
+        129.14,
+        9.33,
+        18
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "vx",
+      "tag": "I",
+      "rect": [
+        799,
+        129.14,
+        9.33,
+        18
+      ],
+      "txt": "x"
+    },
+    {
+      "cls": "panel",
+      "tag": "DIV",
+      "rect": [
+        110.3,
+        621.11,
+        1219.39,
+        180.89
+      ],
+      "txt": "Em đã nhận ra điều gì? Ghép các mảnh chữ thành quy luật để phá vỡ lá chắn.\n\nMuốn nhân hai đa thức, ta nhân … của đa thức này với … của đa thức ki"
+    },
+    {
+      "cls": "",
+      "tag": "P",
+      "rect": [
+        127.3,
+        628.11,
+        1173.39,
+        18.22
+      ],
+      "txt": "Em đã nhận ra điều gì? Ghép các mảnh chữ thành quy luật để phá vỡ lá chắn."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        457.03,
+        628.11,
+        153.03,
+        18
+      ],
+      "txt": "Em đã nhận ra điều gì?"
+    },
+    {
+      "cls": "host b25-scroll",
+      "tag": "DIV",
+      "rect": [
+        127.3,
+        652.33,
+        1185.39,
+        140.67
+      ],
+      "txt": "Muốn nhân hai đa thức, ta nhân … của đa thức này với … của đa thức kia (nhân hệ số, … số mũ), rồi … các tích. Phép chia đa thức dừng lại khi … củ"
+    },
+    {
+      "cls": "sent",
+      "tag": "DIV",
+      "rect": [
+        134.25,
+        660.16,
+        1171.48,
+        63.44
+      ],
+      "txt": "Muốn nhân hai đa thức, ta nhân … của đa thức này với … của đa thức kia (nhân hệ số, … số mũ), rồi … các tích. Phép chia đa thức dừng lại khi … củ",
+      "inner": [
+        152.89,
+        661.94,
+        1134.2,
+        60.83
+      ]
+    },
+    {
+      "cls": "blank sel",
+      "tag": "BUTTON",
+      "b": "0",
+      "rect": [
+        366.69,
+        661.94,
+        57.94,
+        29.11
+      ],
+      "txt": "…"
+    },
+    {
+      "cls": "blank ",
+      "tag": "BUTTON",
+      "b": "1",
+      "rect": [
+        566.39,
+        661.94,
+        57.94,
+        29.11
+      ],
+      "txt": "…"
+    },
+    {
+      "cls": "blank ",
+      "tag": "BUTTON",
+      "b": "2",
+      "rect": [
+        822.8,
+        661.94,
+        57.94,
+        29.11
+      ],
+      "txt": "…"
+    },
+    {
+      "cls": "blank ",
+      "tag": "BUTTON",
+      "b": "3",
+      "rect": [
+        961.59,
+        661.94,
+        57.94,
+        29.11
+      ],
+      "txt": "…"
+    },
+    {
+      "cls": "blank ",
+      "tag": "BUTTON",
+      "b": "4",
+      "rect": [
+        532.33,
+        693.66,
+        57.94,
+        29.11
+      ],
+      "txt": "…"
+    },
+    {
+      "cls": "blank ",
+      "tag": "BUTTON",
+      "b": "5",
+      "rect": [
+        700.48,
+        693.66,
+        57.94,
+        29.11
+      ],
+      "txt": "…"
+    },
+    {
+      "cls": "chips",
+      "tag": "DIV",
+      "rect": [
+        134.25,
+        729.33,
+        1171.48,
+        32.19
+      ],
+      "txt": "nhỏ hơn\nmỗi hạng tử\nbậc\nnhân\ncộng\nbằng\nlớn hơn\nhệ số\ntừng hạng tử\nhạng tử đầu\ncộng lại",
+      "inner": [
+        300.14,
+        729.33,
+        839.7,
+        32.19
+      ]
+    },
+    {
+      "cls": "chip",
+      "tag": "BUTTON",
+      "c": "0",
+      "rect": [
+        300.14,
+        729.33,
+        72.89,
+        32.19
+      ],
+      "txt": "nhỏ hơn"
+    },
+    {
+      "cls": "chip",
+      "tag": "BUTTON",
+      "c": "1",
+      "rect": [
+        378.77,
+        729.33,
+        94.75,
+        32.19
+      ],
+      "txt": "mỗi hạng tử"
+    },
+    {
+      "cls": "chip",
+      "tag": "BUTTON",
+      "c": "2",
+      "rect": [
+        479.25,
+        729.33,
+        49.81,
+        32.19
+      ],
+      "txt": "bậc"
+    },
+    {
+      "cls": "chip",
+      "tag": "BUTTON",
+      "c": "3",
+      "rect": [
+        534.8,
+        729.33,
+        55.59,
+        32.19
+      ],
+      "txt": "nhân"
+    },
+    {
+      "cls": "chip",
+      "tag": "BUTTON",
+      "c": "4",
+      "rect": [
+        596.13,
+        729.33,
+        56.45,
+        32.19
+      ],
+      "txt": "cộng"
+    },
+    {
+      "cls": "chip",
+      "tag": "BUTTON",
+      "c": "5",
+      "rect": [
+        658.31,
+        729.33,
+        56.95,
+        32.19
+      ],
+      "txt": "bằng"
+    },
+    {
+      "cls": "chip",
+      "tag": "BUTTON",
+      "c": "6",
+      "rect": [
+        721,
+        729.33,
+        69.22,
+        32.19
+      ],
+      "txt": "lớn hơn"
+    },
+    {
+      "cls": "chip",
+      "tag": "BUTTON",
+      "c": "7",
+      "rect": [
+        795.95,
+        729.33,
+        57.75,
+        32.19
+      ],
+      "txt": "hệ số"
+    },
+    {
+      "cls": "chip",
+      "tag": "BUTTON",
+      "c": "8",
+      "rect": [
+        859.44,
+        729.33,
+        99.8,
+        32.19
+      ],
+      "txt": "từng hạng tử"
+    },
+    {
+      "cls": "chip",
+      "tag": "BUTTON",
+      "c": "9",
+      "rect": [
+        964.97,
+        729.33,
+        95.72,
+        32.19
+      ],
+      "txt": "hạng tử đầu"
+    },
+    {
+      "cls": "chip",
+      "tag": "BUTTON",
+      "c": "10",
+      "rect": [
+        1066.42,
+        729.33,
+        73.42,
+        32.19
+      ],
+      "txt": "cộng lại"
+    },
+    {
+      "cls": "center",
+      "tag": "DIV",
+      "rect": [
+        134.25,
+        767.25,
+        1171.48,
+        23.75
+      ],
+      "txt": "Phát biểu quy luật"
+    },
+    {
+      "cls": "btn btn-gold",
+      "tag": "BUTTON",
+      "a": "say",
+      "rect": [
+        662.63,
+        767.25,
+        114.72,
+        23.75
+      ],
+      "txt": "Phát biểu quy luật"
+    }
+  ],
+  "stage": 5,
+  "phase": 2,
+  "correct": 1,
+  "round": {
+    "type": "area",
+    "pb": {
+      "op": "×",
+      "A": [
+        0,
+        2
+      ],
+      "B": [
+        7,
+        3
+      ]
+    },
+    "cells": [
+      {
+        "pb": {
+          "op": "×",
+          "A": [
+            0,
+            2
+          ],
+          "B": [
+            0,
+            3
+          ]
+        },
+        "answer": [
+          0,
+          0,
+          6
+        ],
+        "options": [
+          {
+            "v": [
+              0,
+              0,
+              6
+            ],
+            "code": null,
+            "ok": true
+          },
+          {
+            "v": [
+              0,
+              0,
+              -6
+            ],
+            "code": "ERR_SIGN_FLIP"
+          },
+          {
+            "v": [
+              0,
+              0,
+              5
+            ],
+            "code": null
+          },
+          {
+            "v": [
+              0,
+              6
+            ],
+            "code": null
+          }
+        ]
+      },
+      {
+        "pb": {
+          "op": "×",
+          "A": [
+            0,
+            2
+          ],
+          "B": [
+            7
+          ]
+        },
+        "answer": [
+          0,
+          14
+        ],
+        "options": [
+          {
+            "v": [
+              0,
+              0,
+              14
+            ],
+            "code": null
+          },
+          {
+            "v": [
+              0,
+              9
+            ],
+            "code": null
+          },
+          {
+            "v": [
+              0,
+              14
+            ],
+            "code": null,
+            "ok": true
+          },
+          {
+            "v": [
+              0,
+              -14
+            ],
+            "code": "ERR_SIGN_FLIP"
+          }
+        ]
+      }
+    ],
+    "options": [
+      {
+        "v": [
+          0,
+          0,
+          6
+        ],
+        "code": "ERR_MISSING_CROSS_TERM"
+      },
+      {
+        "v": [
+          0,
+          14,
+          -6
+        ],
+        "code": "ERR_SIGN_FLIP"
+      },
+      {
+        "v": [
+          0,
+          14,
+          6
+        ],
+        "code": null,
+        "ok": true
+      },
+      {
+        "v": [
+          0,
+          14
+        ],
+        "code": "ERR_MISSING_CROSS_TERM"
+      }
+    ],
+    "finals": [
+      "6x²",
+      "-6x² + 14x",
+      "6x² + 14x",
+      "14x"
+    ],
+    "hint": "Nhân hai hạng tử ở đầu hàng và đầu cột để tìm diện tích ô. Cộng đủ các ô rồi thu gọn."
+  }
+}

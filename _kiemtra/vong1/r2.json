@@ -1,0 +1,970 @@
+{
+  "body": "x\nx²\n+\n=\nx²\n−\n3\nx\n3x²\n−2x\n5\n2x²\nx³\n+\nx²\n?\nx\n+\nx²\n+\n∑\nx³\n−\nπ\nπ\nTrang chủ\n1\n2\n3\nHợp thức hóa\n4\nPháp Sư Hỗn Loạn\nMàn 2 ▾\nHọc Trò\n100/100\n0%\nTUYỆT KỸ\nPHÁP SƯ HỖN LOẠN TUYÊN BỐ\n“Đa thức 3x2 + 2x2 − 5x2 + 4x − 1 có bậc là 2 vì có hạng tử 3x2.”\n\nKiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng.\n\nSai, vì 3x2 + 2x2 = 5x4 nên đa thức có bậc là 4.\nĐúng, vì chỉ cần tìm số mũ lớn nhất trong các hạng tử ban đầu.\nSai, vì phải thu gọn trước: 3x2 + 2x2 − 5x2 = 0, đa thức còn 4x − 1 nên có bậc là 1.",
+  "els": [
+    {
+      "cls": "hud",
+      "tag": "HEADER",
+      "rect": [
+        0,
+        0,
+        1440,
+        61.47
+      ],
+      "txt": "Trang chủ\n1\n2\n3\nHợp thức hóa\n4\nPháp Sư Hỗn Loạn\nMàn 2 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "BUTTON",
+      "a": "quit",
+      "rect": [
+        17.27,
+        11.14,
+        161.13,
+        48.77
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "lbl",
+      "tag": "SPAN",
+      "rect": [
+        68.77,
+        22.45,
+        88.59,
+        26.13
+      ],
+      "txt": "Trang chủ"
+    },
+    {
+      "cls": "phases",
+      "tag": "DIV",
+      "rect": [
+        190.58,
+        16.34,
+        237.77,
+        38.34
+      ],
+      "txt": "1\n2\n3\nHợp thức hóa\n4",
+      "inner": [
+        195.05,
+        20.81,
+        228.83,
+        29.41
+      ]
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        195.05,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        197.66,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "1"
+    },
+    {
+      "cls": "ph done",
+      "tag": "SPAN",
+      "rect": [
+        228.13,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        230.73,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "ph on",
+      "tag": "SPAN",
+      "rect": [
+        261.2,
+        20.81,
+        129.59,
+        29.41
+      ],
+      "txt": "3\nHợp thức hóa"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        263.81,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "3"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        294.28,
+        26.52,
+        90.42,
+        18
+      ],
+      "txt": "Hợp thức hóa"
+    },
+    {
+      "cls": "ph ",
+      "tag": "SPAN",
+      "rect": [
+        393.41,
+        20.81,
+        30.47,
+        29.41
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        396.02,
+        22.89,
+        25.25,
+        25.25
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "foe",
+      "tag": "DIV",
+      "rect": [
+        805.95,
+        9.58,
+        330.97,
+        51.89
+      ],
+      "txt": "Pháp Sư Hỗn Loạn"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        820.02,
+        16.14,
+        302.84,
+        21
+      ],
+      "txt": "Pháp Sư Hỗn Loạn"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        820.02,
+        16.14,
+        138.09,
+        21
+      ],
+      "txt": "Pháp Sư Hỗn Loạn"
+    },
+    {
+      "cls": "pips",
+      "tag": "SPAN",
+      "rect": [
+        1072.41,
+        17.41,
+        50.45,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1072.41,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1090.67,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "gone",
+      "tag": "SPAN",
+      "rect": [
+        1108.94,
+        17.41,
+        13.92,
+        18.47
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp boss",
+      "tag": "DIV",
+      "rect": [
+        820.02,
+        39.75,
+        302.84,
+        12.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        823.02,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        823.02,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        823.02,
+        42.75,
+        296.84,
+        6.89
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hud-r",
+      "tag": "DIV",
+      "rect": [
+        1149.11,
+        11.14,
+        273.63,
+        48.77
+      ],
+      "txt": "Màn 2 ▾"
+    },
+    {
+      "cls": "btn btn-ghost icon-btn",
+      "tag": "BUTTON",
+      "a": "book",
+      "rect": [
+        1149.11,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "demo-pick",
+      "tag": "DETAILS",
+      "rect": [
+        1195.27,
+        11.14,
+        89,
+        48.77
+      ],
+      "txt": "Màn 2 ▾"
+    },
+    {
+      "cls": "btn btn-ghost",
+      "tag": "SUMMARY",
+      "rect": [
+        1195.27,
+        11.14,
+        89,
+        48.77
+      ],
+      "txt": "Màn 2 ▾"
+    },
+    {
+      "cls": "demo-stages",
+      "tag": "NAV",
+      "rect": [
+        1135.77,
+        66.86,
+        148.5,
+        272.78
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "1",
+      "rect": [
+        1148.47,
+        73.95,
+        123.09,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "2",
+      "rect": [
+        1151.53,
+        111.39,
+        116.95,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "3",
+      "rect": [
+        1152.28,
+        148.83,
+        115.45,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "4",
+      "rect": [
+        1146.48,
+        186.27,
+        127.05,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "stage": "5",
+      "rect": [
+        1142.86,
+        223.7,
+        134.31,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "wardrobe",
+      "rect": [
+        1171.69,
+        261.14,
+        76.64,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "BUTTON",
+      "a": "gv",
+      "rect": [
+        1154.97,
+        298.58,
+        110.08,
+        33.97
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "sfx",
+      "rect": [
+        1290.36,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "music",
+      "rect": [
+        1336.52,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn btn-ghost icon-btn opt-m",
+      "tag": "BUTTON",
+      "t": "fx",
+      "rect": [
+        1382.67,
+        11.14,
+        40.06,
+        48.77
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "scene",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ\nPHÁP SƯ HỖN LOẠN TUYÊN BỐ\n“Đa thức 3x2 + 2x2 − 5x2 + 4x − 1 có bậc là 2 vì có hạng tử 3x2.”"
+    },
+    {
+      "cls": "b25-canvas",
+      "tag": "CANVAS",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-boss",
+      "tag": "DIV",
+      "rect": [
+        966.3,
+        252.69,
+        254.89,
+        411.09
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ward",
+      "tag": "DIV",
+      "crack": "3",
+      "rect": [
+        953.5,
+        211.59,
+        280.39,
+        452.3
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "fig fig-hero",
+      "tag": "DIV",
+      "rect": [
+        260,
+        363.19,
+        186.39,
+        300.59
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "plate hhud",
+      "tag": "DIV",
+      "rect": [
+        17.27,
+        72.28,
+        299.84,
+        61.2
+      ],
+      "txt": "Học Trò\n100/100\n0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "ava",
+      "tag": "DIV",
+      "rect": [
+        22.61,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "CANVAS",
+      "rect": [
+        24.61,
+        79.63,
+        46.52,
+        46.52
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hbar",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        27.14
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        82.7,
+        89.31,
+        165.48,
+        16
+      ],
+      "txt": "Học Trò\n100/100"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        82.7,
+        91.31,
+        47.48,
+        13.41
+      ],
+      "txt": "Học Trò"
+    },
+    {
+      "cls": "hn",
+      "tag": "SPAN",
+      "rect": [
+        193.72,
+        89.31,
+        54.47,
+        16
+      ],
+      "txt": "100/100"
+    },
+    {
+      "cls": "hp hero",
+      "tag": "DIV",
+      "rect": [
+        82.7,
+        107.05,
+        165.48,
+        9.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "hp-t",
+      "tag": "DIV",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "lag",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "cur",
+      "tag": "I",
+      "rect": [
+        85.7,
+        110.05,
+        159.48,
+        3.41
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "ult",
+      "tag": "BUTTON",
+      "rect": [
+        257.77,
+        77.63,
+        50.52,
+        50.52
+      ],
+      "txt": "0%\nTUYỆT KỸ"
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        273.17,
+        96.61,
+        19.7,
+        12.55
+      ],
+      "txt": "0%"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        251.23,
+        123.03,
+        63.58,
+        15.91
+      ],
+      "txt": "TUYỆT KỸ"
+    },
+    {
+      "cls": "stele",
+      "tag": "DIV",
+      "rect": [
+        325.16,
+        72.28,
+        789.69,
+        57.48
+      ],
+      "txt": "PHÁP SƯ HỖN LOẠN TUYÊN BỐ\n“Đa thức 3x2 + 2x2 − 5x2 + 4x − 1 có bậc là 2 vì có hạng tử 3x2.”"
+    },
+    {
+      "cls": "",
+      "tag": "SMALL",
+      "rect": [
+        620.14,
+        79.2,
+        199.72,
+        12.53
+      ],
+      "txt": "PHÁP SƯ HỖN LOẠN TUYÊN BỐ"
+    },
+    {
+      "cls": "pb",
+      "tag": "DIV",
+      "rect": [
+        355.77,
+        94.33,
+        728.47,
+        27.13
+      ],
+      "txt": "“Đa thức 3x2 + 2x2 − 5x2 + 4x − 1 có bậc là 2 vì có hạng tử 3x2.”",
+      "inner": [
+        355.77,
+        94.33,
+        728.47,
+        27
+      ]
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        489.23,
+        95.83,
+        8.95,
+        16
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        555.36,
+        95.83,
+        8.95,
+        16
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        622.11,
+        95.83,
+        8.95,
+        16
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        1058.17,
+        95.83,
+        8.95,
+        16
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "panel",
+      "tag": "DIV",
+      "rect": [
+        110.3,
+        680.77,
+        1219.39,
+        121.23
+      ],
+      "txt": "Kiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng.\n\nSai, vì 3x2 + 2x2 = 5x4 nên đa thức có bậc là 4.\nĐúng, vì chỉ cần tìm số mũ lớn nh"
+    },
+    {
+      "cls": "",
+      "tag": "P",
+      "rect": [
+        127.3,
+        687.77,
+        1173.39,
+        18.22
+      ],
+      "txt": "Kiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng."
+    },
+    {
+      "cls": "",
+      "tag": "B",
+      "rect": [
+        512.69,
+        687.77,
+        199.05,
+        18
+      ],
+      "txt": "Kiểm tra lập luận của Thủ lĩnh"
+    },
+    {
+      "cls": "host",
+      "tag": "DIV",
+      "rect": [
+        127.3,
+        711.98,
+        1185.39,
+        81.02
+      ],
+      "txt": "Sai, vì 3x2 + 2x2 = 5x4 nên đa thức có bậc là 4.\nĐúng, vì chỉ cần tìm số mũ lớn nhất trong các hạng tử ban đầu.\nSai, vì phải thu gọn trước: 3x2 +"
+    },
+    {
+      "cls": "stmts reasoning",
+      "tag": "DIV",
+      "rect": [
+        134.25,
+        719.81,
+        1171.48,
+        71.19
+      ],
+      "txt": "Sai, vì 3x2 + 2x2 = 5x4 nên đa thức có bậc là 4.\nĐúng, vì chỉ cần tìm số mũ lớn nhất trong các hạng tử ban đầu.\nSai, vì phải thu gọn trước: 3x2 +"
+    },
+    {
+      "cls": "stmt",
+      "tag": "BUTTON",
+      "i": "1",
+      "rect": [
+        134.25,
+        719.81,
+        382.95,
+        71.19
+      ],
+      "txt": "Sai, vì 3x2 + 2x2 = 5x4 nên đa thức có bậc là 4."
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        225.13,
+        730.28,
+        7.27,
+        14
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        272.08,
+        730.28,
+        7.27,
+        14
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        321.25,
+        730.28,
+        7.92,
+        14
+      ],
+      "txt": "4"
+    },
+    {
+      "cls": "stmt",
+      "tag": "BUTTON",
+      "i": "0",
+      "rect": [
+        528.52,
+        719.81,
+        382.95,
+        71.19
+      ],
+      "txt": "Đúng, vì chỉ cần tìm số mũ lớn nhất trong các hạng tử ban đầu."
+    },
+    {
+      "cls": "stmt",
+      "tag": "BUTTON",
+      "i": "2",
+      "rect": [
+        922.78,
+        719.81,
+        382.95,
+        71.19
+      ],
+      "txt": "Sai, vì phải thu gọn trước: 3x2 + 2x2 − 5x2 = 0, đa thức còn 4x − 1 nên có bậc là 1."
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        1178.53,
+        730.28,
+        7.27,
+        14
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        1225.48,
+        730.28,
+        7.27,
+        14
+      ],
+      "txt": "2"
+    },
+    {
+      "cls": "",
+      "tag": "SUP",
+      "rect": [
+        1273.08,
+        730.28,
+        7.27,
+        14
+      ],
+      "txt": "2"
+    }
+  ],
+  "stage": 2,
+  "phase": 3,
+  "correct": 2,
+  "round": {
+    "choiceSeed": [
+      "HS01",
+      "7A1",
+      1,
+      2
+    ],
+    "type": "merge",
+    "pb": {
+      "op": "sum",
+      "terms": [
+        {
+          "c": 4,
+          "d": 2
+        },
+        {
+          "c": -2,
+          "d": 1
+        },
+        {
+          "c": 1,
+          "d": 2
+        },
+        {
+          "c": 5,
+          "d": 1
+        },
+        {
+          "c": 7,
+          "d": 0
+        },
+        {
+          "c": 2,
+          "d": 0
+        }
+      ]
+    },
+    "terms": [
+      {
+        "c": 4,
+        "d": 2
+      },
+      {
+        "c": -2,
+        "d": 1
+      },
+      {
+        "c": 1,
+        "d": 2
+      },
+      {
+        "c": 5,
+        "d": 1
+      },
+      {
+        "c": 7,
+        "d": 0
+      },
+      {
+        "c": 2,
+        "d": 0
+      }
+    ],
+    "hint": "Chọn các thẻ cùng bậc. Hai hệ số đối nhau có tổng bằng 0."
+  }
+}

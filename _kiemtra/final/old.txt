@@ -1,0 +1,3076 @@
+  ỦY BAN NHÂN DÂN THÀNH PHỐ HỒ CHÍ MINH
+         TRƯỜNG ĐẠI HỌC SÀI GÒN
+
+
+
+
+               PHẠM MINH TRÍ
+
+
+
+  ỨNG DỤNG TRÍ TUỆ NHÂN TẠO HỖ TRỢ
+ THIẾT KẾ CÁC TRÒ CHƠI HỌC TẬP THUỘC
+CHỦ ĐỀ BIỂU THỨC ĐẠI SỐ VÀ ĐA THỨC MỘT
+                 BIẾN LỚP 7
+
+
+
+             LUẬN VĂN THẠC SĨ
+  NGÀNH: LÝ LUẬN VÀ PHƯƠNG PHÁP DẠY HỌC
+                BỘ MÔN TOÁN
+
+
+
+
+        Thành phố Hồ Chí Minh, năm 2027
+  ỦY BAN NHÂN DÂN THÀNH PHỐ HỒ CHÍ MINH
+         TRƯỜNG ĐẠI HỌC SÀI GÒN
+
+
+
+
+               PHẠM MINH TRÍ
+
+
+  ỨNG DỤNG TRÍ TUỆ NHÂN TẠO HỖ TRỢ
+ THIẾT KẾ CÁC TRÒ CHƠI HỌC TẬP THUỘC
+CHỦ ĐỀ BIỂU THỨC ĐẠI SỐ VÀ ĐA THỨC MỘT
+                 BIẾN LỚP 7
+
+
+             LUẬN VĂN THẠC SĨ
+  NGÀNH: LÝ LUẬN VÀ PHƯƠNG PHÁP DẠY HỌC
+                BỘ MÔN TOÁN
+
+            MÃ SỐ NGÀNH: 8140111
+               Người hướng dẫn:
+
+
+
+
+          TS. PHẠM THỊ THANH TÚ
+
+
+        Thành phố Hồ Chí Minh, năm 2027
+                                          i
+
+
+                                LỜI CAM ĐOAN
+
+      Tôi tên là Phạm Minh Trí, cam đoan rằng luận văn Thạc sĩ với đề tài “Ứng
+dụng trí tuệ nhân tạo hỗ trợ thiết kế các trò chơi học tập thuộc chủ đề biểu thức đại
+số và đa thức một biến lớp 7” là công trình nghiên cứu của riêng tôi, được thực hiện
+dưới sự hướng dẫn khoa học của TS. Phạm Thị Thanh Tú.
+
+      Những số liệu điều tra, kết quả thực nghiệm sư phạm trình bày trong luận
+văn là hoàn toàn trung thực và chưa từng được sử dụng để bảo vệ bất kỳ học vị nào.
+Mọi kế thừa, tham khảo từ các công trình nghiên cứu của các tác giả đều được trích
+dẫn nguồn gốc đầy đủ, rõ ràng theo đúng quy định.
+
+      Tôi xin hoàn toàn chịu trách nhiệm trước Hội đồng chấm luận văn và Trường
+Đại học Sài Gòn về lời cam đoan này.
+
+                               Thành phố Hồ Chí Minh, ngày … tháng … năm 2027
+
+                                                  Tác giả luận văn
+
+
+
+
+                                                    Phạm Minh Trí
+                                           ii
+
+
+                                    LỜI CẢM ƠN
+
+       Trong suốt quá trình học tập, nghiên cứu và hoàn thành luận văn Thạc sĩ tại
+Trường Đại học Sài Gòn, tôi đã nhận được rất nhiều sự quan tâm, giúp đỡ và tạo
+điều kiện thuận lợi từ quý thầy cô, đơn vị công tác, đồng nghiệp, gia đình và bạn bè.
+
+       Trước hết, tôi xin bày tỏ lòng biết ơn chân thành đến Ban Giám hiệu, Phòng
+Đào tạo Sau đại học, Khoa Toán – Ứng dụng cùng toàn thể quý thầy cô giảng dạy tại
+Trường Đại học Sài Gòn đã truyền đạt những kiến thức khoa học quý báu và tạo môi
+trường học thuật thuận lợi trong suốt thời gian tôi theo học chương trình cao học.
+
+       Đặc biệt, tôi xin gửi lời tri ân sâu sắc nhất đến TS. Phạm Thị Thanh Tú,
+giảng viên hướng dẫn khoa học đã luôn tận tâm chỉ bảo, định hướng nghiên cứu,
+đóng góp nhiều ý kiến chuyên môn xác đáng và động viên tôi trong suốt quá trình
+thực hiện và hoàn thiện luận văn.
+
+       Tôi cũng xin trân trọng cảm ơn Ban Giám đốc, quý thầy cô đồng nghiệp
+cùng các em học sinh lớp 7 tại Công ty Trách nhiệm hữu hạn Giáo dục Tấn Thịnh
+đã luôn ủng hộ, hỗ trợ về điều kiện tổ chức và tích cực tham gia, phối hợp trong quá
+trình tôi tiến hành khảo sát thực trạng cũng như thực nghiệm sư phạm cho đề tài.
+
+       Cuối cùng, tôi xin gửi lời cảm ơn đến gia đình, bạn bè và các anh chị học
+viên cùng khóa đã luôn sẻ chia, cổ vũ và tiếp thêm động lực để tôi hoàn thành chặng
+đường học tập này.
+
+       Mặc dù bản thân đã có nhiều cố gắng trong quá trình nghiên cứu, luận văn
+khó tránh khỏi những hạn chế và thiếu sót nhất định. Tôi rất mong nhận được những
+ý kiến đóng góp quý báu của quý thầy cô trong Hội đồng chấm luận văn để đề tài
+được hoàn thiện hơn.
+
+                                Thành phố Hồ Chí Minh, ngày … tháng … năm 2027
+
+                                                     Tác giả luận văn
+
+
+
+                                                     Phạm Minh Trí
+                                                            iii
+
+
+                                                    MỤC LỤC
+
+LỜI CAM ĐOAN ...................................................................................................... i
+
+LỜI CẢM ƠN ........................................................................................................... ii
+
+MỤC LỤC ................................................................................................................ iii
+
+DANH MỤC CÁC KÝ HIỆU, CÁC CHỮ VIẾT TẮT....................................... vii
+
+DANH MỤC CÁC BIỂU, BẢNG ........................................................................ viii
+
+DANH MỤC CÁC HÌNH ẢNH, SƠ ĐỒ ............................................................... ix
+
+MỞ ĐẦU ....................................................................................................................1
+
+   1. Lý do chọn đề tài ...............................................................................................1
+
+   2. Tổng quan tình hình nghiên cứu .....................................................................2
+
+   3. Mục đích và nhiệm vụ nghiên cứu ...................................................................4
+
+   4. Đối tượng và phạm vi nghiên cứu ....................................................................5
+
+   5. Phương pháp nghiên cứu..................................................................................6
+
+   6. Giả thuyết khoa học ..........................................................................................6
+
+   7. Những đóng góp mới .........................................................................................7
+
+   8. Cấu trúc của luận văn .......................................................................................7
+
+CHƯƠNG 1. CƠ SỞ LÝ LUẬN VÀ THỰC TIỄN ................................................8
+
+   1.1. Cơ sở lý luận về trò chơi học tập ..................................................................8
+
+       1.1.1. Học thông qua chơi và trò chơi học tập ..................................................8
+
+       1.1.2. Vai trò của trò chơi học tập trong việc phát triển năng lực toán học .11
+                                                                iv
+
+
+   1.2. Trí tuệ nhân tạo và ứng dụng trong thiết kế trò chơi học tập .................13
+
+      1.2.1. Khái quát về trí tuệ nhân tạo trong giáo dục ........................................13
+
+      1.2.2. Vai trò của trí tuệ nhân tạo trong việc hỗ trợ giáo viên thiết kế trò chơi
+      học tập ...............................................................................................................15
+
+      1.2.3. Nguyên tắc ứng dụng trí tuệ nhân tạo vào thiết kế trò chơi học tập ......17
+
+   1.3. Cơ sở lý luận về dạy học chủ đề Biểu thức đại số và đa thức một biến lớp
+   7 .............................................................................................................................18
+
+      1.3.1. Yêu cầu cần đạt và nội dung chủ đề Biểu thức đại số và đa thức một
+      biến theo Chương trình giáo dục phổ thông 2018 ..........................................18
+
+      1.3.2. Những khó khăn và sai lầm phổ biến của học sinh khi học chủ đề
+      Biểu thức đại số và đa thức một biến ..............................................................20
+
+   1.4. Thực trạng dạy học chủ đề và ứng dụng trí tuệ nhân tạo thiết kế trò chơi
+   học tập ..................................................................................................................23
+
+      1.4.1. Khái quát quá trình khảo sát thực trạng...............................................23
+
+      1.4.2. Kết quả khảo sát .....................................................................................24
+
+   1.5. Kết luận Chương 1 .......................................................................................26
+
+CHƯƠNG 2. ỨNG DỤNG TRÍ TUỆ NHÂN TẠO HỖ TRỢ THIẾT KẾ CÁC
+TRÒ CHƠI HỌC TẬP THUỘC CHỦ ĐỀ BIỂU THỨC ĐẠI SỐ VÀ ĐA
+THỨC MỘT BIẾN LỚP 7 .....................................................................................27
+
+   2.1. Nguyên tắc sư phạm, lựa chọn công cụ và quy trình ứng dụng trí tuệ
+   nhân tạo hỗ trợ thiết kế trò chơi học tập ..........................................................27
+
+      2.1.1. Các nguyên tắc sư phạm trong thiết kế trò chơi học tập chủ đề Biểu
+      thức đại số và đa thức một biến lớp 7..............................................................27
+                                                             v
+
+
+   2.1.2. Lựa chọn công cụ trí tuệ nhân tạo hỗ trợ thiết kế trò chơi học tập.....29
+
+   2.1.3. Quy trình ứng dụng trí tuệ nhân tạo hỗ trợ thiết kế trò chơi học tập .32
+
+2.2. Thiết kế hệ thống trò chơi học tập Đại Chiến Đại Số gắn với tình huống
+dạy học ..................................................................................................................36
+
+   2.2.1. Màn 1: Biểu thức đại số và tính giá trị (Golem Đá Cổ Ngữ) ...............39
+
+   2.2.2. Màn 2: Đơn thức, đa thức một biến, thu gọn và bậc (Pháp Sư Hỗn
+   Loạn) .................................................................................................................41
+
+   2.2.3. Màn 3: Nghiệm của đa thức một biến (Đại Ma Vương Zero) .............42
+
+   2.2.4. Màn 4: Cộng, trừ đa thức một biến và quy tắc dấu ngoặc (Kỵ Sĩ
+   Gương Đảo Chiều) ...........................................................................................44
+
+   2.2.5. Màn 5: Nhân, chia đa thức một biến (Thủ Lĩnh Lò Luyện Giả Kim) .45
+
+   2.2.6. Các chế độ tổ chức lớp học và bảng tổng hợp năm màn chơi ......................
+            47
+
+2.3. Hệ thống ghi nhận dữ liệu học tập và cơ chế nhận diện, khắc phục sáu
+nhóm sai lầm ........................................................................................................48
+
+   2.3.1. Cấu trúc hệ thống ghi nhận dữ liệu quá trình học tập ........................49
+
+   2.3.2. Cơ chế nhận diện và phản hồi khắc phục sáu nhóm sai lầm phổ biến
+   của học sinh lớp 7 ............................................................................................52
+
+2.4. Kế hoạch bài dạy minh họa tổ chức dạy học có sử dụng trò chơi học tập
+...............................................................................................................................54
+
+   2.4.1. Phương án tích hợp trò chơi học tập vào tiến trình dạy học ...............54
+                                                           vi
+
+
+       2.4.2. Kế hoạch bài dạy minh họa: Phép cộng và phép trừ đa thức một biến
+               57
+
+       2.4.3. Một số lưu ý sư phạm khi tổ chức dạy học có sử dụng trò chơi học tập
+               57
+
+   2.5. Kết luận Chương 2 .......................................................................................57
+
+CHƯƠNG 3. THỰC NGHIỆM SƯ PHẠM ..........................................................58
+
+   3.1. Mục đích, nội dung và kế hoạch thực nghiệm sư phạm ...........................58
+
+   3.2. Công cụ đo lường và tiêu chí đánh giá kết quả thực nghiệm ...................58
+
+   3.3. Phân tích kết quả thực nghiệm (định lượng từ dữ liệu quá trình học tập
+   – kiểm tra và định tính) ......................................................................................58
+
+   3.4. Đánh giá tính khả thi, hiệu quả và bài học kinh nghiệm ..........................58
+
+   3.5. Kết luận Chương 3 .......................................................................................58
+
+KẾT LUẬN VÀ KHUYẾN NGHỊ .........................................................................59
+
+DANH MỤC CÁC CÔNG TRÌNH CỦA TÁC GIẢ ............................................60
+
+TÀI LIỆU THAM KHẢO ......................................................................................61
+
+PHỤ LỤC 1 ..............................................................................................................65
+
+PHỤ LỤC 2 ..............................................................................................................73
+
+PHỤ LỤC 3 ..............................................................................................................80
+                        vii
+
+
+      DANH MỤC CÁC KÝ HIỆU, CÁC CHỮ VIẾT TẮT
+
+STT     Chữ viết tắt                   Viết đầy đủ
+
+ 1          AI           Trí tuệ nhân tạo (Artificial Intelligence)
+
+ 2       CTGDPT               Chương trình giáo dục phổ thông
+
+ 3          ĐC                          Đối chứng
+
+ 4          GV                          Giáo viên
+
+ 5          HS                           Học sinh
+
+ 6        THCS                       Trung học cơ sở
+
+ 7          TN                         Thực nghiệm
+
+ 8        TNHH                     Trách nhiệm hữu hạn
+                                                        viii
+
+
+                                DANH MỤC CÁC BIỂU, BẢNG
+
+Bảng 1.1. Nội dung và yêu cầu cần đạt chủ đề Biểu thức đại số và đa thức một biến
+          lớp 7 (Bộ Giáo dục và Đào tạo, 2018) .................................................... 19
+Bảng 1.2. Đánh giá của giáo viên về mức độ phổ biến các sai lầm của học sinh lớp
+          7 trong chủ đề Biểu thức đại số và đa thức một biến .............................. 24
+Bảng 1.3. Thực trạng kiến thức nền tiền đề và nhu cầu đối với trò chơi học tập của
+          học sinh lớp 7 tại Công ty TNHH Giáo dục Tấn Thịnh .......................... 25
+Bảng 2.1. Tiêu chí đánh giá và căn cứ lựa chọn công cụ trí tuệ nhân tạo Claude hỗ
+          trợ thiết kế trò chơi học tập ..................................................................... 31
+Bảng 2.2. Quy trình năm bước ứng dụng công cụ trí tuệ nhân tạo Claude hỗ trợ thiết
+          kế trò chơi học tập ................................................................................... 34
+Bảng 2.3. Tổng hợp cấu trúc năm màn chơi và tiến trình bốn pha trong trò chơi Đại
+          Chiến Đại Số ........................................................................................... 48
+Bảng 2.4. Cấu trúc mười bốn chỉ số ghi nhận quá trình học tập trong trò chơi học
+          tập Đại Chiến Đại Số............................................................................... 49
+Bảng 2.5. Cơ chế nhận diện và phản hồi khắc phục sáu nhóm sai lầm đại số trong
+          trò chơi học tập ........................................................................................ 52
+Bảng 2.6. Phương án tích hợp trò chơi học tập theo tiến trình Chương VII sách giáo
+          khoa Toán 7, tập hai (Kết nối tri thức với cuộc sống) ............................ 55
+                                                           ix
+
+
+                           DANH MỤC CÁC HÌNH ẢNH, SƠ ĐỒ
+
+Hình 2.1. Giao diện màn hình chính của trò chơi học tập Đại Chiến Đại Số ......... 37
+Hình 2.2. Cấu trúc vận hành bốn pha tình huống dạy học trên giao diện sân đấu .. 39
+Hình 2.3. Hướng dẫn thao tác ở pha Hành động (a) và pha Hợp thức hóa (b) của
+          Màn 1....................................................................................................... 41
+Hình 2.4. Hướng dẫn thao tác kéo − thả ở pha Hành động (a) và pha Hợp thức hóa
+          (b) của Màn 2 .......................................................................................... 42
+Hình 2.5. Hướng dẫn thao tác thử nghiệm ở pha Hành động (a) và pha Hợp thức
+          hóa (b) của Màn 3.................................................................................... 44
+Hình 2.6. Hướng dẫn thao tác bỏ dấu ngoặc ở pha Hành động (a) và pha Hợp thức
+          hóa (b) của Màn 4.................................................................................... 45
+Hình 2.7. Hướng dẫn thao tác phép nhân (a) và phép chia đa thức (b) ở pha Hành
+          động của Màn 5 ....................................................................................... 47
+                                          1
+
+
+                                     MỞ ĐẦU
+
+1. Lý do chọn đề tài
+
+       Chương trình giáo dục phổ thông môn Toán năm 2018 đặc biệt nhấn mạnh
+mục tiêu phát triển phẩm chất và năng lực người học, trong đó năng lực tư duy và
+lập luận toán học cùng năng lực giải quyết vấn đề giữ vai trò cốt lõi (Bộ Giáo dục
+và Đào tạo, 2018). Để thực hiện định hướng này, chương trình khuyến khích giáo
+viên tổ chức các hoạt động học tập tích cực, tăng cường trải nghiệm và lồng ghép
+trò chơi học tập nhằm đặt học sinh vào vị trí trung tâm, tự mình tìm tòi và kiến tạo
+tri thức thay vì tiếp nhận thụ động (Bộ Giáo dục và Đào tạo, 2018).
+
+       Trong chương trình Toán lớp 7, chủ đề Biểu thức đại số và đa thức một biến
+là một bước ngoặt quan trọng khi học sinh chuyển từ tư duy số học cụ thể sang tư
+duy đại số trừu tượng với các khái niệm về biến, hạng tử, bậc, nghiệm và các phép
+toán trên đa thức (Bộ Giáo dục và Đào tạo, 2018). Trong thực tế giảng dạy, nếu
+giáo viên chỉ áp dụng lối truyền đạt truyền thống với bảng phấn và bài tập tĩnh, học
+sinh rất dễ nhầm lẫn khái niệm biến, gộp sai hạng tử đồng dạng, sai quy tắc dấu
+ngoặc hoặc xác định nhầm bậc của đa thức. Vì thế, các em cần một môi trường
+tương tác động để trực tiếp thao tác trên ký hiệu đại số và tự rút ra quy luật khắc sâu
+(Decker-Woodrow và cộng sự, 2023).
+
+       Cùng lúc đó, sự phát triển mạnh mẽ của trí tuệ nhân tạo đang mở ra công cụ
+hỗ trợ thiết thực giúp giáo viên phổ thông tự thiết kế các trò chơi học tập tương tác
+mà không cần nền tảng lập trình chuyên sâu. Báo cáo giáo dục số toàn cầu cho thấy
+ngày càng nhiều giáo viên trung học cơ sở tiếp cận trí tuệ nhân tạo, đồng thời chỉ ra
+rằng hướng đi mang lại hiệu quả học tập bền vững là giáo viên trực tiếp sử dụng trí
+tuệ nhân tạo để thiết kế công cụ học tập theo nguyên tắc sư phạm, thay vì để học
+sinh phụ thuộc vào công cụ giải bài hộ (OECD, 2026).
+
+       Từ những lý do về lý luận và thực tiễn trên, tôi lựa chọn đề tài “Ứng dụng trí
+tuệ nhân tạo hỗ trợ thiết kế các trò chơi học tập thuộc chủ đề biểu thức đại số và đa
+thức một biến lớp 7” nhằm xây dựng quy trình sư phạm khả thi giúp giáo viên thiết
+                                             2
+
+
+kế hệ thống trò chơi học tập tương tác, biến các quy tắc đại số khô khan thành
+những thử thách khám phá và giải quyết vấn đề đầy hứng thú.
+
+2. Tổng quan tình hình nghiên cứu
+
+2.1. Tình hình nghiên cứu về ứng dụng trí tuệ nhân tạo và trò chơi học tập
+      trong môn Toán
+
+      Trên bình diện quốc tế, hiệu quả của học tập khám phá và trò chơi học tập đã
+được kiểm chứng qua nhiều phân tích tổng hợp quy mô lớn. Phân tích tổng hợp 164
+công trình nghiên cứu của Alfieri và cộng sự (2011) chứng minh rằng khám phá tự
+do không có hỗ trợ ở lứa tuổi vị thành niên mang lại hiệu quả âm ( d = −0,53 ), trong
+khi khám phá có hướng dẫn ( d = +0,50 ) và cơ chế gợi ý tự giải thích ( d = +0,36 )
+lại giúp cải thiện rõ rệt kết quả học tập. Riêng đối với trò chơi học tập trong lĩnh
+vực toán học và khoa học, phân tích tổng hợp 123 nghiên cứu của Gui và cộng sự
+(2023) cảnh báo hiệu ứng gộp ở môn Toán còn nhỏ và chưa đạt ý nghĩa thống kê
+( g = 0,179 ) do nhiều sản phẩm chỉ dừng ở dạng trắc nghiệm gắn điểm thưởng bề
+mặt; trái lại, những trò chơi học tập được bổ sung cơ chế phục vụ học tập như phản
+hồi    tức   thời   và   tự   giải   thích    đạt   cỡ    hiệu   ứng   cao   vượt   trội
+( g = 0,432 ) so với yếu tố giải trí thuần túy ( g = 0,175 ).
+
+      Khi trí tuệ nhân tạo được ứng dụng vào giáo dục Toán trong giai đoạn 2022–
+2026, các nghiên cứu thực chứng vừa khẳng định tiềm năng hỗ trợ thiết kế nhanh
+học liệu vừa chỉ rõ giới hạn cần kiểm soát. Tổng quan hệ thống 66 nghiên cứu của
+Chao và Han (2026) ghi nhận có tới 70% công trình báo cáo tình trạng sai sót trong
+suy luận toán học khi sử dụng trực tiếp trí tuệ nhân tạo, cho thấy giáo viên không
+nên để công cụ tự động chấm bài hoặc dẫn dắt toán học thiếu kiểm soát trong lúc
+học sinh học tập. Bên cạnh đó, nghiên cứu kiểm chuẩn khả năng thiết kế trò chơi
+học tập bằng trí tuệ nhân tạo của Agarwal và cộng sự (2026) chỉ ra rằng dù sản
+phẩm sinh ra vận hành được trong 100% lần thử, độ khớp với mục tiêu nhận thức
+chỉ đạt 23% khi giáo viên đưa ra một yêu cầu đơn lẻ, nhưng tăng lên 67% khi trao
+đổi tinh chỉnh nhiều lượt và đạt 90% khi đi kèm tiêu chí kiểm định sư phạm rõ ràng.
+                                         3
+
+
+    Tại Việt Nam, xu hướng thiết kế trò chơi học tập có ứng dụng công nghệ trong
+môn Toán theo Chương trình giáo dục phổ thông 2018 ngày càng được chú trọng.
+Trịnh Thị Phương Thảo và cộng sự (2022) đã đề xuất quy trình năm bước thiết kế
+và sử dụng trò chơi học tập trong dạy học Toán lớp 6 theo hướng giúp học sinh tự
+phát hiện tri thức mới. Gần đây hơn, Vũ Như Thư Hương và cộng sự (2025) thực
+nghiệm trên học sinh trung học cơ sở tại Thành phố Hồ Chí Minh khẳng định trò
+chơi học tập giúp các em tự khám phá quy tắc phép tính số nguyên thông qua trải
+nghiệm trực tiếp. Ở hướng ứng dụng trí tuệ nhân tạo, Phạm Huyền Trang (2026) đã
+xây dựng quy trình bốn bước hỗ trợ giáo viên không chuyên lập trình sử dụng trí tuệ
+nhân tạo tạo mã nguồn trò chơi học tập chạy trực tiếp trên trình duyệt, song nội
+dung minh họa mới dừng ở mạch thống kê bậc tiểu học.
+
+2.2. Tình hình nghiên cứu về dạy học chủ đề Biểu thức đại số và đa thức một
+    biến
+
+    Đối với mạch Đại số đầu cấp trung học cơ sở, thử nghiệm đối chứng ngẫu nhiên
+trên 1.850 học sinh lớp 7 của Decker-Woodrow và cộng sự (2023) về biểu thức đại
+số, biến số, gom hạng tử đồng dạng và tính phân phối chứng minh hai trò chơi học
+tập cho phép thao tác trực tiếp trên ký hiệu đại số là From Here to There! (
+g = 0,138 ) và DragonBox 12+ ( g = 0,240 ) nâng cao hiểu biết khái niệm vượt trội
+so với bài tập trực tuyến thông thường. Dù vậy, nghiên cứu trực tiếp trên học sinh
+lớp 7 học cộng, trừ, nhân biểu thức đại số và đa thức bậc hai x 2 + 2 x − 3 của Güler
+Selek và cộng sự (2024) lại chỉ ra hạn chế phổ biến của nhiều trò chơi học tập hiện
+hành: hình thức chọn đáp án trắc nghiệm dễ khiến học sinh dùng mẹo loại trừ, còn
+đồng hồ đếm ngược tạo áp lực làm gián đoạn quá trình suy luận.
+
+   Xét trên bình diện chung, Alonso-Fernández (2026) nhận định số lượng trò chơi
+học tập được thiết kế chuyên biệt cho môn Toán lớp 7 và lớp 8 hiện vẫn còn rất
+khan hiếm so với bậc tiểu học. Tại Việt Nam, nghiên cứu thiết kế trò chơi học tập
+gần nhất thuộc mạch Đại số trung học cơ sở của Nguyễn Thụy Phương Trâm và
+Hoàng Gia Bảo (2026) cũng mới tập trung vào chủ đề liền kề sau là Các hằng đẳng
+                                          4
+
+
+thức đáng nhớ ở Toán lớp 8, chưa có công trình chuyên sâu giải quyết toàn diện
+mạch Biểu thức đại số và đa thức một biến lớp 7.
+
+2.3. Khoảng trống nghiên cứu và định hướng của đề tài
+
+    Từ tổng quan trên có thể thấy một khoảng trống nghiên cứu rõ rệt: chưa có công
+trình trong nước hay quốc tế nào kết hợp đồng thời việc giáo viên sử dụng trí tuệ
+nhân tạo hỗ trợ thiết kế trò chơi học tập chạy độc lập trên trình duyệt với quy tắc
+kiểm tra toán học chính xác (nhằm loại bỏ sai sót suy luận trong quá trình chơi),
+tích hợp cơ chế khám phá có hướng dẫn cùng thao tác trực tiếp trên ký hiệu đại số
+(thay cho trắc nghiệm bề mặt), và triển khai trọn vẹn cho chủ đề Biểu thức đại số và
+đa thức một biến lớp 7.
+
+    Đề tài này tập trung giải quyết khoảng trống đó bằng cách xây dựng quy trình
+ứng dụng trí tuệ nhân tạo có sự kiểm soát sư phạm chặt chẽ để thiết kế hệ thống trò
+chơi học tập tương tác. Qua đó, học sinh lớp 7 được trực tiếp thao tác, thu gọn, biến
+đổi và kiểm chứng các quy luật về biểu thức đại số và đa thức một biến, giúp khắc
+phục lỗi sai phổ biến và phát triển năng lực tư duy đại số.
+
+3. Mục đích và nhiệm vụ nghiên cứu
+
+3.1. Mục đích nghiên cứu
+
+   Ứng dụng trí tuệ nhân tạo để thiết kế và tổ chức các trò chơi học tập thuộc chủ
+đề Biểu thức đại số và đa thức một biến nhằm nâng cao hứng thú học tập, khắc phục
+các khó khăn nhận thức và phát triển năng lực tư duy đại số cho học sinh lớp 7.
+
+3.2. Nhiệm vụ nghiên cứu
+
+    Nghiên cứu cơ sở lý luận về trò chơi học tập, dạy học khám phá có hướng dẫn,
+nguyên tắc ứng dụng trí tuệ nhân tạo hỗ trợ thiết kế trò chơi học tập và đặc điểm
+dạy học chủ đề Biểu thức đại số và đa thức một biến lớp 7 theo Chương trình giáo
+dục phổ thông 2018.
+                                         5
+
+
+    Khảo sát thực trạng dạy học chủ đề Biểu thức đại số và đa thức một biến cũng
+như nhu cầu, mức độ sử dụng trò chơi học tập đối với học sinh lớp 7 tại Công ty
+TNHH Giáo dục Tấn Thịnh và giáo viên Toán trung học cơ sở.
+
+    Xây dựng nguyên tắc và quy trình ứng dụng trí tuệ nhân tạo hỗ trợ giáo viên
+thiết kế hệ thống trò chơi học tập tương tác cho chủ đề Biểu thức đại số và đa thức
+một biến lớp 7, đồng thời đề xuất cách thức tổ chức lồng ghép vào tiến trình dạy
+học.
+
+    Tổ chức thực nghiệm sư phạm tại Công ty TNHH Giáo dục Tấn Thịnh nhằm
+kiểm chứng tính khả thi và hiệu quả của hệ thống trò chơi học tập đối với mức độ
+hiểu bài, khả năng vận dụng kiến thức và hứng thú học tập của học sinh lớp 7.
+
+4. Đối tượng và phạm vi nghiên cứu
+
+4.1. Đối tượng nghiên cứu
+
+   Quy trình ứng dụng trí tuệ nhân tạo vào việc hỗ trợ thiết kế và tổ chức trò chơi
+học tập trong dạy học chủ đề Biểu thức đại số và đa thức một biến môn Toán lớp 7.
+
+4.2. Phạm vi nghiên cứu
+
+    Về nội dung, đề tài tập trung vào toàn bộ mạch kiến thức chủ đề Biểu thức đại
+số và đa thức một biến trong chương trình Toán lớp 7 theo Chương trình giáo dục
+phổ thông 2018. Trước hết, học sinh tìm hiểu biểu thức đại số, đơn thức và đa thức
+một biến, học cách thu gọn và xác định bậc của đa thức. Tiếp đó, các em tìm hiểu
+nghiệm của đa thức một biến rồi lần lượt thực hiện phép cộng, phép trừ, phép nhân
+và phép chia đa thức một biến.
+
+    Về không gian và đối tượng thực nghiệm, quá trình khảo sát thực trạng và tổ
+chức thực nghiệm sư phạm được tiến hành trực tiếp trên đối tượng học sinh lớp 7
+đang theo học tại Công ty TNHH Giáo dục Tấn Thịnh, Thành phố Hồ Chí Minh
+(kết hợp khảo sát bổ sung ý kiến giáo viên giảng dạy môn Toán trung học cơ sở để
+bảo đảm tính khách quan cho đánh giá thực trạng).
+                                         6
+
+
+5. Phương pháp nghiên cứu
+
+5.1. Nhóm phương pháp nghiên cứu lý luận
+
+   Sử dụng các phương pháp phân tích, tổng hợp, hệ thống hóa và khái quát hóa
+các văn bản chương trình, giáo trình và công trình khoa học trong và ngoài nước về
+trò chơi học tập, dạy học khám phá có hướng dẫn, ứng dụng trí tuệ nhân tạo trong
+giáo dục Toán và dạy học Đại số lớp 7 để xây dựng khung cơ sở lý luận của đề tài.
+
+5.2. Nhóm phương pháp nghiên cứu thực tiễn
+
+    Sử dụng phương pháp điều tra bằng bảng hỏi nhằm tìm hiểu thực trạng dạy học
+chủ đề Biểu thức đại số và đa thức một biến, các khó khăn học sinh thường gặp và
+mức độ tổ chức trò chơi học tập của giáo viên.
+
+    Sử dụng phương pháp quan sát sư phạm kết hợp phỏng vấn, trao đổi trực tiếp
+với học sinh và đồng nghiệp tại Công ty TNHH Giáo dục Tấn Thịnh nhằm ghi nhận
+diễn biến thái độ, mức độ tập trung và hứng thú của các em khi tham gia trò chơi
+học tập.
+
+   Sử dụng phương pháp thực nghiệm sư phạm nhằm kiểm chứng tính khả thi và
+hiệu quả nhận thức của hệ thống trò chơi học tập trong quá trình dạy học chủ đề
+Biểu thức đại số và đa thức một biến.
+
+5.3. Các phương pháp bổ trợ
+
+    Sử dụng phương pháp thống kê toán học với sự hỗ trợ của phần mềm xử lý dữ
+liệu (Microsoft Excel hoặc SPSS) để phân tích kết quả bài kiểm tra, phiếu khảo sát
+hứng thú và dữ liệu quá trình học tập ghi nhận từ trò chơi, làm căn cứ định lượng
+khách quan kiểm định giả thuyết khoa học.
+
+6. Giả thuyết khoa học
+
+       Nếu xây dựng được quy trình ứng dụng trí tuệ nhân tạo có sự kiểm soát sư
+phạm chặt chẽ để thiết kế hệ thống trò chơi học tập tương tác theo hướng khám phá
+có hướng dẫn và tổ chức lồng ghép hợp lý vào tiến trình dạy học, thì sẽ kích thích
+được hứng thú học tập, khắc phục các khó khăn nhận thức, từ đó nâng cao năng lực
+                                          7
+
+
+tư duy đại số và hiệu quả dạy học chủ đề Biểu thức đại số và đa thức một biến cho
+học sinh lớp 7.
+
+7. Những đóng góp mới
+
+       Về mặt lý luận, đề tài đề xuất quy trình ứng dụng trí tuệ nhân tạo hỗ trợ giáo
+viên không chuyên lập trình tự thiết kế trò chơi học tập chạy độc lập trên trình duyệt
+có quy tắc kiểm tra toán học chính xác, kết hợp nguyên tắc khám phá có hướng dẫn
+trong dạy học Đại số lớp 7.
+
+       Về mặt thực tiễn, đề tài xây dựng hoàn chỉnh hệ thống trò chơi học tập tương
+tác phủ trọn mạch kiến thức Biểu thức đại số và đa thức một biến lớp 7, tích hợp
+phản hồi sửa lỗi sai, sinh bài toán phân hóa chống sao chép và lưu trữ dữ liệu quá
+trình học tập, tạo nguồn học liệu sẵn sàng triển khai mà không phụ thuộc đường
+truyền Internet.
+
+8. Cấu trúc của luận văn
+
+       Ngoài phần Mở đầu, Kết luận và khuyến nghị, Danh mục tài liệu tham khảo
+và Phụ lục, nội dung chính của luận văn gồm ba chương.
+
+       Chương 1: Cơ sở lý luận và thực tiễn.
+
+       Chương 2: Ứng dụng trí tuệ nhân tạo hỗ trợ thiết kế các trò chơi học tập
+thuộc chủ đề biểu thức đại số và đa thức một biến lớp 7.
+
+       Chương 3: Thực nghiệm sư phạm.
+                                          8
+
+
+             CHƯƠNG 1. CƠ SỞ LÝ LUẬN VÀ THỰC TIỄN
+
+1.1. Cơ sở lý luận về trò chơi học tập
+
+1.1.1. Học thông qua chơi và trò chơi học tập
+
+       Trong lý luận dạy học hiện đại, quan điểm học thông qua chơi được xây
+dựng trên nền tảng của tâm lý học nhận thức và thuyết kiến tạo, trong đó người học
+không phải là đối tượng tiếp nhận tri thức một cách thụ động mà là chủ thể trực tiếp
+tương tác với môi trường để tự hình thành hiểu biết mới. Ngay từ công trình kinh
+điển về dạy học khám phá, Bruner (1961) đã phân biệt rõ hai phương thức tổ chức
+hoạt động nhận thức là phương thức giảng giải một chiều và phương thức giả
+thuyết. Khi học tập theo phương thức giả thuyết, học sinh được đặt vào tình huống
+phải tự quan sát, tổ chức lại dữ liệu và suy luận vượt ra ngoài những thông tin có
+sẵn ban đầu; quá trình này mang lại bốn giá trị sư phạm bền vững gồm gia tăng tiềm
+năng trí tuệ, chuyển dịch từ động lực ngoại sinh sang động lực nội tại, hình thành
+phương pháp tự tìm tòi và củng cố khả năng ghi nhớ lâu dài (Bruner, 1961).
+
+       Tuy nhiên, việc vận dụng tư tưởng học tập khám phá vào giáo dục trung học
+cơ sở không thể hiểu theo nghĩa thả nổi để học sinh tự mò mẫm không có định
+hướng. Phân tích tổng hợp 164 công trình thực nghiệm của Alfieri và cộng sự
+(2011) đã cung cấp bằng chứng khoa học quan trọng bác bỏ lối thiết kế khám phá tự
+do thiếu hỗ trợ: khi không có sự dẫn dắt, hình thức khám phá thuần túy mang lại kết
+quả kém hơn so với giảng dạy tường minh ( d = −0,38 ), và mức suy giảm thậm chí
+còn rõ rệt hơn ở nhóm học sinh vị thành niên từ 13 đến 17 tuổi ( d = −0,53 ). Ngược
+lại, hiệu quả học tập tăng rõ rệt khi giáo viên hướng dẫn học sinh khám phá bằng
+phản hồi tức thời, ví dụ mẫu và hệ thống gợi ý hỗ trợ sư phạm với mức độ trợ giúp
+giảm                                                                              dần
+( d = +0,50 ); tương tự, việc bổ sung các câu hỏi gợi ý yêu cầu học sinh tự giải thích
+quy luật vừa quan sát cũng tạo ra mức cải thiện rõ rệt ( d = +0,36 , riêng ở lĩnh vực
+Toán học đạt d = +0,29 ) (Alfieri và cộng sự, 2011). Ở bối cảnh giáo dục Việt Nam,
+nghiên cứu của Nguyễn Ái Quốc và Nguyễn Thị Hồng Hương (2025) cũng khẳng
+                                         9
+
+
+định dạy học khám phá có hướng dẫn là phương pháp trong đó học sinh chủ động
+tìm tòi, phát hiện khái niệm hay quy luật mới nhưng luôn đặt dưới sự dẫn dắt và hỗ
+trợ có cấu trúc của giáo viên. Cơ sở lý luận này là nguyên tắc nền tảng để khẳng
+định rằng mọi hoạt động học thông qua chơi ở môn Toán lớp 7 đều phải gắn chặt
+với cơ chế khám phá có hướng dẫn.
+
+      Trên nền tảng đó, trò chơi học tập được hiểu là một hình thức tổ chức dạy
+học có chủ đích, trong đó các mục tiêu, nội dung và thao tác nhận thức của môn học
+được tích hợp vào hệ thống luật chơi, nhiệm vụ và cơ chế phản hồi nhằm giúp học
+sinh chiếm lĩnh tri thức một cách chủ động và hứng thú. Xét về cấu trúc sư phạm
+trong môn Toán, Vũ Như Thư Hương và cộng sự (2025) hệ thống hóa bốn đặc
+trưng bản chất của trò chơi học tập bao gồm tính quy tắc (xác định giới hạn và cách
+thức thao tác hợp lệ), tính chiến lược (đòi hỏi người học vận dụng tư duy và lựa
+chọn giải pháp chứ không phụ thuộc may rủi), tính dừng (có điều kiện hoàn thành
+và mục tiêu rõ ràng) và tính lôi cuốn (tạo được động lực tham gia tự nguyện). Mở
+rộng sang môi trường tương tác số, Plass và cộng sự (2015) xây dựng khung lý
+thuyết toàn diện cho thấy một trò chơi học tập hiệu quả phải được nâng đỡ đồng
+thời bởi bốn nền tảng là nhận thức, động lực, cảm xúc và văn hóa – xã hội, vận
+hành quanh vòng lặp cốt lõi gồm Thử thách – Phản hồi của người chơi – Phản hồi
+của hệ thống.
+
+      Điểm mấu chốt để phân biệt một trò chơi học tập đúng nghĩa với các hình
+thức trò chơi giải trí hoặc bài tập trắc nghiệm khoác vỏ trò chơi nằm ở ba cơ chế sư
+phạm cốt lõi. Thứ nhất là cơ chế học tập gắn liền với nội dung môn học: theo Plass
+và cộng sự (2015), thao tác chính mà người chơi thực hiện trong trò chơi phải tương
+ứng trực tiếp với thao tác tư duy toán học cần hình thành, thay vì chỉ cộng điểm,
+trao huy hiệu hay xếp hạng bề mặt cho các câu hỏi trắc nghiệm rời rạc. Thực tế
+nghiên cứu của Sager và cộng sự (2023) cảnh báo rằng khi hệ thống điểm số và
+bảng xếp hạng ngoại sinh tách rời khỏi quá trình suy luận, học sinh trung học cơ sở
+nhanh chóng phát sinh hành vi bấm lướt để săn điểm thay vì tìm hiểu bản chất bài
+toán. Đây cũng là nguyên nhân trực tiếp lý giải phát hiện trong phân tích tổng hợp
+                                           10
+
+
+123 nghiên cứu của Gui và cộng sự (2023): những trò chơi học tập bổ sung cơ chế
+thiết kế phục vụ học tập như phản hồi giúp học sinh nhận diện sai lầm, tự giải thích
+và điều chỉnh độ khó đạt hiệu quả cao vượt trội ( g = 0,432 ) so với các trò chơi chỉ
+tập trung vào yếu tố giải trí bề mặt ( g = 0,175 ).
+
+       Thứ hai là cơ chế thất bại an toàn kết hợp với vòng lặp trải nghiệm – chiêm
+nghiệm. Plass và cộng sự (2015) nhấn mạnh rằng trò chơi học tập tạo ra một không
+gian tâm lý an toàn nơi sai lầm không bị quy kết thành thất bại cá nhân mà trở thành
+tín hiệu phản hồi giúp học sinh điều chỉnh cách làm. Làm rõ hơn cơ chế xử lý thông
+tin bên trong người học, Kiili (2005) đề xuất Mô hình Trò chơi Trải nghiệm dựa
+trên sự kết hợp giữa lý thuyết học tập trải nghiệm, trạng thái dòng chảy và lý thuyết
+về khả năng xử lý thông tin. Theo Kiili (2005), quá trình chơi thực chất vận hành
+theo hai vòng lặp gắn kết là vòng lặp hình thành giả thuyết và vòng lặp thử nghiệm
+– chiêm nghiệm: học sinh đứng trước thử thách, tự hình thành dự đoán giải pháp,
+thực hiện thao tác thử nghiệm trong trò chơi, quan sát ngay phản hồi của hệ thống
+rồi chiêm nghiệm để hiệu chỉnh nhận thức. Kiili (2005) đồng thời lưu ý rằng giao
+diện và luật chơi cần giúp học sinh giảm bớt áp lực xử lý những thông tin không
+liên quan đến bài toán, tránh biến trò chơi thành chuỗi thao tác lặp lại cơ học khiến
+học sinh đoán mò thiếu suy ngẫm.
+
+       Thứ ba là vai trò của trò chơi học tập trong tiến trình hình thành tri thức mới.
+Trong thực tiễn dạy học truyền thống, trò chơi học tập thường bị thu hẹp vào vài
+phút khởi động hoặc củng cố cuối tiết. Tuy nhiên, các nghiên cứu trong nước của
+Trịnh Thị Phương Thảo và cộng sự (2022) cùng Vũ Như Thư Hương và cộng sự
+(2025) đều chỉ ra rằng trò chơi học tập hoàn toàn có thể đảm nhiệm chức năng môi
+trường trung gian ngay ở pha hình thành kiến thức mới để học sinh tự phát hiện quy
+tắc toán học qua trải nghiệm. Khi được tổ chức bài bản theo tiến trình tình huống
+dạy học gồm bốn pha liên hoàn − từ pha hành động (học sinh trực tiếp thao tác trên
+đối tượng toán học để giải quyết nhiệm vụ), pha phát biểu (học sinh diễn đạt thành
+lời quy luật vừa nhận ra), pha hợp thức hóa (kiểm chứng và vận dụng quy luật trong
+các thử thách biến thiên) đến pha thể chế hóa (giáo viên và hệ thống chuẩn hóa tri
+                                         11
+
+
+thức khoa học) − trò chơi học tập vượt khỏi vai trò minh họa đơn thuần để trở thành
+một phương tiện sư phạm hoàn chỉnh phục vụ mục tiêu phát triển năng lực.
+
+1.1.2. Vai trò của trò chơi học tập trong việc phát triển năng lực toán học
+
+       Chương trình giáo dục phổ thông môn Toán năm 2018 xác định mục tiêu
+trọng tâm của việc dạy học môn Toán ở bậc phổ thông là hình thành và phát triển
+năng lực toán học với năm thành tố cốt lõi gồm năng lực tư duy và lập luận toán
+học, năng lực mô hình hóa toán học, năng lực giải quyết vấn đề toán học, năng lực
+giao tiếp toán học và năng lực sử dụng công cụ, phương tiện học toán (Bộ Giáo dục
+và Đào tạo, 2018). Đồng thời, chương trình cũng định hướng giáo viên tăng cường
+tổ chức các hoạt động thực hành, trải nghiệm và trò chơi học tập nhằm gắn kết tri
+thức toán học với hoạt động tích cực của người học (Bộ Giáo dục và Đào tạo,
+2018). Đối chiếu với năm thành tố này, các công trình thực nghiệm trong và ngoài
+nước cho thấy trò chơi học tập có vai trò tác động sâu rộng trên cả miền nhận thức
+lẫn miền cảm xúc – thái độ của học sinh trung học cơ sở.
+
+       Trước hết, đối với năng lực tư duy và lập luận toán học, trò chơi học tập
+được thiết kế tốt giúp học sinh chuyển từ lối ghi nhớ quy tắc máy móc sang hiểu sâu
+bản chất khái niệm thông qua thao tác trực quan và phản hồi tức thời. Trong lĩnh
+vực Đại số đầu cấp trung học cơ sở, thử nghiệm đối chứng ngẫu nhiên quy mô lớn
+trên 1.850 học sinh lớp 7 của Decker-Woodrow và cộng sự (2023) đã chứng minh
+rằng các trò chơi học tập cho phép học sinh thao tác trực tiếp trên biểu thức, biến số
+và hạng tử đồng dạng như From Here to There! ( g = 0,138 ) và DragonBox 12+
+( g = 0,240 ) giúp nâng cao đáng kể mức độ hiểu biết khái niệm so với nhóm học
+sinh làm bài tập trực tuyến thông thường. Tương tự, nghiên cứu của Marange và
+Adendorff (2021) trên học sinh mới làm quen với Đại số ghi nhận sau bốn tuần học
+cùng trò chơi học tập tương tác, có 67% học sinh hiểu sâu các khái niệm trừu tượng
+hơn và khắc phục được những sai lầm bản chất về biến số cũng như gộp hạng tử.
+Khi mỗi nước đi trong trò chơi gắn với một phép biến đổi hợp lệ hoặc bất hợp lệ
+kèm theo lời giải thích giúp học sinh nhận diện chỗ sai, học sinh buộc phải so sánh,
+                                         12
+
+
+phân tích cấu trúc biểu thức và lập luận trước khi hành động thay vì tính toán theo
+quán tính.
+
+       Thứ hai, đối với năng lực giải quyết vấn đề và năng lực mô hình hóa toán
+học, trò chơi học tập đặt kiến thức vào các tình huống nhiệm vụ có mục tiêu, ràng
+buộc và phản hồi động, buộc học sinh phải huy động quy trình nhận diện vấn đề, đề
+xuất chiến lược, thực thi và kiểm tra kết quả. Tổng quan hệ thống của Hui và
+Mahmud (2023) trên 28 công trình nghiên cứu môn Toán khẳng định trò chơi học
+tập mang lại tác động tích cực đồng thời lên cả kiến thức khái niệm lẫn kỹ năng giải
+quyết bài toán. Ở quy mô bao quát hơn, tổng quan phạm vi trên 192 nghiên cứu
+giáo dục phổ thông của Zdravkovic Barber và cộng sự (2026) ghi nhận 68,6%
+nghiên cứu báo cáo cải thiện rõ rệt thành tích môn Toán, đặc biệt mạnh mẽ khi trò
+chơi kết hợp các gợi ý tự điều chỉnh học tập có cấu trúc gắn chặt với nội dung toán
+học. Quá trình học sinh thử nghiệm một phương án, quan sát phản ứng của hệ thống
+và tự hiệu chỉnh chiến lược chính là sự tái hiện sinh động của chu trình giải quyết
+vấn đề trong thực tiễn.
+
+       Thứ ba, đối với năng lực giao tiếp toán học và khả năng hợp tác, trò chơi học
+tập tạo ra ngữ cảnh tự nhiên để học sinh diễn đạt quy luật, tranh luận giải pháp và sử
+dụng chính xác ngôn ngữ, ký hiệu đại số. Thực nghiệm bán thực nghiệm của
+Nguyễn Thị Hương Lan và cộng sự (2026) trên 100 học sinh trung học cơ sở cho
+thấy nhóm học tập với trò chơi học tập có ứng dụng công nghệ đạt mức tiến bộ vượt
+trội so với nhóm đối chứng cả về điểm bài kiểm tra (tăng từ 5,9 lên 7,7 điểm trên
+thang 10, so với 5,8 lên 6,4 ở nhóm đối chứng) lẫn điểm đánh giá năng lực giao tiếp
+toán học (tăng từ 10,3 lên 16,0 điểm trên thang 20, so với 10,1 lên 12,5 ở nhóm đối
+chứng), nhờ học sinh thường xuyên tham gia trình bày, đặt câu hỏi và phản biện
+trong quá trình chơi. Bổ sung cho phát hiện này, nghiên cứu đánh giá trò chơi học
+tập trên học sinh lớp 7 và lớp 8 của Wang và cộng sự (2026) chứng minh qua phân
+tích đường dẫn rằng vai trò dẫn dắt thảo luận của giáo viên sau lượt chơi giúp thúc
+đẩy mạnh mẽ hoạt động hướng dẫn đồng đẳng giữa học sinh (  = 0,371) và trực
+tiếp kéo tăng điểm kiểm tra sau thực nghiệm (  = 0,231).
+                                          13
+
+
+       Cuối cùng, năng lực toán học không thể phát triển tách rời nền tảng tâm lý và
+cảm xúc học thuật của người học. Ở giai đoạn đầu lớp 7, khi biểu thức đại số xuất
+hiện các ký hiệu chữ cái thay cho con số quen thuộc, tâm lý e ngại và lo âu môn
+Toán rất dễ làm suy giảm sự tập trung. Tổng quan của Hui và Mahmud (2023) chỉ
+ra trò chơi học tập tác động tích cực lên năm khía cạnh cảm xúc then chốt gồm thái
+độ, động lực, hứng thú, niềm tin vào thành tích và giảm lo âu toán học. Kết quả này
+tiếp tục được củng cố vững chắc bởi tổng quan 192 nghiên cứu của Zdravkovic
+Barber và cộng sự (2026) khi có tới 81,4% nghiên cứu ghi nhận tác động tích cực
+lên cảm xúc học thuật và không có nghiên cứu nào ghi nhận tác động tiêu cực; đồng
+thời Marange và Adendorff (2021) cũng báo cáo 80% học sinh tăng mức độ tập
+trung khi học Đại số qua trò chơi học tập. Chính trạng thái cảm xúc tích cực kết hợp
+với không gian thử sai an toàn đã khơi dậy sự kiên trì nhận thức, tạo tiền đề trực
+tiếp để học sinh từng bước hình thành và phát triển các thành tố năng lực toán học.
+
+       Mặc dù cơ sở lý luận và thực chứng đã khẳng định rõ giá trị toàn diện của trò
+chơi học tập, thực tế triển khai trong nhà trường lại đối mặt với một rào cản lớn:
+giáo viên Toán thường thiếu thời gian và kỹ năng để tự thiết kế trò chơi học tập đáp
+ứng đồng thời nhiều yêu cầu sư phạm. Trò chơi học tập cần hướng dẫn học sinh
+khám phá, cho phép các em thao tác trực tiếp trên ký hiệu đại số, đưa ra phản hồi
+giúp các em phát hiện lỗi sai và giảm áp lực xử lý thông tin. Chính khoảng cách này
+đặt ra yêu cầu tất yếu phải nghiên cứu vai trò và phương thức ứng dụng trí tuệ nhân
+tạo hỗ trợ giáo viên thiết kế trò chơi học tập ở mục tiếp theo.
+
+1.2. Trí tuệ nhân tạo và ứng dụng trong thiết kế trò chơi học tập
+
+1.2.1. Khái quát về trí tuệ nhân tạo trong giáo dục
+
+       Trong bối cảnh chuyển đổi số giáo dục hiện nay, trí tuệ nhân tạo được hiểu là
+hệ thống công nghệ có khả năng phân tích dữ liệu, xử lý ngôn ngữ tự nhiên, hỗ trợ
+xây dựng nội dung và tự động hóa nhiều khâu kỹ thuật phức tạp theo yêu cầu của
+con người. Khi bước vào môi trường nhà trường, trí tuệ nhân tạo không chỉ dừng lại
+ở vai trò công cụ tra cứu thông tin mà đã trở thành phương tiện hỗ trợ giáo viên biên
+                                          14
+
+
+soạn học liệu, thiết kế tình huống dạy học, cá nhân hóa bài tập và phân tích dữ liệu
+học tập của học sinh.
+
+       Bức tranh ứng dụng trí tuệ nhân tạo trong giáo dục phổ thông trên thế giới
+cho thấy tốc độ lan tỏa rất nhanh nhưng đồng thời cũng đặt ra yêu cầu cấp thiết về
+phương thức sử dụng đúng đắn. Theo báo cáo giáo dục số toàn cầu của Tổ chức
+Hợp tác và Phát triển Kinh tế dựa trên dữ liệu khảo sát giáo viên quốc tế, có tới
+37% giáo viên trung học cơ sở đã ứng dụng trí tuệ nhân tạo vào công việc chuyên
+môn (OECD, 2026). Đáng chú ý hơn, tổng hợp các thử nghiệm đối chứng trong
+môn Toán của báo cáo này chỉ ra một sự phân hóa rõ rệt về hiệu quả: khi học sinh
+sử dụng trực tiếp trí tuệ nhân tạo phổ thông để hỗ trợ giải bài tập, điểm số trong giai
+đoạn luyện tập có thể tăng mạnh thêm 48% nhưng kết quả làm bài kiểm tra tự lực
+sau đó lại sụt giảm 17% do tâm lý ỷ lại; trái lại, những công cụ học tập được giáo
+viên trực tiếp thiết kế cùng trí tuệ nhân tạo trên nền tảng khoa học học tập lại mang
+đến sự tiến bộ bền vững và thực chất hơn (OECD, 2026).
+
+       Để định hướng việc tích hợp công nghệ này một cách an toàn và hiệu quả,
+khung hướng dẫn toàn cầu của Tổ chức Giáo dục, Khoa học và Văn hóa Liên Hợp
+Quốc do Miao và Holmes (2023) biên soạn đã xác lập nguyên tắc cốt lõi là lấy con
+người làm trung tâm. Theo đó, trí tuệ nhân tạo phải phục vụ việc mở rộng năng lực
+sư phạm của giáo viên chứ không thay thế vai trò dẫn dắt của người thầy, đồng thời
+mọi ứng dụng dành cho học sinh phổ thông đều phải tuân thủ nghiêm ngặt yêu cầu
+bảo vệ quyền riêng tư dữ liệu và giới hạn độ tuổi người học (Miao và Holmes,
+2023). Tại Việt Nam, các nghiên cứu bước đầu trong môn Toán trung học cơ sở của
+Nguyễn Ngọc Giang và cộng sự (2024) và Nguyễn Chiến Thắng và cộng sự (2026)
+cũng khẳng định tiềm năng thiết thực của trí tuệ nhân tạo trong việc hỗ trợ giáo viên
+xây dựng bài toán, gợi ý lời giải và thiết kế tình huống dạy học gắn với bối cảnh
+thực tiễn, song đều nhấn mạnh điều kiện tiên quyết là giáo viên phải giữ quyền
+thẩm định và kiểm soát chuyên môn trong suốt quá trình triển khai.
+
+       Một đặc điểm đặc thù của môn Toán cần được nhận diện thẳng thắn khi ứng
+dụng trí tuệ nhân tạo là giới hạn về độ chính xác suy luận. Tổng quan hệ thống 66
+                                          15
+
+
+công trình nghiên cứu về trí tuệ nhân tạo trong giáo dục Toán giai đoạn 2022–2026
+của Chao và Han (2026) chỉ ra rằng có tới 70% nghiên cứu ghi nhận tình trạng sai
+sót trong suy luận và tính toán toán học của trí tuệ nhân tạo. Phát hiện này mang ý
+nghĩa định hướng rất lớn đối với đề tài: thay vì để học sinh lớp 7 tương tác trực tiếp
+với trí tuệ nhân tạo để hỏi đáp hay tự chấm bài − vốn dễ gặp sai lệch kiến thức và
+rủi ro về độ tuổi − hướng tiếp cận an toàn và giàu giá trị sư phạm hơn cả là định vị
+trí tuệ nhân tạo ở khâu hỗ trợ giáo viên thiết kế và xây dựng trò chơi học tập.
+
+1.2.2. Vai trò của trí tuệ nhân tạo trong việc hỗ trợ giáo viên thiết kế trò chơi học
+tập
+
+       Nếu trước đây việc tự xây dựng một trò chơi học tập tương tác chạy trên máy
+tính đòi hỏi giáo viên Toán phải có kiến thức lập trình chuyên sâu hoặc tốn nhiều
+chi phí thuê đội ngũ kỹ thuật, thì sự xuất hiện của các mô hình trí tuệ nhân tạo hiện
+đại đã tháo gỡ đáng kể rào cản này. Dựa trên các nghiên cứu thực nghiệm trong và
+ngoài nước, vai trò hỗ trợ của trí tuệ nhân tạo đối với giáo viên khi thiết kế trò chơi
+học tập thể hiện rõ qua bốn phương diện trọng tâm.
+
+       Thứ nhất, trí tuệ nhân tạo giúp rút ngắn đáng kể thời gian chuyển hóa ý
+tưởng sư phạm thành sản phẩm tương tác hoàn chỉnh. Nghiên cứu của Swacha và
+Gracel (2025) khi đối chiếu ứng dụng trí tuệ nhân tạo vào tám giai đoạn phát triển
+trò chơi giáo dục cho thấy công nghệ này hỗ trợ hiệu quả từ khâu phác thảo giao
+diện, xây dựng câu hỏi đến viết mã chương trình chạy trên trình duyệt web, giúp rút
+ngắn trên 55% thời gian tạo nguyên mẫu ban đầu, dù giai đoạn hoàn thiện cuối cùng
+vẫn cần sự kiểm chứng chặt chẽ của con người. Tại Việt Nam, Phạm Huyền Trang
+(2026) và Nguyễn Thị Thanh Tuyên (2026) cũng đã chứng minh tính khả thi khi
+giáo viên phổ thông không chuyên lập trình sử dụng trí tuệ nhân tạo để tạo ra các
+trò chơi học tập chạy trực tiếp trên trình duyệt với giao diện trực quan và phản hồi
+tức thời.
+
+       Thứ hai, trí tuệ nhân tạo hỗ trợ giáo viên xây dựng kịch bản dẫn dắt, bối cảnh
+tình huống và hệ thống nhiệm vụ bám sát mục tiêu nhận thức. Theo Nguyễn Chiến
+Thắng và cộng sự (2026), trí tuệ nhân tạo phát huy hiệu quả rõ nét trong việc gợi
+                                         16
+
+
+mở các bối cảnh gần gũi với đời sống học sinh để chuyển hóa kiến thức đại số khô
+khan thành tình huống có ý nghĩa. Đặc biệt, nghiên cứu kiểm chuẩn trực tiếp khả
+năng xây dựng trò chơi học tập bằng trí tuệ nhân tạo trên 200 câu hỏi (bao gồm môn
+Toán) của Agarwal và cộng sự (2026) cho thấy công cụ này tạo được sản phẩm vận
+hành ổn định trong 100% lần thử; tuy nhiên, kết quả sư phạm phụ thuộc quyết định
+vào cách giáo viên chỉ đạo: mức độ khớp với bậc nhận thức mục tiêu chỉ đạt 23%
+khi đưa ra một yêu cầu đơn lẻ, tăng lên 67% khi giáo viên trao đổi tinh chỉnh qua
+nhiều lượt và vọt lên 90% khi đi kèm bản mô tả tiêu chí kiểm định sư phạm rõ ràng.
+Kết quả thực chứng này chứng minh vai trò đồng hành chặt chẽ giữa chuyên môn
+Toán học của giáo viên với năng lực thực thi kỹ thuật của công cụ trí tuệ nhân tạo.
+
+       Thứ ba, việc ứng dụng trí tuệ nhân tạo vào thiết kế trò chơi học tập góp phần
+nâng cao tính chủ động công nghệ và thái độ tích cực của giáo viên đối với đổi mới
+phương pháp dạy học. Nghiên cứu thực nghiệm kéo dài 12 tuần của Pellas (2026)
+trên 24 sinh viên sư phạm Toán và Khoa học trực tiếp sử dụng trí tuệ nhân tạo để
+thiết kế trò chơi học tập ghi nhận thái độ sẵn sàng tích hợp trò chơi vào giảng dạy
+tăng đáng kể ( d = 0,51 ). Quá trình này đồng thời rèn luyện hai năng lực thiết kế cốt
+lõi là chia nhỏ bài toán sư phạm thành từng bước rõ ràng (xuất hiện ở 58% hoạt
+động) và kiểm thử, phát hiện, sửa lỗi sản phẩm (79%). Tương tự, nghiên cứu của
+Song và cộng sự (2026) trên giáo viên phổ thông không chuyên công nghệ thông tin
+khẳng định rằng khi được trang bị một quy trình định hướng bài bản theo chu trình
+lên ý tưởng, đặt yêu cầu, thử nghiệm và tinh chỉnh lặp, giáo viên hoàn toàn có thể tự
+chủ trong việc sáng tạo công cụ học tập phù hợp với đặc thù lớp học của mình.
+
+       Thứ tư, trí tuệ nhân tạo giúp giáo viên tích hợp sâu các cơ chế hỗ trợ học tập
+và ghi nhận dữ liệu quá trình ngay bên trong trò chơi. Tổng quan hệ thống 55
+nghiên cứu thực nghiệm giai đoạn 2021–2026 của Kaşarcı và Yurt (2026) về trò
+chơi học tập có hỗ trợ trí tuệ nhân tạo đã khái quát ba cơ chế tác động cốt lõi gồm
+điều chỉnh lượng thông tin cho phù hợp với khả năng xử lý của học sinh, hỗ trợ
+động lực và hỗ trợ kiến tạo tri thức. Đáng chú ý, Kaşarcı và Yurt (2026) phát hiện
+rằng việc thiết lập hệ thống tăng giảm độ khó dựa trên các quy tắc sư phạm minh
+                                         17
+
+
+bạch ngay trong chương trình trò chơi thường mang lại hiệu quả ổn định và dễ kiểm
+soát hơn so với những mô hình tự động thiếu minh bạch. Nhờ sự hỗ trợ lập trình của
+trí tuệ nhân tạo, giáo viên Toán có thể đưa trực tiếp các quy tắc phân hóa bài toán,
+phản hồi giúp học sinh nhận diện từng sai lầm cụ thể và chức năng xuất bảng thống
+kê quá trình chơi để phục vụ việc đánh giá và điều chỉnh dạy học kịp thời.
+
+1.2.3. Nguyên tắc ứng dụng trí tuệ nhân tạo vào thiết kế trò chơi học tập
+
+       Từ cơ sở lý luận về giáo dục Toán học và những bài học thực chứng rút ra từ
+các công trình nghiên cứu đã phân tích, việc ứng dụng trí tuệ nhân tạo để thiết kế trò
+chơi học tập cho học sinh lớp 7 cần tuân thủ năm nguyên tắc nền tảng sau đây.
+
+       Trước hết là nguyên tắc bảo đảm vai trò chủ đạo và quyền kiểm soát sư
+phạm của giáo viên. Theo khuyến nghị của Miao và Holmes (2023), OECD (2026)
+và Nguyễn Chiến Thắng và cộng sự (2026), mọi quyết định về yêu cầu cần đạt,
+mạch kiến thức trọng tâm, tiến trình bốn pha tình huống dạy học và tiêu chí đánh
+giá đều phải do giáo viên xác lập trước. Trí tuệ nhân tạo chỉ đóng vai trò công cụ hỗ
+trợ hiện thực hóa ý đồ sư phạm, tuyệt đối không để công cụ tự quyết định nội dung
+toán học hay làm lệch mục tiêu bài học sang mục đích giải trí thuần túy.
+
+       Thứ hai là nguyên tắc bảo đảm tính chính xác toán học và tách biệt khâu
+thiết kế với khâu vận hành. Nhằm khắc phục triệt để nguy cơ sai sót suy luận toán
+học đã được Chao và Han (2026) cảnh báo cũng như yêu cầu kiểm chứng con người
+của Swacha và Gracel (2025), giáo viên chỉ sử dụng trí tuệ nhân tạo ở giai đoạn xây
+dựng, lập trình và kiểm thử sản phẩm. Các thuật toán kiểm tra biểu thức đại số, rút
+gọn đa thức, xác định bậc và nghiệm phải được lập trình theo quy tắc toán học cố
+định, được giáo viên thẩm định kỹ trên nhiều trường hợp thử nghiệm, sau đó đóng
+gói chạy độc lập hoàn toàn mà không kết nối trực tiếp với trí tuệ nhân tạo trong lúc
+học sinh đang chơi.
+
+       Thứ ba là nguyên tắc thiết kế tương tác nhiều lượt dựa trên bản mô tả yêu
+cầu sư phạm chi tiết. Xuất phát từ bằng chứng thực nghiệm của Agarwal và cộng sự
+(2026), Pellas (2026) và Song và cộng sự (2026), giáo viên không đặt kỳ vọng tạo
+                                         18
+
+
+ra trò chơi hoàn chỉnh chỉ sau một câu lệnh chung chung. Thay vào đó, nội dung
+chủ đề cần được chia nhỏ thành từng chặng kiến thức, kèm theo mô tả tường minh
+về cơ chế thao tác, các lỗi sai điển hình cần phát hiện và tiêu chuẩn phản hồi gợi ý;
+từ đó tiến hành trao đổi tinh chỉnh nhiều lượt với trí tuệ nhân tạo gắn với kiểm thử
+thực tế sau từng bước.
+
+       Thứ tư là nguyên tắc minh bạch về cơ chế điều chỉnh độ khó và giảm áp lực
+xử lý thông tin cho học sinh. Dựa trên kết luận của Kaşarcı và Yurt (2026) cùng mô
+hình trải nghiệm của Kiili (2005), hệ thống bài toán trong trò chơi học tập phải tăng
+dần độ khó theo quy tắc sư phạm minh bạch, tương thích với mức độ tiếp thu của
+học sinh lớp 7; đồng thời các gợi ý hỗ trợ phải mang tính dẫn dắt tư duy thay vì đưa
+ngay đáp án, còn hình ảnh và hiệu ứng giao diện phải phục vụ trực tiếp cho việc
+nhận diện cấu trúc toán học chứ không gây nhiễu sự tập trung.
+
+       Thứ năm là nguyên tắc bảo đảm an toàn lứa tuổi, bảo vệ dữ liệu người học và
+tính khả thi triển khai. Tuân thủ khung đạo đức giáo dục của Miao và Holmes
+(2023) và hướng tiếp cận thực tiễn của Phạm Huyền Trang (2026), trò chơi học tập
+dành cho học sinh lớp 7 cần có nội dung và hình ảnh thân thiện, lành mạnh, không
+yêu cầu học sinh tạo tài khoản cá nhân hay gửi dữ liệu riêng tư ra các nền tảng bên
+ngoài, đồng thời có thể mở chạy trực tiếp trên trình duyệt của máy tính, bảng tương
+tác hoặc điện thoại mà không phụ thuộc vào chất lượng đường truyền Internet tại cơ
+sở dạy học.
+
+1.3. Cơ sở lý luận về dạy học chủ đề Biểu thức đại số và đa thức một biến lớp 7
+
+1.3.1. Yêu cầu cần đạt và nội dung chủ đề Biểu thức đại số và đa thức một biến
+      theo Chương trình giáo dục phổ thông 2018
+
+      Trong cấu trúc mạch Số và Đại số của Chương trình giáo dục phổ thông môn
+Toán năm 2018, chủ đề Biểu thức đại số và đa thức một biến ở lớp 7 giữ vị trí bản
+lề đặc biệt quan trọng. Nếu toàn bộ chương trình Toán tiểu học và phần lớn lớp 6
+tập trung củng cố tư duy tính toán trên các tập hợp số cụ thể (số tự nhiên, số
+nguyên, phân số, số thập phân và số hữu tỉ), thì đến học kỳ II lớp 7, học sinh lần đầu
+                                           19
+
+
+tiên được tiếp cận một cách hệ thống với ngôn ngữ ký hiệu đại số tổng quát thông
+qua khái niệm biểu thức đại số, đa thức một biến và các phép toán trên tập hợp đa
+thức một biến (Bộ Giáo dục và Đào tạo, 2018). Toàn bộ kiến thức của chủ đề này
+đồng thời là nền tảng trực tiếp cho các mạch Đại số quan trọng ở những lớp học kế
+tiếp như đa thức nhiều biến và hằng đẳng thức đáng nhớ ở lớp 8, phương trình và hệ
+phương trình ở lớp 8 – 9, cũng như hàm số đa thức ở bậc trung học phổ thông.
+
+      Theo Thông tư số 32/2018/TT-BGDĐT (trang 42–43), nội dung và yêu cầu
+cần đạt cụ thể đối với chủ đề Biểu thức đại số và đa thức một biến lớp 7 được hệ
+thống hóa trong Bảng 1.1.
+
+                     Bảng 1.1. Nội dung và yêu cầu cần đạt chủ đề
+    Biểu thức đại số và đa thức một biến lớp 7 (Bộ Giáo dục và Đào tạo, 2018)
+
+     Nội dung                                   Yêu cầu cần đạt
+                        Nhận biết được biểu thức số; nhận biết được biểu thức đại
+  Biểu thức đại số
+                        số; tính được giá trị của một biểu thức đại số.
+                        Nhận biết được định nghĩa đa thức một biến; nhận biết được
+                        cách biểu diễn đa thức một biến; xác định được bậc của đa
+                        thức một biến; tính được giá trị của đa thức khi biết giá trị
+  Đa thức một biến      của biến; nhận biết được khái niệm nghiệm của đa thức một
+                        biến; thực hiện được các phép tính cộng, trừ, nhân, chia
+                        trong tập hợp các đa thức một biến và vận dụng được các
+                        tính chất của phép tính trong tính toán.
+
+      Phân tích cấu trúc yêu cầu cần đạt ở Bảng 1.1 cho thấy tiến trình hình thành
+tri thức trong chủ đề này được thiết kế theo năm bậc thang nhận thức nối tiếp nhau
+chặt chẽ. Bậc thứ nhất là chuyển từ biểu thức số sang biểu thức đại số và thao tác
+thay số tính giá trị, giúp học sinh bước đầu làm quen với vai trò đại diện của biến
+chữ. Bậc thứ hai là nhận diện cấu trúc của đơn thức và đa thức một biến, biết thu
+gọn, sắp xếp hạng tử theo lũy thừa tăng hoặc giảm của biến và xác định chính xác
+hệ số cao nhất, hệ số tự do cũng như bậc của đa thức. Bậc thứ ba là nhận biết
+                                         20
+
+
+nghiệm của đa thức một biến. Học sinh tính giá trị của đa thức P( x) và kiểm tra
+điều kiện P( x) = 0 để xác định số đã cho có phải là nghiệm của đa thức hay không.
+Bậc thứ tư là thực hiện phép cộng và phép trừ hai đa thức một biến. Học sinh vận
+dụng quy tắc dấu ngoặc và gộp các hạng tử đồng dạng. Bậc thứ năm là thực hiện
+phép nhân và phép chia đa thức một biến. Học sinh vận dụng tính chất phân phối
+khi nhân và kiểm tra bậc của đa thức dư khi chia có dư.
+
+      Xét dưới góc độ phương pháp dạy học, cách sắp xếp năm mạch kiến thức nêu
+trên đòi hỏi học sinh phải nắm vững bản chất của từng mắt xích trước khi bước sang
+mắt xích kế tiếp. Chẳng hạn, nếu thu gọn sai, học sinh có thể tính sai giá trị của đa
+thức và kết luận nhầm về nghiệm. Nếu chưa nắm vững quy tắc dấu ngoặc, các em
+dễ mắc lỗi khi trừ hai đa thức hoặc khi thực hiện từng bước của phép chia. Do đó,
+việc tổ chức dạy học không thể chỉ dừng ở việc giáo viên nêu định nghĩa rồi cho
+học sinh lặp lại các bài tập mẫu, mà cần thiết kế các tình huống tương tác theo đúng
+năm mạch kiến thức này để học sinh tự quan sát cấu trúc, kiểm chứng từng bước
+biến đổi và tự xây dựng quy tắc cho riêng mình.
+
+1.3.2. Những khó khăn và sai lầm phổ biến của học sinh khi học chủ đề Biểu
+      thức đại số và đa thức một biến
+
+      Bước chuyển từ tư duy số học sang tư duy đại số ở lớp 7 tạo ra một ngưỡng
+cản nhận thức rõ rệt. Trong số học, một biểu thức như 3 + 5 luôn được học sinh hiểu
+là một lệnh tính toán dẫn đến một kết quả số duy nhất là 8 . Khi bước sang đại số,
+học sinh phải chấp nhận một biểu thức như 2 x + 3 vừa biểu thị một quá trình tính
+toán, vừa là một đối tượng toán học hoàn chỉnh không thể rút gọn thêm thành một
+số đơn lẻ, còn ký hiệu x không chỉ là một giá trị cố định bị che khuất mà đại diện
+cho một đại lượng biến thiên. Nghiên cứu thực nghiệm trên 1.850 học sinh lớp 7
+của Decker-Woodrow và cộng sự (2023) cho thấy chính sự thiếu vững chắc trong
+hiểu biết khái niệm về biến số, hạng tử đồng dạng và tính chất phân phối là nguyên
+nhân cốt lõi khiến học sinh gặp khó khăn khi biến đổi biểu thức đại số. Tương tự,
+các nghiên cứu của Marange và Adendorff (2021), Güler Selek và cộng sự (2024)
+và Nguyễn Thụy Phương Trâm và Hoàng Gia Bảo (2026) đều ghi nhận rằng khi học
+                                          21
+
+
+sinh tiếp cận đại số theo lối ghi nhớ công thức máy móc thiếu mô hình trực quan,
+các sai lầm mang tính hệ thống sẽ xuất hiện lặp đi lặp lại.
+
+       Tổng hợp từ cơ sở lý luận nghiên cứu lỗi sai trong dạy học Đại số và thực
+tiễn trực tiếp giảng dạy học sinh lớp 7, các sai lầm điển hình của học sinh trong chủ
+đề Biểu thức đại số và đa thức một biến tập trung vào sáu nhóm cốt lõi sau đây.
+
+       Nhóm sai lầm thứ nhất là gộp nhầm các hạng tử không đồng dạng. Do quán
+tính từ số học luôn muốn thu gọn phép cộng thành một kết quả duy nhất, nhiều học
+sinh viết 2 x + 3 = 5x hoặc 3x 2 + 2 x = 5x3 . Nguyên nhân sâu xa là các em chưa phân
+biệt rạch ròi giữa phần hệ số với phần biến có bậc khác nhau, xem chữ x như một
+đơn vị trang trí đứng sau con số thay vì một đối tượng lũy thừa có cấu trúc bậc riêng
+biệt. Hiện tượng này cũng được Marange và Adendorff (2021) chỉ ra là một trong
+những lỗi nhận thức bền bỉ nhất ở giai đoạn đầu học đại số.
+
+       Nhóm sai lầm thứ hai là cộng nhầm cả hệ số lẫn số mũ khi thu gọn các đơn
+thức đồng dạng. Khi gặp phép tính như 2 x 2 + 3x 2 , học sinh thường cho kết quả là
+5x 4 thay vì 5x 2 . Sai lầm này bắt nguồn từ sự nhiễu loạn giữa hai quy tắc vừa học:
+quy tắc cộng hai đơn thức đồng dạng (cộng các hệ số và giữ nguyên phần biến) bị
+đánh đồng với quy tắc nhân hai lũy thừa cùng cơ số ( xm  xn = xm+n ). Nếu thiếu biểu
+diễn trực quan giúp học sinh thấy rõ việc gộp hai nhóm đối tượng cùng bậc không
+làm thay đổi bậc của đối tượng, lỗi sai này rất dễ tái diễn trong các bài cộng đa thức
+nhiều hạng tử.
+
+       Nhóm sai lầm thứ ba là xác định sai bậc và hệ số cao nhất do bỏ qua bước
+thu gọn đa thức. Trước một đa thức chưa thu gọn như P( x) = 2 x 3 + x 2 − 2 x 3 + 5 ,
+không ít học sinh chỉ quan sát lướt qua số mũ lớn nhất xuất hiện trên mặt chữ rồi
+vội vàng kết luận đa thức có bậc 3 và hệ số cao nhất là 2 , trong khi sau khi thu
+gọn hai hạng tử đối nhau 2x3 và −2x3 triệt tiêu nhau để lại P ( x) = x 2 + 5 có bậc
+thực sự là 2 . Sai lầm này phản ánh thói quen nhận diện hình thức bề mặt mà chưa
+hình thành ý thức kiểm tra dạng thu gọn trước khi đọc các thuộc tính của đa thức.
+                                            22
+
+
+       Nhóm sai lầm thứ tư là áp dụng sai quy tắc dấu ngoặc khi thực hiện phép trừ
+hai đa thức. Khi tính hiệu (3x 2 + 2 x − 1) − ( x 2 − 4 x + 2) , học sinh rất hay viết thành
+
+3x2 + 2 x − 1 − x2 − 4 x + 2 , tức chỉ đổi dấu hạng tử đầu tiên ngay sau dấu trừ mà giữ
+nguyên dấu của các hạng tử còn lại trong ngoặc. Nguyên nhân là học sinh chưa hiểu
+bản chất của dấu trừ trước ngoặc tương đương với việc nhân toàn bộ đa thức phía
+sau với −1, đồng thời dễ bị quá tải chú ý khi phải theo dõi cùng lúc nhiều dấu âm
+và dấu dương liên tiếp.
+
+       Nhóm sai lầm thứ năm là bỏ sót hạng tử tích chéo khi nhân đa thức và nhầm
+dấu khi chia đa thức một biến. Ở phép nhân đa thức, học sinh thường nhân phân
+phối sai theo kiểu chỉ nhân từng cặp hạng tử tương ứng như ( x + 2)( x − 3) = x 2 − 6 ,
+bỏ quên hoàn toàn hai hạng tử tích chéo −3x và +2x , hoặc biến đổi sai 2(a + b)
+thành 4ab như nghiên cứu của Marange và Adendorff (2021) đã ghi nhận. Ở phép
+chia đa thức một biến bằng phương pháp đặt tính chia cột, học sinh thường quên
+chừa chỗ cho các bậc bị khuyết (chẳng hạn đa thức x3 − 1 khuyết bậc 2 và bậc 1 )
+và dễ nhầm dấu ở bước trừ đa thức trung gian để tìm đa thức dư. Việc thiếu một mô
+hình trực quan hóa cấu trúc tích hai chiều (như bảng diện tích) và quy trình đặt tính
+từng bước là nguyên nhân chính khiến học sinh mất phương hướng trong các phép
+toán này.
+
+       Nhóm sai lầm thứ sáu là nhầm lẫn khái niệm nghiệm của đa thức một biến
+với giá trị của đa thức tại x = 0 hoặc bỏ sót nghiệm. Khi được yêu cầu tìm nghiệm
+của đa thức P( x) = 2 x − 6 , một bộ phận học sinh thay x = 0 để tính P(0) = −6 rồi
+
+kết luận −6 là nghiệm; một số em khác khi gặp đa thức bậc hai như Q ( x ) = x 2 − 4
+chỉ tìm thấy nghiệm x = 2 mà bỏ quên nghiệm âm x = −2 . Lỗi sai này xuất phát từ
+việc học sinh chưa tách bạch được hai chiều thao tác ngược nhau: tính giá trị đa
+thức khi biết giá trị của biến và tìm giá trị của biến sao cho giá trị đa thức triệt tiêu
+bằng 0 .
+
+       Việc phân tích tường minh năm mạch yêu cầu cần đạt cùng sáu nhóm sai lầm
+điển hình nêu trên mang ý nghĩa phương pháp luận trực tiếp cho toàn bộ luận văn.
+                                          23
+
+
+Một mặt, đây là cơ sở chuyên môn để xây dựng bảng hỏi khảo sát thực trạng nhận
+thức của học sinh lớp 7 ở Mục 1.4. Mặt khác, năm mạch kiến thức và sáu nhóm lỗi
+sai này chính là bộ tiêu chí lõi để định hướng thiết kế năm màn chơi, cơ chế thao tác
+trực quan (phân màu theo bậc, thay số để kiểm tra điều kiện P( x) = 0 , đổi dấu khi
+bỏ ngoặc và dùng bảng diện tích để nhân đa thức) cùng hệ thống phản hồi giúp học
+sinh nhận diện lỗi sai trong trò chơi học tập ở Chương 2.
+
+1.4. Thực trạng dạy học chủ đề và ứng dụng trí tuệ nhân tạo thiết kế trò chơi
+học tập
+
+1.4.1. Khái quát quá trình khảo sát thực trạng
+
+       Nhằm làm rõ thực trạng thực tế về việc dạy học chủ đề Biểu thức đại số và
+đa thức một biến, mức độ ứng dụng trò chơi học tập cũng như nhu cầu khai thác trí
+tuệ nhân tạo hỗ trợ thiết kế học liệu, tác giả tiến hành khảo sát thực trạng đối với hai
+nhóm đối tượng là giáo viên giảng dạy môn Toán trung học cơ sở và học sinh lớp 7
+tại Công ty TNHH Giáo dục Tấn Thịnh, Thành phố Hồ Chí Minh. Thời gian tiến
+hành khảo sát diễn ra trong tháng 12/2026, trước khi tổ chức thực nghiệm sư phạm
+tại Chương 3 nhằm bảo đảm tính khách quan và không làm ảnh hưởng đến dữ liệu
+đầu vào của học sinh.
+
+       Về đối tượng và quy mô mẫu, khảo sát được thực hiện trên [n_GV] giáo viên
+trực tiếp giảng dạy môn Toán trung học cơ sở và 88 học sinh lớp 7 đang theo học tại
+Công ty TNHH Giáo dục Tấn Thịnh. Việc kết hợp đồng thời hai góc nhìn giúp đối
+chiếu chéo giữa đánh giá chuyên môn của người dạy với nhận thức, nền tảng kiến
+thức và kỳ vọng thực tế của người học.
+
+       Về công cụ khảo sát, tác giả thiết kế hai bộ phiếu hỏi độc lập (được trình bày
+tại Phụ lục 1 và Phụ lục 2). Do chủ đề Biểu thức đại số và đa thức một biến nằm ở
+học kỳ II lớp 7 nên tại thời điểm khảo sát tiền thực nghiệm, học sinh chưa được học
+nội dung này. Vì vậy, cấu trúc hai phiếu hỏi được phân tách rõ chức năng nhằm
+tránh sai lệch phương pháp luận. Phiếu dành cho giáo viên gồm 22 câu hỏi, tập
+trung thu thập dữ liệu kinh nghiệm giảng dạy nhiều năm về ba mảng nội dung: điều
+                                         24
+
+
+kiện thiết bị công nghệ tại nơi giảng dạy, mức độ phổ biến của các nhóm sai lầm ở
+học sinh lớp 7 khi học chủ đề Biểu thức đại số và đa thức một biến, và thực trạng sử
+dụng trò chơi học tập cùng nhu cầu ứng dụng trí tuệ nhân tạo hỗ trợ thiết kế. Phiếu
+dành cho học sinh lớp 7 cũng gồm 22 câu hỏi nhưng không hỏi trước nội dung chưa
+học, mà tập trung vào ba mảng: thái độ và mức độ hứng thú hiện tại với môn Toán,
+mức độ nắm vững kiến thức nền tảng của học sinh qua các câu hỏi kiểm tra nội
+dung đã học ở lớp 6 và học kỳ I lớp 7 (như quy tắc dấu ngoặc, phép tính lũy thừa và
+cách viết biểu thức có chứa chữ), cùng trải nghiệm và mong muốn của các em đối
+với trò chơi học tập. Toàn bộ dữ liệu thu thập được xử lý thống kê mô tả (tần số, tỷ
+lệ phần trăm và điểm trung bình) kết hợp trao đổi, phỏng vấn ngắn để lý giải
+nguyên nhân sâu xa của các hiện tượng nổi bật.
+
+1.4.2. Kết quả khảo sát
+
+      Về kết quả khảo sát giáo viên, dữ liệu thu được từ [n_GV] giáo viên phản
+ánh rõ ba khía cạnh cốt lõi của thực tiễn dạy học hiện nay. Trước hết, về mức độ
+khó khăn của học sinh lớp 7 khi học chủ đề Biểu thức đại số và đa thức một biến,
+phần lớn giáo viên đều thống nhất rằng đây là một trong những nội dung dễ phát
+sinh sai sót hệ thống nhất của chương trình Toán 7. Tần suất ghi nhận các nhóm sai
+lầm điển hình qua kinh nghiệm đứng lớp của giáo viên được tổng hợp ở Bảng 1.2.
+
+Bảng 1.2. Đánh giá của giáo viên về mức độ phổ biến các sai lầm của học sinh lớp
+                7 trong chủ đề Biểu thức đại số và đa thức một biến
+
+
+
+      Bên cạnh thực trạng sai lầm nhận thức, kết quả khảo sát về việc tổ chức trò
+chơi học tập cho thấy có [...]% giáo viên từng sử dụng trò chơi học tập trong giảng
+dạy môn Toán, song phần lớn chỉ tổ chức ở mức độ thỉnh thoảng ([...]%) và chủ yếu
+phục vụ khâu khởi động hoặc củng cố nhanh cuối giờ thông qua các nền tảng trắc
+nghiệm chọn đáp án có sẵn. Khi được hỏi về nguyên nhân hạn chế việc tự thiết kế
+trò chơi học tập tương tác bám sát tiến trình hình thành kiến thức mới, giáo viên chỉ
+ra ba rào cản lớn nhất gồm thiếu thời gian chuẩn bị ([...]%), thiếu kỹ năng lập trình
+                                          25
+
+
+và thiết kế đồ họa ([...]%), và sự thiếu ổn định của đường truyền Internet tại phòng
+học ([...]%). Đáng chú ý, có tới [...]% giáo viên bày tỏ nhu cầu cao đối với một quy
+trình hướng dẫn ứng dụng trí tuệ nhân tạo giúp giáo viên không chuyên lập trình có
+thể tự tạo trò chơi học tập chạy độc lập trên máy tính, đồng thời cho phép theo dõi
+tự động các lỗi sai của học sinh.
+
+        Về kết quả khảo sát học sinh lớp 7 tại Công ty TNHH Giáo dục Tấn Thịnh,
+số liệu từ 88 phiếu khảo sát cho thấy sự chênh lệch đáng kể giữa động lực học tập
+và độ vững chắc của kiến thức nền tiền đề. Cụ thể, kết quả kiểm tra nhanh các kiến
+thức tiền đề và thái độ đối với trò chơi học tập được thống kê trong Bảng 1.3.
+
+Bảng 1.3. Thực trạng kiến thức nền tiền đề và nhu cầu đối với trò chơi học tập của
+               học sinh lớp 7 tại Công ty TNHH Giáo dục Tấn Thịnh
+
+
+
+        Kết quả phân tích chéo từ Bảng 1.3 và các cuộc trao đổi trực tiếp cho thấy
+ngay từ trước khi bước vào chủ đề Biểu thức đại số và đa thức một biến, một bộ
+phận không nhỏ học sinh lớp 7 tại Công ty TNHH Giáo dục Tấn Thịnh đã bộc lộ
+những lỗ hổng tiền đề rõ rệt ở quy tắc dấu ngoặc ([...]% làm chưa chính xác) và
+phép tính lũy thừa ([...]% nhầm lẫn quy tắc). Điều này lý giải vì sao khi gặp các đa
+thức một biến phức tạp hơn, học sinh rất dễ rơi vào trạng thái lúng túng và e ngại.
+Mặt khác, đa số học sinh ([...]%) thể hiện sự hào hứng rõ rệt với hình thức học
+thông qua trò chơi học tập có cốt truyện, nhân vật thân thiện và cho phép tự tay thao
+tác thử nghiệm thay vì chỉ khoanh đáp án trắc nghiệm dưới áp lực đếm ngược thời
+gian.
+
+Tổng hợp kết quả khảo sát cả hai nhóm đối tượng cho thấy tồn tại một khoảng trống
+thực tiễn rất rõ: học sinh lớp 7 thực sự cần một môi trường trò chơi học tập tương
+tác giúp bù đắp lỗ hổng về kiến thức nền tảng và khắc phục sáu nhóm sai lầm đại
+số, trong khi giáo viên có nhu cầu cao nhưng lại thiếu công cụ và quy trình khả thi
+để tự thiết kế. Đây là căn cứ thực tiễn trực tiếp khẳng định tính cấp thiết của các giải
+pháp được xây dựng trong Chương 2.
+                                        26
+
+
+1.5. Kết luận Chương 1
+
+      Chương 1 đã hệ thống hóa cơ sở lý luận và làm rõ cơ sở thực tiễn làm nền
+tảng cho toàn bộ đề tài nghiên cứu. Về mặt lý luận, luận văn đã phân tích bản chất
+sư phạm của học thông qua chơi gắn với khám phá có hướng dẫn, khẳng định trò
+chơi học tập chỉ thực sự phát huy hiệu quả phát triển năm thành tố năng lực toán
+học theo Chương trình giáo dục phổ thông 2018 khi được xây dựng trên cơ chế học
+tập gắn chặt nội dung môn học, không gian thử sai an toàn và tiến trình bốn pha tình
+huống dạy học thay vì hình thức trắc nghiệm gắn điểm thưởng bề mặt. Đồng thời,
+Chương 1 đã làm rõ vai trò hỗ trợ thiết thực của trí tuệ nhân tạo đối với giáo viên
+không chuyên lập trình trong thiết kế trò chơi học tập, đi kèm năm nguyên tắc kiểm
+soát sư phạm chặt chẽ nhằm bảo đảm tính chính xác toán học, giảm áp lực xử lý
+thông tin và bảo đảm an toàn cho học sinh lớp 7.
+
+      Về mặt nội dung môn học và thực tiễn, luận văn đã phân tích năm bậc thang
+yêu cầu cần đạt của chủ đề Biểu thức đại số và đa thức một biến lớp 7, hệ thống hóa
+sáu nhóm sai lầm nhận thức điển hình của học sinh, đồng thời tiến hành khảo sát
+thực trạng đối với giáo viên và học sinh lớp 7 tại Công ty TNHH Giáo dục Tấn
+Thịnh. Những kết quả lý luận và thực tiễn này thống nhất chỉ ra sự cần thiết phải
+xây dựng một quy trình ứng dụng trí tuệ nhân tạo có kiểm soát sư phạm chặt chẽ để
+thiết kế và tổ chức hệ thống trò chơi học tập tương tác chạy độc lập cho chủ đề này
+− nội dung sẽ được trình bày chi tiết ở Chương 2.
+                                         27
+
+
+ CHƯƠNG 2. ỨNG DỤNG TRÍ TUỆ NHÂN TẠO HỖ TRỢ THIẾT KẾ
+  CÁC TRÒ CHƠI HỌC TẬP THUỘC CHỦ ĐỀ BIỂU THỨC ĐẠI SỐ
+                      VÀ ĐA THỨC MỘT BIẾN LỚP 7
+
+2.1. Nguyên tắc sư phạm, lựa chọn công cụ và quy trình ứng dụng trí tuệ nhân
+tạo hỗ trợ thiết kế trò chơi học tập
+
+2.1.1. Các nguyên tắc sư phạm trong thiết kế trò chơi học tập chủ đề Biểu thức
+      đại số và đa thức một biến lớp 7
+
+      Từ năm nguyên tắc chung về ứng dụng trí tuệ nhân tạo đã xác lập ở Chương
+1 cùng kết quả phân tích năm bậc thang yêu cầu cần đạt và sáu nhóm sai lầm phổ
+biến của học sinh lớp 7, việc thiết kế trò chơi học tập cho chủ đề Biểu thức đại số và
+đa thức một biến cần tuân thủ bốn nguyên tắc sư phạm trực tiếp sau đây.
+
+      Thứ nhất là nguyên tắc bám sát mạch yêu cầu cần đạt và biến sáu nhóm sai
+lầm phổ biến thành trọng tâm rèn luyện của trò chơi. Căn cứ vào Chương trình giáo
+dục phổ thông môn Toán năm 2018 (Bộ Giáo dục và Đào tạo, 2018), tác giả sắp xếp
+nội dung học tập thành năm phần. Học sinh bắt đầu với biểu thức đại số, sau đó tìm
+hiểu đơn thức và đa thức một biến. Từ việc tính giá trị của đa thức, các em học cách
+nhận biết nghiệm, rồi lần lượt thực hiện phép cộng, phép trừ, phép nhân và phép
+chia đa thức một biến. Do đó, hệ thống màn chơi phải tương ứng chặt chẽ với năm
+đơn vị kiến thức này để bảo đảm tính trọn vẹn của mạch bài học. Quan trọng hơn,
+những sai lầm dễ lặp lại đã được các công trình thực nghiệm chỉ ra như gộp nhầm
+hạng tử không đồng dạng, cộng nhầm cả hệ số lẫn số mũ, xác định sai bậc khi chưa
+thu gọn, đổi thiếu dấu khi bỏ ngoặc, bỏ sót hạng tử tích chéo khi nhân hoặc nhầm
+nghiệm với giá trị tại x = 0 (Decker-Woodrow và cộng sự, 2023; Marange và
+Adendorff, 2021) cần được đưa vào làm mục tiêu tác động trực tiếp của luật chơi và
+hệ thống phản hồi. Khi học sinh mắc đúng một trong sáu lỗi này, trò chơi lập tức chỉ
+rõ chỗ sai và đưa ra gợi ý dẫn dắt phù hợp để các em tự điều chỉnh cách làm.
+
+      Thứ hai là nguyên tắc tích hợp chặt chẽ tiến trình bốn pha tình huống dạy học
+ngay trong mỗi màn chơi. Kế thừa quan điểm thiết kế trò chơi học tập phục vụ hình
+                                         28
+
+
+thành kiến thức mới của Trịnh Thị Phương Thảo và cộng sự (2022) cùng Vũ Như
+Thư Hương và cộng sự (2025), trò chơi không chỉ dừng ở việc luyện tập các quy tắc
+đã giảng sẵn mà phải dẫn dắt học sinh đi qua bốn pha nối tiếp nhau gồm pha hành
+động, pha phát biểu, pha hợp thức hóa và pha thể chế hóa. Ở hai pha đầu, học sinh
+bắt buộc phải tự thao tác trực quan trên các đối tượng đại số để quan sát quy luật và
+tự diễn đạt nhận xét của bản thân trước khi bước sang pha hợp thức hóa nhằm vận
+dụng quy luật giải quyết các bài toán biến thiên; cuối cùng, pha thể chế hóa giúp
+chuẩn hóa chính xác khái niệm, ký hiệu và quy tắc toán học theo đúng ngôn ngữ
+sách giáo khoa. Cách thiết kế này giúp khắc phục tình trạng học thuộc máy móc
+công thức hoặc bỏ qua bước khám phá để chỉ tập trung vào phần giải trí.
+
+      Thứ ba là nguyên tắc thao tác trực tiếp trên đối tượng đại số, giữ giao diện
+gọn gàng và loại bỏ áp lực thời gian khi khám phá. Theo khung lý thuyết của Plass
+và cộng sự (2015) và kết quả nghiên cứu trên học sinh lớp 7 của Güler Selek và
+cộng sự (2024), việc đưa đại số vào các câu hỏi trắc nghiệm chọn đáp án kèm đồng
+hồ đếm ngược rất dễ khiến học sinh đoán mò cho kịp giờ và làm gián đoạn quá trình
+suy luận. Đồng thời, Sager và cộng sự (2023) cũng cảnh báo rằng cơ chế tính điểm
+tách rời khỏi hoạt động tư duy toán học sẽ làm lệch động cơ học tập. Vì vậy, trò
+chơi học tập trong đề tài ưu tiên các thao tác gắn trực tiếp với bản chất đại số như
+ghép nhóm thẻ hạng tử theo màu bậc, thay số vào đa thức để kiểm tra điều kiện
+P( x) = 0 , đổi dấu từng hạng tử khi bỏ ngoặc có dấu trừ đứng trước hoặc điền từng
+ô trong bảng diện tích khi nhân đa thức. Giao diện và hiệu ứng được thiết kế tinh
+gọn theo lưu ý của Kiili (2005) nhằm tránh gây rối mắt hay phân tán sự tập trung
+của học sinh, đồng thời tuyệt đối không đặt đồng hồ đếm ngược trong giai đoạn các
+em đang tìm tòi quy luật mới.
+
+      Thứ tư là nguyên tắc bảo đảm độ chính xác toán học bằng quy tắc tính toán
+cố định, điều chỉnh độ khó rõ ràng và an toàn tuyệt đối cho người học. Nhằm loại
+bỏ triệt để nguy cơ sai sót trong suy luận toán học của trí tuệ nhân tạo đã được Chao
+và Han (2026) ghi nhận, mọi phép kiểm tra biểu thức tương đương, rút gọn đa thức,
+xác định bậc, kiểm tra nghiệm và chia cột phải được lập trình theo quy tắc toán học
+                                          29
+
+
+cố định chạy trực tiếp trên trình duyệt, tách rời hoàn toàn khỏi trí tuệ nhân tạo trong
+lúc học sinh tham gia chơi. Đồng thời, dựa trên phát hiện của Kaşarcı và Yurt
+(2026) về hiệu quả ổn định của cơ chế tăng giảm độ khó theo quy tắc minh bạch,
+các bài toán trong mỗi màn chơi được tạo ngẫu nhiên có kiểm soát theo mức độ
+tăng dần nhằm hạn chế sao chép đáp án giữa các học sinh nhưng vẫn giữ phạm vi hệ
+số vừa sức với lứa tuổi lớp 7. Cuối cùng, tuân thủ khung đạo đức giáo dục của Miao
+và Holmes (2023), sản phẩm phải chạy độc lập không phụ thuộc đường truyền
+Internet, không yêu cầu học sinh tạo tài khoản và không gửi dữ liệu cá nhân ra bên
+ngoài.
+
+2.1.2. Lựa chọn công cụ trí tuệ nhân tạo hỗ trợ thiết kế trò chơi học tập
+
+         Để thực hiện đồng thời bốn nguyên tắc sư phạm nêu trên đối với một giáo
+viên Toán không chuyên lập trình, việc chọn đúng công cụ trí tuệ nhân tạo hỗ trợ
+thiết kế có ý nghĩa quyết định đến chất lượng chương trình, sự thống nhất của kịch
+bản dạy học và khả năng hoàn thiện sản phẩm trong thực tế. Trước hết, cần phân
+biệt rõ giữa các nền tảng tạo trò chơi trực tuyến có sẵn (như Kahoot, Quizizz,
+Wordwall) với các công cụ trí tuệ nhân tạo hỗ trợ viết mã chương trình theo yêu cầu
+sư phạm. Nhóm nền tảng có sẵn tuy dễ tạo câu hỏi nhưng bị gò bó trong khuôn mẫu
+trắc nghiệm hoặc nối cặp đơn giản, không cho phép giáo viên thiết kế thao tác trực
+tiếp trên đa thức một biến, không cài đặt được cơ chế nhận diện sáu nhóm sai lầm
+đặc thù và luôn đòi hỏi mạng Internet ổn định cùng tài khoản truy cập. Trong khi
+đó, các công cụ trí tuệ nhân tạo hỗ trợ lập trình mở ra khả năng xây dựng trọn vẹn
+một trò chơi học tập chạy trực tiếp trên trình duyệt theo đúng ý đồ dạy học của giáo
+viên (Phạm Huyền Trang, 2026; Pellas, 2026; Song và cộng sự, 2026).
+
+         Tuy nhiên, không phải công cụ trí tuệ nhân tạo nào cũng đáp ứng tốt yêu cầu
+xây dựng một hệ thống trò chơi học tập gồm năm màn chơi liên hoàn, phần xử lý
+biểu thức đại số chính xác và chức năng ghi nhận dữ liệu quá trình học tập. Thực tế
+thử nghiệm cho thấy nếu dùng các công cụ hội thoại ngắn chỉ tạo ra từng đoạn mã
+rời rạc, chương trình rất dễ bị đứt mạch giữa các màn chơi, khó giữ sự đồng nhất về
+cấu trúc dữ liệu và dễ phát sinh lỗi tính toán đại số khi chỉnh sửa nhiều lần. Trên cơ
+                                         30
+
+
+sở tổng hợp các khuyến nghị thực chứng của Agarwal và cộng sự (2026), Swacha
+và Gracel (2025) và Phạm Huyền Trang (2026), đề tài đặt ra năm tiêu chí để lựa
+chọn công cụ trí tuệ nhân tạo phù hợp: khả năng bám sát bản mô tả yêu cầu sư
+phạm dài và chi tiết qua nhiều lượt trao đổi; độ chính xác khi lập trình các quy tắc
+xử lý biểu thức đại số và phát hiện lỗi sai; khả năng tạo bộ tệp gọn nhẹ chạy độc lập
+không cần mạng Internet; sự thuận tiện khi kiểm tra và chỉnh sửa từng phần riêng
+biệt mà không làm hỏng phần còn lại; và mức độ dễ sử dụng đối với giáo viên phổ
+thông không chuyên công nghệ thông tin.
+
+      Đối chiếu với năm tiêu chí trên, đề tài lựa chọn Claude (công cụ trí tuệ nhân
+tạo do Anthropic phát triển) làm công cụ hỗ trợ thiết kế và lập trình chính cho toàn
+bộ hệ thống trò chơi học tập ở Chương 2. Lý do lựa chọn Claude xuất phát từ những
+ưu thế thực tiễn phù hợp trực tiếp với đặc thù dạy học môn Toán. Trước hết, Claude
+có khả năng đọc hiểu và ghi nhớ tốt các bản mô tả yêu cầu sư phạm dài, cho phép
+giáo viên lưu cố định toàn bộ mục tiêu dạy học, tiến trình bốn pha và danh mục sáu
+nhóm lỗi sai vào một tệp hướng dẫn chung để công cụ đối chiếu xuyên suốt nhiều
+phiên làm việc mà không bị lệch khỏi mục tiêu ban đầu. Bên cạnh đó, các kết quả
+kiểm tra thực nghiệm gần đây cũng ghi nhận năng lực thực thi kỹ thuật ổn định của
+công cụ này khi xây dựng trò chơi học tập tương tác, đặc biệt đạt độ khớp rất cao
+với mục tiêu nhận thức khi giáo viên trao đổi, chỉnh sửa qua nhiều lượt kèm tiêu chí
+kiểm định sư phạm rõ ràng (Agarwal và cộng sự, 2026). Hơn nữa, Claude hỗ trợ
+xuất mã nguồn chuẩn HTML5, CSS và JavaScript theo từng phần chức năng tách
+biệt (phần xử lý đa thức, giao diện tương tác, âm thanh tổng hợp trực tiếp và chức
+năng xuất dữ liệu), giúp trò chơi chạy hoàn toàn độc lập trên mọi trình duyệt máy
+tính hoặc điện thoại mà không cần cài đặt phần mềm trung gian hay kết nối máy chủ
+bên ngoài.
+
+      Sự phù hợp giữa các yêu cầu sư phạm – kỹ thuật của đề tài với khả năng đáp
+ứng của công cụ trí tuệ nhân tạo Claude được hệ thống hóa trong Bảng 2.1.
+                                        31
+
+
+ Bảng 2.1. Tiêu chí đánh giá và căn cứ lựa chọn công cụ trí tuệ nhân tạo Claude
+                         hỗ trợ thiết kế trò chơi học tập
+
+       Tiêu chí                                        Mức độ đáp ứng của công
+STT                  Yêu cầu đặt ra của đề tài
+       lựa chọn                                                 cụ Claude
+      Bám sát      Giữ nhất quán 5 màn chơi, tiến     Ghi nhớ và xử lý tốt nội dung
+      bản mô tả    trình 4 pha tình huống dạy học     trao đổi dài, đọc trực tiếp tệp
+ 1
+      yêu cầu sư   và 6 nhóm lỗi sai xuyên suốt       hướng dẫn cố định qua nhiều
+      phạm dài     quá trình xây dựng                 lượt chỉnh sửa liên tiếp
+                                                      Viết mã quy tắc toán học cố
+      Độ chính     Xử lý chuẩn đa thức một biến,
+                                                      định rõ ràng, dễ tách riêng
+      xác trong    nhận diện biểu thức đúng giá trị
+ 2                                                    phần xử lý toán học để giáo
+      xử lý toán   nhưng chưa thu gọn, phân biệt
+                                                      viên kiểm tra kỹ các trường
+      học          chính xác 6 nhóm lỗi sai
+                                                      hợp dễ gây sai sót
+                                                      Tạo được hệ thống tệp
+      Khả năng     Chạy 100% không cần Internet,
+                                                      HTML/CSS/JavaScript thuần
+      chạy độc     không dùng tài khoản học sinh,
+ 3                                                    gọn nhẹ, không phụ thuộc thư
+      lập và an    tự tạo âm thanh và hình ảnh
+                                                      viện trực tuyến hay kết nối trí
+      toàn         gọn nhẹ trên trình duyệt
+                                                      tuệ nhân tạo khi chơi
+                                                      Hỗ trợ làm việc trực tiếp trên
+      Thuận tiện   Cho phép sửa lỗi ở từng màn
+                                                      các tệp mã nguồn tách biệt
+      chỉnh sửa    chơi hoặc giao diện mà không
+ 4                                                    theo từng phần chức năng, dễ
+      từng phần    làm ảnh hưởng đến phần toán
+                                                      đối chiếu và kiểm soát thay
+      riêng        học của các màn còn lại
+                                                      đổi
+                                                      Tiếp nhận tốt yêu cầu bằng
+      Mức độ       Giáo viên không chuyên lập
+                                                      tiếng Việt, giải thích mạch lạc
+      phù hợp      trình có thể điều phối bằng
+ 5                                                    cách vận hành để giáo viên
+      với giáo     ngôn ngữ sư phạm tiếng Việt tự
+                                                      giữ quyền kiểm soát chuyên
+      viên Toán    nhiên kèm bản mô tả rõ ràng
+                                                      môn
+                                         32
+
+
+      Cần nhấn mạnh rằng việc lựa chọn Claude hoàn toàn tuân thủ ranh giới sư
+phạm đã xác lập ở Chương 1: Claude chỉ đóng vai trò trợ lý kỹ thuật hỗ trợ giáo
+viên trong giai đoạn thiết kế, lập trình và kiểm thử trò chơi học tập trước khi lên
+lớp. Khi sản phẩm đã được giáo viên thẩm định hoàn chỉnh và đóng gói đưa vào tổ
+chức dạy học tại Công ty TNHH Giáo dục Tấn Thịnh, học sinh lớp 7 chỉ tương tác
+với môi trường trò chơi độc lập chạy trực tiếp trên thiết bị, hoàn toàn không tiếp xúc
+trực tiếp với Claude. Cách phân tách rạch ròi này vừa tận dụng tối đa năng lực kỹ
+thuật của công cụ, vừa bảo đảm tính chính xác tuyệt đối của tri thức toán học và
+quyền riêng tư của người học.
+
+2.1.3. Quy trình ứng dụng trí tuệ nhân tạo hỗ trợ thiết kế trò chơi học tập
+
+      Kế thừa quy trình thiết kế trò chơi học tập năm bước của Trịnh Thị Phương
+Thảo và cộng sự (2022), quy trình ứng dụng trí tuệ nhân tạo bốn bước của Phạm
+Huyền Trang (2026) và cấu trúc năm bước có vòng lặp kiểm chứng của Nguyễn
+Chiến Thắng và cộng sự (2026), đồng thời kết hợp nguyên lý chia nhỏ nhiệm vụ
+thiết kế với việc trao đổi, chỉnh sửa qua nhiều lượt dựa trên kiểm thử thực tế của
+Agarwal và cộng sự (2026), Pellas (2026) và Song và cộng sự (2026), đề tài xây
+dựng quy trình ứng dụng công cụ trí tuệ nhân tạo Claude hỗ trợ thiết kế trò chơi học
+tập gồm năm bước khép kín sau đây.
+
+      Trước hết là bước phân tích yêu cầu cần đạt, nhận diện sai lầm phổ biến và
+xây dựng kịch bản sư phạm. Ở bước khởi đầu này, giáo viên giữ vai trò chủ động
+hoàn toàn mà chưa can thiệp bằng công cụ công nghệ. Giáo viên đối chiếu Thông tư
+số 32/2018/TT-BGDĐT (Bộ Giáo dục và Đào tạo, 2018) cùng kết quả khảo sát thực
+trạng ở Chương 1 để chia nhỏ chủ đề Biểu thức đại số và đa thức một biến thành
+năm đơn vị kiến thức nối tiếp, xác định rõ các kiến thức nền tiền đề cần củng cố
+(quy tắc dấu ngoặc, phép tính lũy thừa, cách viết biểu thức có chứa chữ) và sáu
+nhóm sai lầm trọng tâm cần phát hiện và khắc phục. Từ đó, giáo viên xây dựng cốt
+truyện dẫn dắt thống nhất, cấu trúc bốn pha tình huống dạy học (hành động, phát
+biểu, hợp thức hóa, thể chế hóa) cho từng màn chơi, cách thức thao tác trực quan
+                                         33
+
+
+ứng với từng phép toán đại số và các thông tin cần ghi nhận trong quá trình học sinh
+chơi.
+
+        Bước thứ hai là xây dựng bản mô tả yêu cầu sư phạm và yêu cầu kỹ thuật
+chuẩn hóa. Thay vì gửi những câu lệnh ngắn rời rạc dễ dẫn tới sản phẩm thiếu định
+hướng dạy học (Agarwal và cộng sự, 2026), giáo viên chuyển hóa toàn bộ ý đồ sư
+phạm ở bước đầu thành một bản mô tả thống nhất lưu tại thư mục làm việc. Bản mô
+tả này quy định rõ bốn nhóm yêu cầu: cách tách riêng phần xử lý toán học, phần
+giao diện tương tác và phần ghi nhận dữ liệu; bộ quy tắc kiểm tra toán học cố định
+cùng sáu nhóm lỗi sai cần phát hiện; các yêu cầu về giao diện thân thiện với học
+sinh lớp 7, gọn mắt và không có đồng hồ đếm ngược gây căng thẳng; cùng lộ trình
+xây dựng chia nhỏ theo từng màn chơi độc lập. Bản mô tả này đóng vai trò tài liệu
+chuẩn chung giúp Claude luôn bám sát mục tiêu dạy học trong suốt quá trình thực
+hiện.
+
+        Bước thứ ba là phối hợp trao đổi nhiều lượt với Claude để thiết kế và lập
+trình từng phần chức năng. Giáo viên tổ chức làm việc với Claude theo tiến trình từ
+nền tảng kỹ thuật đến nội dung chi tiết từng màn chơi thay vì yêu cầu tạo trọn bộ
+trong một lần duy nhất. Cụ thể, lượt đầu tiên tập trung dựng bộ khung giao diện và
+phần xử lý, kiểm tra đa thức một biến theo quy tắc toán học cố định; các lượt tiếp
+theo lần lượt hoàn thiện năm màn chơi gắn với tiến trình bốn pha khám phá và phản
+hồi sửa lỗi; lượt cuối tích hợp hiệu ứng trực quan, âm thanh tổng hợp trực tiếp và
+chức năng xuất bảng dữ liệu quá trình học tập. Sau mỗi lượt trao đổi, giáo viên kiểm
+tra trực tiếp hoạt động của từng tính năng và cập nhật lại vào tệp hướng dẫn chung
+để bảo đảm tính liền mạch sang lượt tiếp theo.
+
+        Bước thứ tư là kiểm thử đa chiều, thẩm định toán học và chỉnh sửa qua nhiều
+lần. Đây là bước kiểm soát chất lượng quan trọng nhằm thực hiện triệt để yêu cầu
+kiểm chứng của con người (Swacha và Gracel, 2025; Nguyễn Chiến Thắng và cộng
+sự, 2026). Giáo viên trực tiếp đóng vai học sinh chạy thử toàn bộ năm màn chơi trên
+nhiều kích thước màn hình (máy tính để bàn, máy tính xách tay, tivi lớp học và điện
+thoại) theo bốn nhóm tiêu chí: độ chính xác toán học trên cả các trường hợp đặc biệt
+                                           34
+
+
+dễ gây sai sót (đa thức khuyết bậc, hệ số bằng 0 hoặc −1, đa thức chưa thu gọn,
+biểu thức chứa nhiều dấu ngoặc âm liên tiếp, đa thức có nhiều hơn một nghiệm); độ
+chính xác của phản hồi sửa lỗi đối với đúng sáu nhóm sai lầm; sự mạch lạc của tiến
+trình bốn pha và mức độ vừa sức với học sinh lớp 7; cùng khả năng vận hành ổn
+định hoàn toàn khi ngắt kết nối Internet. Bất kỳ sai sót nào về toán học, thuật ngữ
+chương trình hoặc thao tác giao diện đều được ghi nhận cụ thể để quay lại bước ba
+yêu cầu Claude chỉnh sửa cục bộ rồi kiểm thử lại cho đến khi đạt yêu cầu hoàn toàn.
+
+       Bước thứ năm là đóng gói học liệu độc lập và hoàn thiện phương án tổ chức
+dạy học. Sau khi vượt qua toàn bộ quy trình kiểm thử, phiên bản trò chơi học tập
+hoàn chỉnh được cố định cấu trúc tệp để sẵn sàng sao chép và mở chạy trực tiếp trên
+trình duyệt tại phòng học mà không cần cài đặt thêm phần mềm. Song song với sản
+phẩm trò chơi, giáo viên hoàn thiện hệ thống kế hoạch bài dạy minh họa xác định rõ
+thời điểm lồng ghép từng màn chơi vào tiến trình tiết học, hình thức tổ chức học
+sinh tương tác, các câu hỏi dẫn dắt thảo luận sau lượt chơi nhằm nâng cao hiệu quả
+thể chế hóa kiến thức (Wang và cộng sự, 2026), cũng như cách đọc bảng dữ liệu
+xuất ra từ trò chơi để theo dõi sự tiến bộ và hỗ trợ kịp thời cho từng nhóm học sinh.
+
+       Toàn bộ sự phân công giữa vai trò chủ đạo của giáo viên và vai trò hỗ trợ kỹ
+thuật của công cụ Claude trong năm bước quy trình được tóm tắt ở Bảng 2.2.
+
+Bảng 2.2. Quy trình năm bước ứng dụng công cụ trí tuệ nhân tạo Claude hỗ trợ thiết
+                                 kế trò chơi học tập
+
+        Nội dung       Vai trò chủ đạo            Vai trò hỗ trợ của     Sản phẩm
+Bước
+        thực hiện        của giáo viên             công cụ Claude            đầu ra
+       Phân tích     Chia nhỏ 5 mạch                                   Khung kịch
+       yêu cầu       kiến thức, xác định        Không tham gia (hoặc   bản sư phạm 5
+       cần đạt và    6 nhóm sai lầm, xây chỉ gợi mở thêm ý             màn chơi và
+  1
+       xây dựng      dựng cốt truyện và         tưởng bối cảnh nếu     bảng đối chiếu
+       kịch bản sư 4 pha tình huống             giáo viên yêu cầu)     6 nhóm sai
+       phạm          dạy học                                           lầm
+                                           35
+
+
+        Nội dung       Vai trò chủ đạo            Vai trò hỗ trợ của       Sản phẩm
+Bước
+       thực hiện        của giáo viên              công cụ Claude              đầu ra
+       Xây dựng                                                          Bản mô tả yêu
+                     Soạn thảo và cố
+       bản mô tả                                                         cầu sư phạm –
+                     định các yêu cầu           Rà soát tính đầy đủ
+       yêu cầu sư                                                        kỹ thuật chuẩn
+ 2                   toán học, giao diện,       của bản mô tả kỹ thuật
+       phạm và kỹ                                                        dùng chung
+                     dữ liệu và lộ trình        theo yêu cầu giáo viên
+       thuật chuẩn                                                       xuyên suốt dự
+                     làm từng phần
+       hóa                                                               án
+                                                Viết mã                  Bản thử
+       Thiết kế và   Điều phối từng lượt
+                                                HTML/CSS/JavaScript nghiệm trò
+       lập trình     làm việc, cung cấp
+                                                tách biệt theo từng      chơi học tập
+       qua nhiều     ví dụ toán học
+ 3                                              phần chức năng, cài      hoàn chỉnh
+       lượt theo     chuẩn và phản hồi
+                                                đặt quy tắc toán học cố theo từng màn
+       từng phần     sửa đổi sau mỗi
+                                                định và giao diện trực   chơi và chức
+       chức năng     bước
+                                                quan                     năng
+                     Kiểm tra kỹ các                                     Phiên bản trò
+       Kiểm thử                                 Chỉnh sửa cục bộ mã
+                     trường hợp toán học                                 chơi học tập
+       đa chiều,                                nguồn theo đúng danh
+                     đặc biệt, thử                                       đã qua thẩm
+       thẩm định                                mục lỗi giáo viên phát
+ 4                   nghiệm 6 lỗi sai,                                   định, không
+       toán học và                              hiện
+                     đánh giá độ vừa sức                                 còn lỗi toán
+       chỉnh sửa                                (quay lại Bước 3 nếu
+                     và kiểm tra chạy                                    học và kỹ
+       lặp                                      chưa đạt)
+                     không cần mạng                                      thuật
+                     Đóng gói tệp chạy                                   Bộ học liệu trò
+       Đóng gói
+                     độc lập, soạn kế           Hỗ trợ chuẩn hóa định    chơi học tập
+       học liệu và
+                     hoạch bài dạy và           dạng bảng xuất dữ liệu   hoàn chỉnh
+ 5     hoàn thiện
+                     cách khai thác bảng        và tài liệu hướng dẫn    kèm kế hoạch
+       phương án
+                     dữ liệu quá trình          sử dụng                  bài dạy minh
+       dạy học
+                     học tập                                             họa
+                                        36
+
+
+2.2. Thiết kế hệ thống trò chơi học tập Đại Chiến Đại Số gắn với tình huống
+dạy học
+
+      Từ các nguyên tắc sư phạm và quy trình thiết kế đã xác lập ở mục 2.1, tác giả
+đã xây dựng hoàn chỉnh trò chơi học tập mang tên Đại Chiến Đại Số − Học Viện
+Phép Thuật phục vụ dạy học chủ đề Biểu thức đại số và đa thức một biến ở lớp 7.
+Toàn bộ trò chơi được xây dựng bằng ngôn ngữ web tiêu chuẩn (HTML5, CSS3 và
+JavaScript), sử dụng đồ họa 2.5D nhẹ kết hợp hình vẽ sắc nét để có thể mở trực tiếp
+trên trình duyệt máy tính mà không cần kết nối mạng Internet, đăng nhập tài khoản
+cá nhân hay cài đặt phần mềm trung gian và vận hành ổn định trên các máy tính cấu
+hình phổ thông tại lớp học.
+
+      Cốt truyện dẫn dắt xuyên suốt trò chơi xoay quanh bối cảnh Học viện Phép
+thuật, nơi chiếc Đồng hồ Toán học bị vỡ thành năm mảnh ký ức do sự hỗn loạn của
+các quy tắc đại số. Học sinh nhập vai một học trò tập sự cùng người bạn đồng hành
+nhỏ, lần lượt vượt qua năm màn chơi để khôi phục năm quy tắc cốt lõi của chủ đề.
+Như minh họa ở Hình 2.1, học sinh nhấn “Bắt đầu trò chơi”, chọn nhân vật, nhập
+mã học sinh và lớp rồi nhấn “Bắt đầu hành trình”. Trên thanh công cụ của màn hình
+chính, học sinh có thể mở Sổ tay Ma pháp để xem lại những quy tắc đã học hoặc
+chọn chế độ Đột kích lớp hay Đấu trường 2P. Giáo viên dùng mã truy cập riêng để
+vào Góc Giáo viên, theo dõi kết quả và xuất dữ liệu học tập sau giờ dạy.
+
+      Tùy điều kiện của lớp học, giáo viên có thể cho học sinh chơi cá nhân trên
+máy tính, làm việc theo cặp trên máy tính bảng hoặc cùng tham gia trên bảng tương
+tác. Bản đồ hành trình giúp học sinh theo dõi những màn đã hoàn thành và xác định
+nhiệm vụ tiếp theo.
+                                         37
+
+
+
+
+    Hình 2.1. Giao diện màn hình chính của trò chơi học tập Đại Chiến Đại Số
+
+      Trong cả năm màn chơi, bố cục sân đấu và cách vận hành bốn pha của Lý
+thuyết tình huống dạy học được giữ thống nhất để học sinh không mất thời gian làm
+quen lại từ đầu (xem Hình 2.2). Góc trên bên trái hiển thị thanh tiến độ đánh số từ 1
+đến 4 tương ứng với bốn pha: Hành động, Phát biểu, Hợp thức hóa và Thể chế hóa;
+pha đang thực hiện được làm nổi bật bằng màu vàng, các pha đã hoàn thành chuyển
+sang màu xanh lá có dấu xác nhận. Ngay phía dưới là thanh năng lượng của học trò,
+vòng tích lũy tuyệt kỹ khi trả lời đúng liên tiếp và thanh thông báo chuỗi trả lời
+đúng. Chính giữa phía trên là Bia đá thử thách hiển thị đề bài toán học, bên phải là
+thanh năng lượng cùng các lớp khiên của thủ lĩnh. Phần khung phía dưới sân đấu là
+khu vực thao tác trực tiếp, nơi học sinh thực hiện các hành động toán học bằng
+chuột hoặc màn hình cảm ứng, có nút Gợi ý hỗ trợ từng bước khi cần thiết.
+
+      Mạch hoạt động học tập trong mỗi màn chơi diễn ra tuần tự qua bốn pha rõ
+rệt như thể hiện trên Hình 2.2. Ở pha Hành động (Hình 2.2a), học sinh trực tiếp thực
+hiện các thao tác trên đối tượng toán học như kéo thả thẻ hạng tử, đổi dấu từng hạng
+tử hoặc điền tích vào bảng diện tích để giải quyết tình huống cụ thể và nhận phản
+hồi tức thì sau mỗi lượt làm bài. Khi đã hoàn thành đủ các thử thách khám phá, trò
+chơi chuyển sang pha Phát biểu (Hình 2.2b), hiển thị lại toàn bộ kết quả học sinh
+                                       38
+
+
+vừa tìm được tại khung "Những gì em đã tìm thấy" để người học đối chiếu, nhận ra
+quy luật chung rồi ghép các mảnh từ còn thiếu nhằm diễn đạt quy tắc bằng ngôn
+ngữ toán học. Tiếp đó, tại pha Hợp thức hóa (Hình 2.2c), thủ lĩnh của màn chơi đưa
+ra một lập luận sai thường gặp của học sinh lớp 7, buộc người học phải kiểm tra
+tính đúng đắn và lựa chọn lời phản biện nêu rõ căn cứ toán học để bác bỏ sai lầm
+đó. Cuối cùng, ở pha Thể chế hóa (Hình 2.2d), hệ thống mở trang tương ứng trong
+Sổ tay Ma pháp nhằm hệ thống hóa kiến thức chuẩn xác cùng mục "Cẩn thận" nhấn
+mạnh các lỗi dễ mắc trước khi học sinh bước vào hai câu hỏi củng cố cuối màn.
+                                        39
+
+
+
+
+  Hình 2.2. Cấu trúc vận hành bốn pha tình huống dạy học trên giao diện sân đấu
+
+2.2.1. Màn 1: Biểu thức đại số và tính giá trị (Golem Đá Cổ Ngữ)
+
+      Màn 1 tương ứng với đơn vị kiến thức mở đầu về biểu thức đại số và cách
+tính giá trị của biểu thức đại số tại những giá trị cho trước của biến. Mục tiêu sư
+phạm của màn chơi là giúp học sinh tự nhận ra sự cần thiết phải dùng chữ đại diện
+cho số thay vì chỉ tính trên các số rời rạc, đồng thời rèn kỹ năng thay số âm vào
+biến đúng thứ tự phép tính.
+                                         40
+
+
+       Ở pha Hành động, học sinh tính sức mạnh của khiên theo quy luật ghi trên
+Bia đá thử thách (xem Hình 2.3a). Golem Đá Cổ Ngữ đưa ra quy luật “Khiên
+Golem bằng 2 lần x rồi bớt 6.” Gương Thử Số bên cạnh Golem hiển thị giá trị của
+x . Trong hình, x = −6 . Để học sinh so sánh trường hợp biến nhận giá trị dương và
+âm, giáo viên có thể yêu cầu các em tính thêm với x = 7 và x = −2 . Ở lượt chơi
+trong hình, với x = −6 , học sinh tính 2 ·( −6) − 6 =−18 rồi chọn thẻ −18 thay vì các
+
+thẻ nhiễu 24, −6 , 6 . Nếu chọn sai, học sinh được thử lại sau khi kiểm tra dấu của
+số âm và thứ tự thực hiện phép tính. Khi x thay đổi, học sinh nhận ra quy luật tính
+vẫn giữ nguyên. Các em ghép những mảnh ký hiệu thành biểu thức 2 x − 6 để tính
+sức mạnh của khiên với mỗi giá trị của x .
+
+       Bước sang pha Phát biểu, hệ thống hiển thị lại các cặp giá trị x và kết quả
+học sinh vừa tính đúng ở pha Hành động, sau đó yêu cầu học sinh nhấn chọn các
+mảnh từ cho sẵn để điền vào câu khuyết, qua đó tự hoàn thiện phát biểu về khái
+niệm biểu thức đại số và quy tắc tính giá trị của biểu thức khi thay số vào biến.
+Sang pha Hợp thức hóa, trò chơi triển khai hai bước nối tiếp (xem Hình 2.3b).
+Trước hết, ở bước Kiểm tra lập luận của Thủ lĩnh, Golem đưa ra một khẳng định sai
+điển hình: “Khi x = −3 , giá trị của x 2 + 2 x là −32 + 2  (−3) = −9 − 6 = −15 .” Học
+
+sinh nhận ra số âm phải được đặt trong ngoặc trước khi bình phương. Vì (−3) 2 = 9
+nên giá trị đúng phải là 9 − 6 = 3 . Sau khi bác bỏ lập luận của Golem, học sinh giải
+thêm một câu với giá trị âm khác để kiểm chứng cách thay số. Ở pha Thể chế hóa,
+Viện trưởng hệ thống hóa định nghĩa và lưu ý cách thay số âm vào lũy thừa ở Trang
+1 của Sổ tay Ma pháp. Học sinh làm hai câu kiểm tra độc lập để hoàn tất Màn 1.
+                                         41
+
+
+
+
+  Hình 2.3. Hướng dẫn thao tác ở pha Hành động (a) và pha Hợp thức hóa (b) của
+                                       Màn 1
+
+2.2.2. Màn 2: Đơn thức, đa thức một biến, thu gọn và bậc (Pháp Sư Hỗn Loạn)
+
+      Màn 2 hướng đến việc hình thành khái niệm đơn thức một biến, đa thức một
+biến, thao tác thu gọn và cách xác định bậc của đa thức, đồng thời ngăn chặn ngay
+từ đầu ba lỗi sai phổ biến là gộp hạng tử không đồng dạng, cộng nhầm cả số mũ của
+biến và đọc bậc của đa thức khi chưa thu gọn.
+
+      Ở pha Hành động, Pháp Sư Hỗn Loạn tung ra trên Bia đá thử thách một đa
+thức một biến chưa thu gọn gồm sáu hạng tử rời rạc, ví dụ 5x2 − 3x + x2 + 7 x − 2 − 2
+(xem Hình 2.4a). Phía dưới sân đấu, sáu hạng tử này hiển thị thành sáu thẻ bài được
+phân biệt màu sắc theo bậc của biến: màu tím cho hạng tử bậc hai ( 5x 2 , x 2 ), màu
+xanh dương cho hạng tử bậc nhất ( −3x , 7x ) và màu vàng cam cho hằng số ( −2 , −2
+). Học sinh dùng chuột kéo một thẻ thả chồng lên thẻ khác (hoặc chạm lần lượt hai
+thẻ trên màn hình cảm ứng) để thử gộp chúng lại. Nếu hai thẻ có cùng bậc biến,
+chúng hợp nhất thành một thẻ mới có hệ số là tổng hai hệ số và giữ nguyên phần
+biến (như 5x 2 gộp với x 2 thành 6x 2 ). Ngược lại, nếu học sinh cố kéo hai thẻ khác
+bậc như 5x 2 và −3x vào nhau, hai thẻ bật trở lại vị trí cũ. Trò chơi giải thích rằng
+                                             42
+
+
+hai hạng tử không đồng dạng. Tiếp tục gộp các thẻ còn lại, học sinh tính
+−3x + 7 x = 4 x và −2 − 2 = −4 . Đa thức thu gọn là 6 x2 + 4 x − 4 .
+
+       Ở pha Phát biểu, màn hình hiển thị lại mục “Những gì em đã tìm thấy” gồm
+hai đa thức vừa thu gọn thành công ở pha Hành động, sau đó yêu cầu học sinh chọn
+các mảnh từ như đơn thức, gộp, lớn nhất (giữa các từ nhiễu nhỏ nhất, nhân, phân
+thức) để ghép thành quy tắc hoàn chỉnh về đa thức một biến, thu gọn đa thức và
+cách xác định bậc. Đến pha Hợp thức hóa, Pháp Sư Hỗn Loạn đưa ra lập luận sai:
+“Đa thức 3x2 + 2 x2 − 5x2 + 4 x − 1 có bậc là 2 vì có hạng tử 3x 2 ” (xem Hình 2.4b).
+Để phản biện, học sinh chỉ ra rằng phải thu gọn trước khi xác định bậc. Vì
+3x2 + 2 x2 − 5x2 = 0 nên đa thức chỉ còn 4 x − 1 và có bậc là 1. Học sinh kiểm chứng
+bằng cách thu gọn và xác định bậc của một đa thức khác. Ở pha Thể chế hóa, các
+em xem lại quy tắc ở Trang 2 của Sổ tay Ma pháp rồi trả lời hai câu kiểm tra độc
+lập.
+
+
+
+
+Hình 2.4. Hướng dẫn thao tác kéo − thả ở pha Hành động (a) và pha Hợp thức hóa (b)
+                                        của Màn 2
+
+2.2.3. Màn 3: Nghiệm của đa thức một biến (Đại Ma Vương Zero)
+
+       Ở Màn 3, học sinh vận dụng kỹ năng thay số và tính giá trị biểu thức đã rèn
+luyện ở hai màn trước để nhận biết nghiệm của đa thức một biến. Các em cần phân
+                                          43
+
+
+biệt nghiệm của đa thức (giá trị x làm cho P( x) = 0 ) với giá trị P(0) , đồng thời
+tránh bỏ sót nghiệm âm.
+
+        Ở pha Hành động, Đại Ma Vương Zero đặt một ấn chú ứng với đa thức P( x)
+. Đề bài có thể thay đổi qua các lượt chơi, chẳng hạn P( x) = 5x − 15 . Riêng ở Hình
+2.5a, Bia đá thử thách hiển thị P( x) = 3x + 3 . Từ trái sang phải, bảy viên ngọc mang
+các số 5 , 1 , −4 , 0 , − 6 , 3 và −1. Khi học sinh chọn viên ngọc mang số a , trò chơi
+thay số đó vào đa thức P( x) và hiển thị giá trị P(a) . Với P( x) = 3x + 3 , khi học
+sinh chọn viên ngọc −6 , vòng ấn chú cho biết P(−6) = −15 . Phép tính trên màn
+hình cho thấy vì sao ấn chú chưa vỡ.
+
+                            P(−6) = 3  (−6) + 3 = −15  0
+
+Chỉ khi học sinh chọn đúng giá trị làm cho P( x) = 0 , ấn chú mới vỡ. Chẳng hạn,
+x = 3 là nghiệm của P( x) = 5x − 15 , còn ở lượt chơi trong hình, x = −1 là nghiệm
+của P( x) = 3x + 3 vì P ( −1) = 3 ·( −1) + 3 = 0 . Qua việc so sánh trường hợp P(a)  0
+
+với trường hợp P(a) = 0 , học sinh phân biệt giá trị của đa thức với nghiệm của đa
+thức.
+
+        Bước sang pha Phát biểu, học sinh ghép các mảnh từ hoàn chỉnh định nghĩa
+nghiệm của đa thức một biến và nhận xét về số nghiệm của một đa thức. Đến pha
+Hợp thức hóa, Đại Ma Vương Zero đưa ra khẳng định sai rất hay gặp ở học sinh lớp
+7: “Muốn tìm nghiệm của P( x) = 2 x − 6 , ta thay x = 0 được P(0) = −6 , vậy −6 là
+nghiệm” (xem Hình 2.5b). Học sinh phản biện bằng cách chỉ rõ nghiệm là giá trị
+của x làm cho P( x) = 0 , do P(3) = 2  3 − 6 = 0 nên x = 3 mới là nghiệm. Học sinh
+tiếp tục kiểm chứng với một đa thức khác, chẳng hạn P( x) = 2 x − 10 . Các em tìm
+nghiệm trước khi chọn viên ngọc để tránh thử lần lượt từng số. Ở pha Thể chế hóa,
+học sinh xem lại định nghĩa nghiệm ở Trang 3 của Sổ tay Ma pháp rồi trả lời hai
+câu kiểm tra độc lập.
+                                           44
+
+
+
+
+ Hình 2.5. Hướng dẫn thao tác thử nghiệm ở pha Hành động (a) và pha Hợp thức
+                                   hóa (b) của Màn 3
+
+2.2.4. Màn 4: Cộng, trừ đa thức một biến và quy tắc dấu ngoặc (Kỵ Sĩ Gương
+Đảo Chiều)
+
+          Màn 4 tập trung vào kỹ năng cộng, trừ hai đa thức một biến, với trọng tâm sư
+phạm là khắc phục lỗi quên đổi dấu các hạng tử phía sau bên trong ngoặc khi thực
+hiện phép trừ hai đa thức.
+
+          Ở pha Hành động, học sinh thực hiện phép cộng trước, sau đó chuyển sang
+phép trừ. Với phép cộng, chẳng hạn (5 x 2 − x + 2) + (− x 2 − 2 x − 3) , các em giữ
+
+nguyên dấu khi bỏ ngoặc rồi kéo thả các thẻ cùng bậc để thu được 4 x 2 − 3x −1. Ở
+lượt trừ (xem Hình 2.6a), Kỵ Sĩ Gương Đảo Chiều đưa ra phép tính
+
+( 4x − 5x + 3) − ( −4x + 5x − 4) . Học sinh đổi dấu cả ba hạng tử trong ngoặc thứ hai.
+    2                  2
+
+
+
+Dòng “Sau khi bỏ ngoặc” hiển thị 4 x2 − 5x + 3 + 4 x2 − 5x + 4 . Các em nhấn “Phá
+ngoặc” rồi kéo thả các thẻ đồng dạng để thu được hiệu 8x2 −10 x + 7 . Nếu học sinh
+chỉ đổi dấu hạng tử đầu, trò chơi làm nổi bật những thẻ còn phải đổi dấu để các em
+tự sửa.
+                                          45
+
+
+       Bước sang pha Phát biểu, học sinh đối chiếu kết quả của hai lượt cộng và trừ
+vừa thực hiện để ghép hoàn chỉnh quy tắc bỏ dấu ngoặc khi phía trước là dấu cộng
+hoặc dấu trừ và quy tắc cộng, trừ đa thức một biến. Đến pha Hợp thức hóa, Kỵ Sĩ
+Gương Đảo Chiều đưa ra nhận định sai: “Bỏ dấu ngoặc ở (4 x 2 + 2 x) − ( x 2 − 3 x + 5) ,
+
+chỉ cần đổi dấu hạng tử đầu thành 4 x2 + 2 x − x2 − 3x + 5 ” (xem Hình 2.6b). Học
+sinh phải chỉ rõ khẳng định này sai vì trước ngoặc có dấu trừ nên phải đổi dấu toàn
+bộ các hạng tử bên trong thành − x 2 + 3x − 5 . Gộp các hạng tử đồng dạng, học sinh
+thu được 3x2 + 5x − 5 . Các em vận dụng quy tắc vào một phép trừ khác để kiểm
+chứng. Ở pha Thể chế hóa, Viện trưởng hệ thống hóa cách cộng, trừ đa thức theo
+hàng ngang và theo cột dọc ở Trang 4 của Sổ tay Ma pháp. Học sinh trả lời hai câu
+kiểm tra độc lập để kết thúc màn chơi.
+
+
+
+
+Hình 2.6. Hướng dẫn thao tác bỏ dấu ngoặc ở pha Hành động (a) và pha Hợp thức
+                                  hóa (b) của Màn 4
+
+2.2.5. Màn 5: Nhân, chia đa thức một biến (Thủ Lĩnh Lò Luyện Giả Kim)
+
+       Màn 5 khép lại hành trình với hai nội dung là phép nhân và phép chia đa
+thức một biến. Thay vì để học sinh áp dụng công thức máy móc dễ bỏ sót hạng tử
+hoặc nhầm dấu, trò chơi sử dụng mô hình hình học trực quan xuyên suốt cả phép
+nhân và phép chia tại xưởng luyện giả kim của Thủ Lĩnh Lò Luyện Giả Kim.
+                                            46
+
+
+       Ở pha Hành động, học sinh thực hiện phép nhân 2 x(3x − 3) trên lưới diện
+
+tích (xem Hình 2.7a). Tại ô giao giữa hàng 2x và cột 3x , học sinh chọn thẻ 6x 2
+trong bốn phương án. Ba thẻ còn lại là 6x , −6x 2 và 5x 2 . Ở ô thứ hai, học sinh tính
+2 x ·( −3) =−6 x . Cộng hai tích, các em được 6 x 2 − 6 x . Sang lượt nhân hai nhị thức ở
+
+Hình    2.2a,   học     sinh   điền    đủ    bốn     tích   vào    lưới    và    thu   gọn
+( x + 5)( x − 3) = x2 − 3x + 5x −15 = x 2 + 2 x −15 . Trò chơi dùng chính kết quả này để đặt
+bài toán ngược ( x 2 + 2 x − 15) : ( x + 5) (xem Hình 2.7b). Biết một cạnh là đa thức
+
+chia x + 5 và diện tích là đa thức bị chia x2 + 2 x − 15 , học sinh tìm cạnh còn lại.
+Sáu thẻ từ trái sang phải là x 2 , −3 , −3x , −2 , x và − x . Học sinh kéo thẻ x và −3
+vào ô Thương để được x − 3 , sau đó nhấn “Kiểm tra bằng nhân ngược”. Tích
+( x + 5)( x − 3) trùng với đa thức bị chia nên phép chia có số dư bằng 0.
+       Sang pha Phát biểu, học sinh đối chiếu hai tích và thương ở mục “Những gì
+em đã tìm thấy” (xem Hình 2.2b). Các em ghép những mảnh từ để nêu quy tắc nhân
+hai đa thức và điều kiện dừng phép chia. Phép chia dừng khi phần dư bằng 0 hoặc
+khi bậc của đa thức dư nhỏ hơn bậc của đa thức chia. Ở pha Hợp thức hóa, Thủ
+Lĩnh Lò Luyện Giả Kim đưa ra khẳng định sai: “Nhân ( x + 2)( x + 3) chỉ cần lấy đầu
+
+nhân đầu, cuối nhân cuối là được x 2 + 6 .” Học sinh chọn phương án phản biện phù
+hợp (xem Hình 2.2c) và chỉ rõ hai tích chéo bị bỏ sót là 3x và 2x nên kết quả đúng
+phải là x 2 + 5 x + 6 , sau đó thực hiện thêm một bài nhân hoặc chia đa thức mới (có
+chứa bậc khuyết hoặc phép chia có dư) để kiểm chứng. Ở pha Thể chế hóa, toàn bộ
+quy tắc nhân, chia cùng đẳng thức A = B  Q + R , ví dụ minh họa và mục “Cẩn
+thận” nhắc lại lỗi sót tích chéo và dừng chia quá sớm được chốt gọn trong Trang 5
+của Sổ tay Ma pháp (xem Hình 2.2d), trước khi học sinh trả lời hai câu kiểm tra độc
+lập cuối màn. Khi hoàn thành cả năm màn chơi, học sinh được vinh danh vì đã khôi
+phục thành công Đồng hồ Toán học.
+                                         47
+
+
+
+
+ Hình 2.7. Hướng dẫn thao tác phép nhân (a) và phép chia đa thức (b) ở pha Hành động
+                                     của Màn 5
+
+2.2.6. Các chế độ tổ chức lớp học và bảng tổng hợp năm màn chơi
+
+      Bên cạnh chế độ chơi cá nhân theo cốt truyện năm màn dùng cho hoạt động
+khám phá kiến thức mới và tự luyện tập, trò chơi Đại Chiến Đại Số còn tích hợp
+thêm hai chế độ tổ chức tập thể ngay tại lớp học để phù hợp với nhiều điều kiện cơ
+sở vật chất khác nhau. Thứ nhất là chế độ Đấu trường hai người (Đấu trường 2P),
+cho phép hai học sinh ngồi chung một máy tính hoặc cùng thao tác trên bảng tương
+tác thi đua giải nhanh các bài toán thu gọn đa thức, tìm nghiệm rồi thực hiện các
+phép cộng, trừ, nhân, chia đa thức, tạo không khí thi đua lành mạnh trong giờ luyện
+tập. Thứ hai là chế độ Đột kích cả lớp, được thiết kế để giáo viên trình chiếu trực
+tiếp trên màn hình lớn hoặc ti vi lớp học; cả lớp chia đội hoặc luân phiên cử đại diện
+trả lời các câu hỏi đại số để cùng phá lá chắn chung của thủ lĩnh, giúp huy động
+toàn bộ học sinh tham gia kể cả khi phòng học chỉ có một máy tính trình chiếu. Cấu
+trúc tổng thể năm màn chơi cùng cách thức vận hành bốn pha được tổng hợp trong
+Bảng 2.3.
+                                         48
+
+
+Bảng 2.3. Tổng hợp cấu trúc năm màn chơi và tiến trình bốn pha trong trò chơi Đại
+                                   Chiến Đại Số
+
+ Màn chơi         Kiến thức                                     Nội dung phản biện
+                                  Thao tác pha Hành động
+và nhân vật trọng tâm lớp 7                                     ở pha Hợp thức hóa
+  Màn 1:                          Tính giá trị khi x đổi liên   Bác bỏ lỗi tính sai lũy
+               Biểu thức đại số
+ Golem Đá                         tục trên lõi Golem rồi        thừa số âm
+               và tính giá trị
+  Cổ Ngữ                          ghép biểu thức tổng quát      ( −3) 2  −9
+                                                                Bác bỏ lỗi đọc bậc
+  Màn 2:       Đơn thức, đa       Kéo − thả 6 thẻ đơn thức
+                                                                của đa thức khi chưa
+ Pháp Sư       thức một biến,     phân màu theo bậc để tự
+                                                                thu gọn hết hạng tử
+ Hỗn Loạn      thu gọn và bậc     gộp hạng tử đồng dạng
+                                                                bậc cao
+                                  Chọn từng viên ngọc số
+Màn 3: Đại                                                      Bác bỏ lỗi nhầm
+               Nghiệm của đa      thế vào P( x) để quan sát
+Ma Vương                                                        nghiệm của đa thức
+               thức một biến      trực tiếp P(a)  0 và
+   Zero                                                         với giá trị P(0)
+                                  P( a) = 0
+               Cộng, trừ đa       Phá ngoặc giữ dấu hoặc        Bác bỏ lỗi chỉ đổi dấu
+Màn 4: Kỵ
+               thức một biến và đảo dấu toàn bộ thẻ sau         hạng tử đầu mà quên
+ Sĩ Gương
+               quy tắc dấu        dấu trừ rồi gộp thẻ cùng      đổi dấu các hạng tử
+Đảo Chiều
+               ngoặc              bậc                           sau trong ngoặc
+Màn 5: Thủ                        Điền từng ô bảng diện
+                                                                Bác bỏ lỗi bỏ sót hai
+  Lĩnh Lò      Nhân, chia đa      tích (nhân); ghép thẻ
+                                                                tích chéo khi nhân hai
+Luyện Giả      thức một biến      thương và kiểm tra bằng
+                                                                đa thức ( x + 2)( x + 3)
+   Kim                            nhân ngược (chia)
+
+2.3. Hệ thống ghi nhận dữ liệu học tập và cơ chế nhận diện, khắc phục sáu
+nhóm sai lầm
+
+      Trong dạy học môn Toán ở trường phổ thông, việc chỉ nhìn vào điểm số cuối
+cùng của một bài kiểm tra viết thường chưa đủ để giáo viên nhận ra học sinh đã
+hiểu bản chất kiến thức hay chỉ làm đúng nhờ đoán mò, cũng như khó xác định
+                                         49
+
+
+chính xác học sinh đang vướng mắc ở khâu biến đổi nào. Xuất phát từ yêu cầu đó,
+trò chơi học tập Đại Chiến Đại Số − Học Viện Phép Thuật được tích hợp sẵn hệ
+thống ghi nhận dữ liệu quá trình học tập vận hành âm thầm ngay trong lúc học sinh
+tham gia từng màn chơi. Toàn bộ quá trình ghi nhận diễn ra hoàn toàn tự động,
+không làm gián đoạn trải nghiệm của người học và không hiển thị các thông số gây
+áp lực tâm lý lên màn hình sân đấu. Để bảo đảm tính riêng tư và thuận tiện triển
+khai ngoại tuyến trên máy tính lớp học, người học chỉ nhập mã học sinh ẩn danh
+(chẳng hạn 7A1-HS05) cùng tên lớp; dữ liệu được lưu trữ cục bộ ngay trên thiết bị
+mà không yêu cầu tài khoản trực tuyến. Sau buổi học, giáo viên truy cập vào khu
+vực Góc Giáo viên có bảo vệ bằng mã PIN (2026) để xem bảng tổng hợp kết quả
+toàn lớp và xuất tệp dữ liệu dạng bảng (định dạng CSV, có mã hóa hiển thị đầy đủ
+tiếng Việt) phục vụ trực tiếp cho việc theo dõi học sinh và xử lý thống kê ở phần
+thực nghiệm sư phạm.
+
+2.3.1. Cấu trúc hệ thống ghi nhận dữ liệu quá trình học tập
+
+      Thay vì chỉ lưu kết quả thắng hoặc thua của mỗi màn chơi, hệ thống ghi nhận
+đồng bộ mười bốn chỉ số cho mỗi lượt hoàn thành, chia thành bốn nhóm thông tin
+chính gồm nhóm định danh phiên chơi, nhóm chỉ số về thời gian tự khám phá,
+nhóm chỉ số về thao tác và sai lầm đại số, và nhóm chỉ số kiểm tra độc lập kèm tự
+đánh giá của học sinh. Bên trong tệp dữ liệu xuất ra, các chỉ số này được ký hiệu
+ngắn gọn không dấu để thuận tiện khi xử lý trên phần mềm thống kê; tên tiếng Việt
+tương ứng, cách thức ghi nhận và ý nghĩa sư phạm của từng chỉ số được trình bày
+trong Bảng 2.4.
+
+          Bảng 2.4. Cấu trúc mười bốn chỉ số ghi nhận quá trình học tập
+                       trong trò chơi học tập Đại Chiến Đại Số
+
+       Tên chỉ số dữ                                       Ý nghĩa sư phạm và
+STT                      Cách thức ghi nhận tự động
+            liệu                                                 nghiên cứu
+                        Mã học sinh ẩn danh do người Theo dõi tiến bộ của từng
+ 1    Mã học sinh
+                        học nhập ở màn hình mở đầu      cá nhân qua năm màn chơi
+                                          50
+
+
+      Tên chỉ số dữ                                         Ý nghĩa sư phạm và
+STT                    Cách thức ghi nhận tự động
+              liệu                                               nghiên cứu
+                                                         mà vẫn bảo mật thông tin
+                                                         Phân nhóm dữ liệu theo
+                       Tên lớp học của người học (ví
+ 2    Tên lớp                                            lớp thực nghiệm khi tổng
+                       dụ: 7A1)
+                                                         hợp kết quả
+                                                         Đối chiếu mức độ tiếp thu
+      Thứ tự màn
+ 3                     Số thứ tự màn chơi từ 1 đến 5     theo từng đơn vị kiến thức
+      chơi
+                                                         của chủ đề
+                                                         Xác định đúng buổi học
+      Thời điểm
+ 4                     Ngày và giờ kết thúc lượt chơi trên lớp và sắp xếp trình tự
+      hoàn thành
+                                                         các lần chơi lại
+                                                         Phản ánh mức độ chủ động
+      Thời gian tự     Số giây tính từ lúc bắt đầu đến
+ 5                                                       và thời gian cần thiết để
+      khám phá         khi hoàn tất pha Hành động
+                                                         học sinh tự tìm ra quy luật
+      Tổng thời gian                                     Giúp giáo viên ước lượng
+                       Tổng số giây hoàn thành trọn
+ 6    hoàn thành                                         quỹ thời gian phù hợp khi
+                       vẹn cả bốn pha của màn chơi
+      màn chơi                                           tổ chức hoạt động trên lớp
+      Tổng số lần      Tổng số lần học sinh thao tác     Cho biết mức độ gặp khó
+ 7    thao tác chưa    hoặc chọn phương án chưa          khăn chung của học sinh
+      đúng             đúng trong màn chơi               trước nội dung đại số mới
+                                                         Xác định chính xác dạng
+      Tần suất các     Số lần mắc cụ thể của từng
+                                                         sai lầm cốt lõi mà từng học
+ 8    nhóm sai lầm     nhóm trong sáu nhóm sai lầm
+                                                         sinh hoặc cả lớp đang
+      đại số           đại số đặc trưng
+                                                         vướng phải
+                                                         Phân biệt học sinh tự giải
+      Số lần sử dụng   Tổng số lần học sinh nhấn nút
+ 9                                                       quyết vấn đề với học sinh
+      gợi ý            Gợi ý trong suốt màn chơi
+                                                         cần nhiều hỗ trợ từng bước
+10    Kết quả phát     Ghi nhận học sinh có hoàn         Đánh giá khả năng chuyển
+                                         51
+
+
+       Tên chỉ số dữ                                       Ý nghĩa sư phạm và
+STT                     Cách thức ghi nhận tự động
+            liệu                                                nghiên cứu
+      biểu quy tắc     thành đúng pha Phát biểu         hóa trải nghiệm thao tác
+      lần đầu          ngay lần đầu hay không           thành quy tắc toán học
+                                                        bằng lời
+                                                        Đo lường khả năng vận
+      Điểm kiểm tra    Điểm số hai câu hỏi độc lập
+                                                        dụng kiến thức mới sang
+ 11   độc lập cuối     cuối màn (thang 0 đến 2 điểm,
+                                                        bài tập thuần túy sau khi
+      màn              không có gợi ý)
+                                                        chơi
+      Thời gian làm    Số giây học sinh hoàn thành      Hỗ trợ đánh giá mức độ
+ 12   bài kiểm tra     hai câu hỏi kiểm tra độc lập     thành thạo và sự tự tin khi
+      cuối màn         cuối màn                         vận dụng quy tắc vừa học
+      Mức độ tự        Mức độ học sinh tự nhận xét      Đối chiếu cảm nhận chủ
+ 13   đánh giá hiểu    về sự hiểu bài ngay sau màn      quan của học sinh với kết
+      bài              chơi (thang 1 đến 5)             quả kiểm tra thực tế
+                       Mức độ học sinh tự đánh giá      Đánh giá tác động của trò
+      Mức độ hứng      sự hào hứng, thích thú sau khi   chơi học tập đến thái độ,
+ 14
+      thú học tập      hoàn thành màn chơi (thang 1     động lực và hứng thú học
+                       đến 5)                           môn Toán
+
+      Điểm có giá trị thực tiễn cao trong cấu trúc dữ liệu tại Bảng 2.4 là việc tách
+bạch rõ giữa quá trình tự khám phá có hỗ trợ trực quan (thời gian tự khám phá, tổng
+số lần thao tác chưa đúng, số lần sử dụng gợi ý) với kết quả vận dụng độc lập ở hai
+câu hỏi cuối màn. Trong thực tế dạy học, không ít trường hợp học sinh vượt qua
+màn chơi nhanh nhờ liên tục nhấn gợi ý hoặc thử sai nhiều lần mà chưa thực sự nắm
+vững bản chất quy tắc. Bên cạnh đó, những lượt chọn chưa phù hợp nhưng không
+rơi vào sáu nhóm sai lầm đại số đặc trưng vẫn được cộng vào tổng số lần thao tác
+chưa đúng mà không bị gán nhầm nhóm, bảo đảm độ chính xác cho số liệu phân
+tích. Khi đặt các chỉ số này cạnh nhau, giáo viên dễ dàng nhận ra những học sinh
+cần được củng cố thêm ở pha Thể chế hóa hoặc trong giờ luyện tập kế tiếp, đồng
+                                         52
+
+
+thời có bộ số liệu khách quan để đánh giá hiệu quả sư phạm của trò chơi học tập ở
+Chương 3.
+
+2.3.2. Cơ chế nhận diện và phản hồi khắc phục sáu nhóm sai lầm phổ biến của
+      học sinh lớp 7
+
+      Trong quá trình giảng dạy chủ đề Biểu thức đại số và đa thức một biến cho
+học sinh lớp 7, phần lớn lỗi sai không xuất phát từ việc tính toán số học nhầm lẫn
+ngẫu nhiên mà bắt nguồn từ những hiểu nhầm có tính quy luật về khái niệm biến,
+bậc của đa thức, dấu ngoặc và nghiệm. Nếu trò chơi học tập chỉ dừng lại ở việc báo
+chưa đúng và yêu cầu thử lại, học sinh rất dễ rơi vào trạng thái bấm chọn lại theo
+cảm tính mà không hiểu mình sai ở bước nào. Do đó, trò chơi được xây dựng cơ chế
+kiểm tra trực tiếp nguyên nhân toán học đằng sau mỗi thao tác sai, phân loại tự
+động vào sáu nhóm sai lầm đặc trưng và lập tức đưa ra phản hồi hướng dẫn cụ thể
+bằng hình ảnh kết hợp lời giải thích ngắn gọn. Cách thức nhận diện và định hướng
+khắc phục cho từng nhóm sai lầm được tổng hợp trong Bảng 2.5.
+
+       Bảng 2.5. Cơ chế nhận diện và phản hồi khắc phục sáu nhóm sai lầm
+                           đại số trong trò chơi học tập
+
+                                               Màn
+      Tên nhóm      Biểu hiện sai lầm phổ                  Cơ chế phản hồi và định
+STT                                             chơi
+        sai lầm             biến                                  hướng khắc phục
+                                              phát hiện
+                                                           Thẻ bị đẩy bật trở lại vị trí
+                   Gộp hai hạng tử khác
+      Gộp các                                              cũ, làm nổi bật màu sắc
+                   phần biến hoặc khác
+      hạng tử                                  Màn 2       khác nhau theo bậc của
+ 1                 bậc
+      không                                    Màn 4       biến và nhắc chỉ được gộp
+                   (ví dụ gộp 5x 2 với
+      đồng dạng                                            các hạng tử có cùng phần
+                   −3x )
+                                                           biến
+      Cộng dồn     Cộng thêm số mũ thay                    Giữ nguyên thẻ phần biến
+                                               Màn 2
+ 2    số mũ khi    vì giữ nguyên phần                      x 2 , tách riêng phép cộng
+                                               Màn 4
+      cộng, trừ    biến                                    hai hệ số và nhắc quy tắc
+                                            53
+
+
+                                                   Màn
+      Tên nhóm     Biểu hiện sai lầm phổ                      Cơ chế phản hồi và định
+STT                                                 chơi
+       sai lầm                 biến                                  hướng khắc phục
+                                                  phát hiện
+      hạng tử      (ví dụ viết                                giữ nguyên phần biến khi
+      đồng dạng    x2 + x2 = 2 x4 )                           thu gọn
+                                                              Dẫn dắt học sinh thu gọn
+      Xác định                                                trước qua bước phản biện
+                   Chọn ngay số mũ lớn
+      bậc của đa                                              lập luận của Thủ lĩnh
+                   nhất nhìn thấy mà bỏ
+ 3    thức khi                                     Màn 2      (chẳng hạn
+                   qua các hạng tử triệt
+      chưa thu                                                3x2 + 2 x2 − 5x2 = 0 ), giúp
+                   tiêu nhau
+      gọn                                                     thấy rõ bậc thực sự của đa
+                                                              thức
+                                                              Khóa thao tác gộp cho tới
+      Quên đổi
+                   Chỉ đổi dấu hạng tử                        khi học sinh đổi dấu đủ
+      dấu khi bỏ
+                   đầu tiên, giữ nguyên                       từng thẻ trong ngoặc; tô
+ 4    dấu ngoặc                                    Màn 4
+                   dấu các hạng tử phía                       sáng các thẻ chưa đổi dấu
+      có dấu trừ
+                   sau trong ngoặc                            để học sinh tự nhận ra quy
+      đứng trước
+                                                              tắc đổi dấu đồng loạt
+                                                              Lưới diện tích hiển thị bốn
+      Bỏ sót các   Nhân từng cặp hạng tử
+                                                              ô rõ rệt bắt buộc điền đủ
+      tích chéo    tương ứng
+ 5                                                 Màn 5      từng tích riêng lẻ; ở pha
+      khi nhân     (ví dụ viết
+                                                              Hợp thức hóa yêu cầu chỉ
+      đa thức      ( x + 2)( x + 3) = x 2 + 6 )
+                                                              rõ hai tích chéo bị bỏ sót
+                                                              Hiển thị ngay phép thế số
+      Nhầm lẫn
+                   Nhầm nghiệm với giá                        cụ thể cho thấy kết quả
+      khái niệm
+                   trị của đa thức tại                        khác 0 nên phong ấn
+ 6    nghiệm                                       Màn 3
+                   x = 0 hoặc chọn số                         không vỡ; củng cố điều
+      của đa
+                   làm cho P( x)  0                          kiện nghiệm là giá trị của
+      thức
+                                                              biến làm P( x) = 0
+                                         54
+
+
+       Với cơ chế nhận diện và phản hồi có định hướng như trình bày tại Bảng 2.5,
+mỗi lần thao tác chưa chính xác của học sinh trong trò chơi học tập trở thành một cơ
+hội tự điều chỉnh nhận thức ngay tại chỗ thay vì bị bỏ qua như khi làm bài tập giấy.
+Hơn nữa, nhờ dữ liệu thống kê tần suất của sáu nhóm sai lầm được xuất ra từ Góc
+Giáo viên sau tiết học, giáo viên có thể nhận biết ngay cả lớp đang gặp khó khăn tập
+trung ở nội dung nào, chẳng hạn tỷ lệ mắc lỗi quên đổi dấu khi bỏ dấu ngoặc có dấu
+trừ đứng trước hay bỏ sót các tích chéo khi nhân đa thức còn cao, từ đó chủ động
+nhấn mạnh lại quy tắc trong phần tổng kết trên bảng và lựa chọn bài tập luyện tập
+bổ sung sát với nhu cầu thực tế của lớp học.
+
+2.4. Kế hoạch bài dạy minh họa tổ chức dạy học có sử dụng trò chơi học tập
+
+       Một trò chơi học tập dù được thiết kế công phu về nội dung toán học và giao
+diện trực quan cũng chỉ phát huy hết hiệu quả khi được đặt đúng vị trí trong tiến
+trình dạy học trên lớp. Thay vì sử dụng trò chơi như một hoạt động giải trí tách rời
+ở cuối tiết học, giáo viên cần tích hợp trò chơi vào khâu hình thành kiến thức mới
+và luyện tập có định hướng, đồng thời giữ vai trò chủ đạo trong việc tổ chức chuyển
+pha, yêu cầu học sinh diễn đạt quy tắc bằng lời, đặt câu hỏi phản biện và chốt lại
+kiến thức chuẩn xác trên bảng. Xuất phát từ yêu cầu cần đạt của Chương trình giáo
+dục phổ thông môn Toán (Bộ Giáo dục và Đào tạo, 2018, tr. 42–43) và khung xây
+dựng kế hoạch bài dạy theo Công văn số 5512/BGDĐT-GDTrH (Bộ Giáo dục và
+Đào tạo, 2020), mục này trình bày phương án tích hợp tổng thể cho toàn bộ chủ đề
+cùng một kế hoạch bài dạy minh họa chi tiết.
+
+2.4.1. Phương án tích hợp trò chơi học tập vào tiến trình dạy học
+
+       Trong sách giáo khoa Toán 7, tập hai thuộc bộ sách Kết nối tri thức với cuộc
+sống (Hà Huy Khoái và cộng sự, 2022), Chương VII (Biểu thức đại số và đa thức
+một biến) sắp xếp các đơn vị kiến thức chính từ Bài 24 đến Bài 28 gồm mười ba tiết
+học (chưa tính các tiết ôn tập cuối chương). Để bám sát trình tự bài học trên lớp mà
+vẫn phát huy trọn vẹn cấu trúc năm màn chơi của Đại Chiến Đại Số − Học Viện
+Phép Thuật, giáo viên phân bổ từng màn chơi và chế độ tương tác tương ứng như
+trình bày tại Bảng 2.6.
+                                          55
+
+
+      Bảng 2.6. Phương án tích hợp trò chơi học tập theo tiến trình Chương VII
+           sách giáo khoa Toán 7, tập hai (Kết nối tri thức với cuộc sống)
+
+                       Nội dung
+        Bài học                        Màn chơi và cách tích      Sai lầm trọng tâm
+STT                   chính theo
+        (số tiết)                              hợp dự kiến               cần lưu ý
+                    sách giáo khoa
+                                       Màn 1 (15 đến 20 phút):    Thay số âm vào
+       Bài 24.
+                    Biểu thức đại số học sinh thao tác cá         biến sai thứ tự
+       Biểu thức
+ 1                  Giá trị của biểu   nhân hoặc nhóm đôi;        phép tính, thiếu
+       đại số
+                    thức đại số        tổng kết nhanh bằng chế    dấu ngoặc ở lũy
+       (1 tiết)
+                                       độ Đột kích cả lớp         thừa
+                                       Màn 2 gắn với Tiết 1 và    Gộp các hạng tử
+                    Đơn thức, đa
+                                       Tiết 2, dành 20 phút ở     không đồng dạng;
+                    thức một biến;
+       Bài 25.                         Tiết 2 để thu gọn và xác   cộng dồn số mũ;
+                    thu gọn, sắp
+       Đa thức                         định bậc. Học sinh hoàn    xác định bậc khi
+ 2                  xếp; bậc và các
+       một biến                        thành Màn 3 ở Tiết 3       chưa thu gọn;
+                    hệ số; nghiệm
+       (3 tiết)                        (15 đến 20 phút) khi học nhầm lẫn khái
+                    của đa thức một
+                                       về nghiệm của đa thức      niệm nghiệm của
+                    biến
+                                       một biến                   đa thức
+       Bài 26.
+                    Tiết 1: Cộng hai Tiết 1 minh họa lượt
+       Phép cộng                                                  Quên đổi dấu khi
+                    đa thức một        cộng của Màn 4 trên
+       và phép                                                    bỏ dấu ngoặc có
+                    biến               màn chiếu; Tiết 2 cho
+ 3     trừ đa                                                     dấu trừ đứng trước;
+                    Tiết 2: Trừ hai    học sinh chơi trọn vẹn
+       thức một                                                   gộp các hạng tử
+                    đa thức một        bốn pha của Màn 4 (20
+       biến                                                       không đồng dạng
+                    biến               đến 22 phút)
+       (2 tiết)
+                    Củng cố và vận     Sử dụng chế độ Đấu         Các sai lầm còn
+       Luyện tập
+                    dụng tổng hợp      trường 2P và Đột kích      lặp lại nhiều theo
+ 4     chung
+                    kiến thức của      cả lớp (15 phút cuối tiết) thống kê từ Góc
+       (2 tiết)
+                    Bài 24, Bài 25     để ôn tập nhanh kiến       Giáo viên ở ba bài
+                                          56
+
+
+                           Nội dung
+        Bài học                         Màn chơi và cách tích     Sai lầm trọng tâm
+STT                     chính theo
+        (số tiết)                              hợp dự kiến            cần lưu ý
+                      sách giáo khoa
+                      và Bài 26        thức đã học                trước
+      Bài 27.                          Màn 5 − phần phép          Bỏ sót các tích
+                      Nhân đơn thức
+      Phép nhân                        nhân ở Tiết 2 (20 phút):   chéo khi nhân đa
+                      với đa thức
+ 5    đa thức                          khai thác lưới diện tích   thức; cộng nhầm
+                      Nhân đa thức
+      một biến                         và bước phản biện bỏ       số mũ khi nhân
+                      với đa thức
+      (2 tiết)                         sót tích chéo              đơn thức
+                                       Màn 5 − phần phép chia
+      Bài 28.                                                     Nhầm bước kiểm
+                      Làm quen phép    ở Tiết 2 và Tiết 3 (20
+      Phép chia                                                   tra phép chia bằng
+                      chia đa thức;    phút): khai thác mô hình
+ 6    đa thức                                                     phép nhân ngược;
+                      chia hết; chia có diện tích ngược và bước
+      một biến                                                    quên kiểm tra bậc
+                      dư               kiểm tra bằng nhân
+      (3 tiết)                                                    của đa thức dư
+                                       ngược
+
+ Nguồn: Tác giả tổng hợp từ Hà Huy Khoái và cộng sự (2022) và Bộ Giáo dục và Đào tạo
+                                                                               (2018).
+
+      Năm màn chơi được sắp xếp theo đúng trình tự các bài học trong Chương
+VII của sách Toán 7, tập hai (Kết nối tri thức với cuộc sống). Học sinh hoàn thành
+trọn vẹn Màn 3 về nghiệm của đa thức một biến ở Tiết 3 của Bài 25, sau đó chuyển
+sang Màn 4 về phép cộng và phép trừ (Bài 26) rồi đến Màn 5 về phép nhân và phép
+chia (Bài 27–28). Ở Tiết 1 của Bài 26, giáo viên chỉ minh họa lượt cộng hai đa thức.
+Giáo viên dành trọn lượt chơi Màn 4 cho Tiết 2 để học sinh trải qua đủ bốn pha
+trong cùng một tiết học. Tùy điều kiện thiết bị, giáo viên có thể tổ chức cho học
+sinh chơi cá nhân, làm việc theo nhóm đôi hoặc trình chiếu chung kết hợp với chế
+độ Đột kích cả lớp.
+                                       57
+
+
+2.4.2. Kế hoạch bài dạy minh họa: Phép cộng và phép trừ đa thức một biến
+
+2.4.3. Một số lưu ý sư phạm khi tổ chức dạy học có sử dụng trò chơi học tập
+
+2.5. Kết luận Chương 2
+                                      58
+
+
+                CHƯƠNG 3. THỰC NGHIỆM SƯ PHẠM
+
+3.1. Mục đích, nội dung và kế hoạch thực nghiệm sư phạm
+
+      [Nhập nội dung mục này…]
+
+3.2. Công cụ đo lường và tiêu chí đánh giá kết quả thực nghiệm
+
+      [Nhập nội dung mục này…]
+
+3.3. Phân tích kết quả thực nghiệm (định lượng từ dữ liệu quá trình học tập –
+kiểm tra và định tính)
+
+      [Nhập nội dung mục này…]
+
+3.4. Đánh giá tính khả thi, hiệu quả và bài học kinh nghiệm
+
+      [Nhập nội dung mục này…]
+
+3.5. Kết luận Chương 3
+
+      [Nhập nội dung mục này…]
+                                      59
+
+
+                     KẾT LUẬN VÀ KHUYẾN NGHỊ
+
+      [Tóm tắt ngắn gọn các kết quả mới đạt được của luận văn (không có lời bàn
+và bình luận thêm), đồng thời đề xuất hướng nghiên cứu tiếp theo hoặc các khuyến
+nghị ứng dụng.]
+                                        60
+
+
+            DANH MỤC CÁC CÔNG TRÌNH CỦA TÁC GIẢ
+
+      [Liệt kê các bài báo, công trình đã công bố liên quan đến luận văn theo trình
+tự thời gian công bố (xóa trang này nếu chưa có).]
+                                       61
+
+
+                          TÀI LIỆU THAM KHẢO
+
+Agarwal, S., Shah, Y., Shekhar, A. R., Bordoloi, P., & Gupta, V. (2026).
+      GamED.AI: A hierarchical multi-agent framework for automated educational
+      game generation (arXiv:2604.23947v2). arXiv.
+
+Alfieri, L., Brooks, P. J., Aldrich, N. J., & Tenenbaum, H. R. (2011). Does
+      discovery-based instruction enhance learning? Journal of Educational
+      Psychology, 103(1), 1–18.
+
+Alonso-Fernández, C. (2026). Mathlien Land: A serious game to practice 7th and
+      8th grade mathematics. International Journal of Serious Games, 13(1), 245–
+      259.
+
+Bộ Giáo dục và Đào tạo. (2018). Chương trình giáo dục phổ thông môn Toán
+      (Thông tư số 32/2018/TT-BGDĐT).
+
+Bộ Giáo dục và Đào tạo. (2020). Công văn số 5512/BGDĐT-GDTrH ngày 18 tháng
+      12 năm 2020 về việc xây dựng và tổ chức thực hiện kế hoạch giáo dục của
+      nhà trường. Hà Nội: Bộ Giáo dục và Đào tạo.
+
+Bruner, J. S. (1961). The act of discovery. Harvard Educational Review, 31(1), 21–
+      32.
+
+Chao, Z., & Han, T. (2026). Applications, multidimensional challenges, and
+      innovative pedagogical practices of generative AI in mathematics education:
+      A systematic review 2022–2026. Frontiers in Education, 11, 1931535.
+
+Decker-Woodrow, L. E., Mason, C. A., Lee, J.-E., Chan, J. Y.-C., Sales, A., Liu,
+      A., & Tu, S. (2023). The impacts of three educational technologies on
+      algebraic understanding in the context of COVID-19. AERA Open, 9,
+      23328584231165919.
+                                          62
+
+
+Gui, Y., Cai, Z., Yang, Y., Kong, L., Fan, X., & Tai, R. H. (2023). Effectiveness of
+      digital educational game and game design in STEM learning: A meta-
+      analytic review. International Journal of STEM Education, 10, Article 36.
+
+Güler Selek, H. K., Tabur, B., & Birişçi, S. (2024). Can mobile games be an option
+      for teaching algebra? International Journal of Serious Games, 11(4), 79–
+      100.
+
+Hà Huy Khoái (Tổng Chủ biên), Nguyễn Huy Đoan (Chủ biên), Cung Thế Anh,
+      Nguyễn Cao Cường, Trần Mạnh Cường, Doãn Minh Cường, Trần Phương
+      Dung, Sĩ Đức Quang, Lưu Bá Thắng và Đặng Hùng Thắng. (2022). Toán 7,
+      tập hai (Kết nối tri thức với cuộc sống). Hà Nội: Nhà xuất bản Giáo dục Việt
+      Nam.
+
+Hui, H. B., & Mahmud, M. S. (2023). Influence of game-based learning in
+      mathematics education on the students’ cognitive and affective domain: A
+      systematic review. Frontiers in Psychology, 14, 1105806.
+
+Kaşarcı, İ., & Yurt, E. (2026). Effectiveness of AI-supported game-based learning:
+      A systematic review of outcomes, challenges, and future directions.
+      Behavioral Sciences, 16(7), 1050.
+
+Kiili, K. (2005). Digital game-based learning: Towards an experiential gaming
+      model. The Internet and Higher Education, 8(1), 13–24.
+
+Marange, T., & Adendorff, S. A. (2021). The contribution of online mathematics
+      games to algebra understanding in Grade 8. Pythagoras, 42(1), a586.
+
+Miao, F., & Holmes, W. (2023). Guidance for generative AI in education and
+      research. UNESCO.
+
+Nguyễn Ái Quốc và Nguyễn Thị Hồng Hương. (2025). Vận dụng dạy học khám phá
+      có hướng dẫn vào dạy học “Định lí Pythagore” (Toán 8). Tạp chí Giáo dục,
+      25(23), 18–23.
+                                        63
+
+
+Nguyễn Chiến Thắng, Lê Thị Ngọc Anh và Phạm Lê Huyền Trang. (2026). Thiết kế
+      tình huống dạy học Toán dựa trên bối cảnh với sự hỗ trợ của trí tuệ nhân tạo
+      tạo sinh: Minh họa qua nội dung hệ phương trình bậc nhất hai ẩn ở lớp 9.
+      Tạp chí Khoa học Giáo dục Việt Nam, 22(08), 61–70.
+
+Nguyễn Ngọc Giang, Phạm Huyền Trang, Nguyễn Thị Nga, Nguyễn Viết Dương và
+      Nguyễn Tuấn Anh. (2024). Sử dụng ChatGPT hỗ trợ dạy học giải các bài
+      toán xác suất ở trung học cơ sở. Tạp chí Giáo dục, 24(số đặc biệt 1), 38–42.
+
+Nguyễn Thị Hương Lan, Ma Thị Mai, Ma Thuyên Thư và Hoàng Văn Dân. (2026).
+      Thiết kế trò chơi học tập ứng dụng công nghệ số trong dạy học Toán 6 nhằm
+      phát triển năng lực giao tiếp toán học cho học sinh. Tạp chí Giáo dục, 26(số
+      đặc biệt 3), 79–84.
+
+Nguyễn Thị Thanh Tuyên. (2026). Thiết kế game AI hỗ trợ dạy học nội dung “Một
+      số yếu tố xác suất” (Toán 5). Tạp chí Giáo dục, 26(số đặc biệt 1), 109–113.
+
+Nguyễn Thụy Phương Trâm và Hoàng Gia Bảo. (2026). Thiết kế và sử dụng trò
+      chơi học tập trong dạy học chủ đề “Các hằng đẳng thức đáng nhớ” (Toán 8).
+      Tạp chí Giáo dục, 26(số đặc biệt 2), 224–229.
+
+OECD. (2026). OECD Digital Education Outlook 2026: Exploring effective uses of
+      generative AI in education. OECD Publishing.
+
+Pellas, N. (2026). From prompt to play: Examining computational thinking through
+      vibe coding in game making for pre-service teacher education. Multimodal
+      Technologies and Interaction, 10(5), 57.
+
+Phạm Huyền Trang. (2026). Thiết kế và xây dựng trò chơi kĩ thuật số trong dạy học
+      “Một số yếu tố thống kê cho học sinh tiểu học với sự hỗ trợ của AI”. Tạp chí
+      Khoa học Giáo dục Việt Nam, 22(03), 78–87.
+
+Plass, J. L., Homer, B. D., & Kinzer, C. K. (2015). Foundations of game-based
+      learning. Educational Psychologist, 50(4), 258–283.
+                                         64
+
+
+Sager, M. T., Sherard, M. K., Milton, S., Walkington, C., & Petrosino, A. J. (2023).
+      Rising in the ranks!: Learning math or playing games? Frontiers in
+      Education, 8, 1302693.
+
+Song, Y., Choi, S., Kim, J., Kim, Y., Weisberg, L., & Moon, J. (2026). A guiding
+      framework for K-12 teachers in creating AI-powered learning technologies
+      through vibe coding (arXiv:2607.05406). arXiv.
+
+Swacha, J., & Gracel, M. (2025). Supporting serious game development with
+      generative artificial intelligence: Mapping solutions to lifecycle stages.
+      Applied Sciences, 15(21), 11606.
+
+Trịnh Thị Phương Thảo, Lê Thị Diễm Quỳnh, Đào Minh Hoàng và Vũ Thành
+      Tuyết. (2022). Thiết kế và sử dụng trò chơi kĩ thuật số trong dạy học môn
+      Toán lớp 6 ở trường trung học cơ sở. Tạp chí Giáo dục, 22(7), 14–18.
+
+Vũ Như Thư Hương, Đặng Như Uyên Phương và Đậu Văn Huy Hoàng. (2025).
+      Phát triển và ứng dụng trò chơi toán học trong dạy học phép tính với số
+      nguyên. Tạp chí Khoa học Trường Đại học Sư phạm Thành phố Hồ Chí
+      Minh, 22(6), 1056–1068.
+
+Wang, H., Yang, H., & Mislevy, J. (2026). Evaluating a digital game-based
+      mathematics program: Achievement impacts and collaborative learning
+      processes. Computers, 15(11), 766.
+
+Zdravkovic Barber, A., Azim, Z., Giacoboni, L., Ying, Y., & Woodruff, E. (2026).
+      Digital math game-based learning environments, academic emotions, self-
+      regulated learning, and mathematics achievement among school-aged
+      learners: A scoping review. Future, 4(3), 27.
+                                       65
+
+
+                                   PHỤ LỤC 1
+
+ PHIẾU KHẢO SÁT THỰC TRẠNG DẠY HỌC CHỦ ĐỀ BIỂU THỨC ĐẠI
+ SỐ VÀ ĐA THỨC MỘT BIẾN LỚP 7 VÀ NHU CẦU ỨNG DỤNG TRÍ TUỆ
+           NHÂN TẠO HỖ TRỢ THIẾT KẾ TRÒ CHƠI HỌC TẬP
+
+Kính chào quý Thầy/Cô!
+
+Phiếu khảo sát này thuộc đề tài luận văn Thạc sĩ ngành Lý luận và phương pháp dạy
+học bộ môn Toán (Trường Đại học Sài Gòn), nhằm tìm hiểu thực trạng dạy học chủ
+đề Biểu thức đại số và đa thức một biến lớp 7 qua kinh nghiệm giảng dạy của
+Thầy/Cô, cũng như nhu cầu ứng dụng trí tuệ nhân tạo hỗ trợ thiết kế trò chơi học
+tập. Mọi thông tin Thầy/Cô cung cấp chỉ phục vụ mục đích nghiên cứu khoa học và
+được bảo mật hoàn toàn. Kính mong Thầy/Cô đánh dấu ☑ vào phương án phù hợp
+nhất.
+
+PHẦN A. THÔNG TIN CHUNG VÀ ĐIỀU KIỆN CƠ SỞ VẬT CHẤT
+
+Câu 1. Thâm niên giảng dạy môn Toán cấp trung học cơ sở của Thầy/Cô? (Chọn 1
+phương án)
+
+☐ Dưới 3 năm                                ☐ Từ 5 đến dưới 10 năm
+
+☐ Từ 3 đến dưới 5 năm                       ☐ Từ 10 năm trở lên
+
+Câu 2. Đơn vị của Thầy/Cô hiện đang giảng dạy theo bộ sách giáo khoa Toán 7 nào
+(Chương trình giáo dục phổ thông 2018)? (Chọn 1 phương án)
+
+☐ Chân trời sáng tạo                        ☐ Cánh diều
+
+☐ Kết nối tri thức với cuộc sống            ☐ Khác (ghi rõ): ................................
+
+Câu 3. Điều kiện thiết bị công nghệ sẵn có phục vụ dạy học Toán 7 tại đơn vị của
+Thầy/Cô hiện nay gồm những gì? (Có thể chọn nhiều phương án)
+
+☐ Tivi thông minh hoặc máy chiếu tại phòng học
+                                        66
+
+
+☐ Phòng máy tính có thể đăng ký dạy môn Toán
+
+☐ Mạng Wi-Fi ổn định trong phòng học
+
+☐ Học sinh được phép sử dụng thiết bị cá nhân khi giáo viên cho phép
+
+☐ Thiết bị còn hạn chế, đường truyền Internet thường không ổn định
+
+PHẦN B. THỰC TRẠNG DẠY HỌC CHỦ ĐỀ BIỂU THỨC ĐẠI SỐ VÀ ĐA
+THỨC MỘT BIẾN LỚP 7
+
+Câu 4. Qua kinh nghiệm giảng dạy Toán 7 những năm học qua, Thầy/Cô đánh giá
+mức độ khó khăn chung của học sinh khi chuyển từ tư duy số học sang tư duy đại
+số ở chủ đề này ở mức nào? (Chọn 1 phương án)
+
+☐ 1 – Rất dễ, đa số học sinh tiếp thu nhanh
+
+☐ 2 – Tương đối dễ
+
+☐ 3 – Trung bình
+
+☐ 4 – Khá khó với nhiều học sinh
+
+☐ 5 – Rất khó, là bước ngoặt lớn gây lúng túng cho học sinh
+
+Câu 5. Qua thực tế giảng dạy Toán 7 các năm qua, Thầy/Cô vui lòng đánh giá mức
+độ phổ biến của các nhóm sai lầm sau đây ở học sinh khi học chủ đề Biểu thức đại
+số và đa thức một biến?
+
+ (Quy ước: 1 = Hiếm gặp; 2 = Thỉnh thoảng; 3 = Thường gặp; 4 = Rất thường gặp)
+
+ STT                Nhóm sai lầm của học sinh lớp 7            1       2   3   4
+          Gộp nhầm các hạng tử không đồng dạng
+  5a                                                           ☐       ☐   ☐   ☐
+          (ví dụ 2 x + 3 = 5x )
+  5b      Cộng nhầm cả hệ số lẫn số mũ khi thu gọn             ☐       ☐   ☐   ☐
+                                         67
+
+
+ STT                 Nhóm sai lầm của học sinh lớp 7              1     2     3   4
+          (ví dụ 3x2 + 2 x2 = 5x4 )
+          Xác định sai bậc hoặc hệ số cao nhất do quên thu
+  5c                                                              ☐    ☐      ☐   ☐
+          gọn đa thức trước
+          Sai quy tắc dấu ngoặc khi thực hiện phép trừ hai đa
+  5d                                                              ☐    ☐      ☐   ☐
+          thức
+          Bỏ sót hạng tử tích chéo khi nhân phân phối hoặc
+  5e                                                              ☐    ☐      ☐   ☐
+          nhầm dấu khi chia đa thức
+          Nhầm lẫn khái niệm nghiệm của đa thức một biến
+   5f                                                             ☐    ☐      ☐   ☐
+          (nhầm với P(0) hoặc sót nghiệm)
+
+Câu 6. Phương tiện và phương pháp dạy học Thầy/Cô thường sử dụng nhất cho chủ
+đề Biểu thức đại số và đa thức một biến? (Có thể chọn nhiều phương án)
+
+☐ Thuyết trình, trình bày trực tiếp           ☐ Phần mềm trắc nghiệm trực tuyến
+trên bảng phấn                                (Kahoot, Quizizz, Blooket...)
+
+☐ Trình chiếu PowerPoint kết hợp              ☐ Phần mềm hỗ trợ dạy học Toán
+phiếu học tập giấy                            (GeoGebra, Desmos...)
+
+☐ Thẻ bài giấy hoặc mô hình diện              ☐ Trò chơi học tập tương tác tự thiết
+tích trực quan                                kế trên máy tính
+
+Câu 7. Trong tiến trình dạy học chủ đề này, giai đoạn nào học sinh thường khó tự
+khám phá và dễ thụ động nhất? (Chọn 1 phương án)
+
+☐ Khởi động – tạo tình huống có vấn đề
+
+☐ Hình thành kiến thức mới (tự rút ra định nghĩa, quy tắc)
+
+☐ Luyện tập – thực hành thu gọn, cộng, trừ, nhân, chia đa thức
+
+☐ Vận dụng kiến thức vào bài toán thực tiễn
+                                         68
+
+
+Câu 8. Theo Thầy/Cô, cách tổ chức dạy học hiện nay giúp học sinh tự khám phá và
+hiểu bản chất quy tắc đại số (thay vì học thuộc máy móc) hiệu quả ở mức nào?
+(Chọn 1 phương án)
+
+☐ 1 – Rất chưa hiệu quả                       ☐ 4 – Khá hiệu quả
+
+☐ 2 – Ít hiệu quả                             ☐ 5 – Rất hiệu quả
+
+☐ 3 – Trung bình
+
+PHẦN C. THỰC TRẠNG SỬ DỤNG TRÒ CHƠI HỌC TẬP TRONG DẠY
+HỌC TOÁN LỚP 7
+
+Câu 9. Tần suất Thầy/Cô tổ chức trò chơi học tập trong các tiết dạy môn Toán
+lớp 7? (Chọn 1 phương án)
+
+☐ Chưa bao giờ                                ☐ Thường xuyên (gần như mỗi tuần)
+
+☐ Hiếm khi (1–2 lần/học kỳ)                   ☐ Rất thường xuyên (hầu hết các tiết)
+
+☐ Thỉnh thoảng (1–2 lần/chương)
+
+Câu 10. Khi tổ chức trò chơi học tập trong môn Toán, Thầy/Cô chủ yếu sử dụng
+vào mục đích nào? (Có thể chọn nhiều phương án)
+
+☐ Khởi động đầu giờ để khuấy động             ☐ Củng cố, luyện tập lại quy tắc vào
+không khí lớp học                             cuối giờ
+
+☐ Tổ chức cho học sinh trải nghiệm,           ☐ Kiểm tra nhanh mức độ hiểu bài
+tự khám phá kiến thức mới                     của học sinh
+
+Câu 11. Hình thức trò chơi học tập mà Thầy/Cô thường sử dụng nhất hiện nay là
+gì? (Chọn 1 phương án)
+
+☐ Trò chơi truyền thống (bảng phụ, thẻ giấy, thi tiếp sức trên bảng)
+                                        69
+
+
+☐ Trò chơi trên PowerPoint (Vòng quay may mắn, Lật mảnh ghép...)
+
+☐ Trò chơi trắc nghiệm trực tuyến (Kahoot, Quizizz, Wordwall...)
+
+☐ Trò chơi học tập tương tác cho phép học sinh trực tiếp thao tác kéo – thả biểu
+thức
+
+☐ Không sử dụng trò chơi học tập
+
+Câu 12. Những rào cản lớn nhất khiến Thầy/Cô gặp khó khăn khi tự thiết kế trò
+chơi học tập tương tác cho môn Toán là gì? (Chọn tối đa 3 phương án)
+
+☐ Mất quá nhiều thời gian thiết kế kịch bản và chỉnh sửa
+
+☐ Không có kỹ năng lập trình để tạo trò chơi theo đúng ý muốn sư phạm
+
+☐ Các nền tảng có sẵn chủ yếu hỗ trợ trắc nghiệm, khó lồng ghép thao tác đại số
+
+☐ Lo ngại thiếu thời gian trong tiết dạy hoặc khó quản lý lớp học
+
+☐ Hạn chế về thiết bị và đường truyền Internet tại phòng học
+
+☐ Khó thiết kế trò chơi vừa tạo hứng thú vừa bảo đảm chuẩn kiến thức Chương
+trình giáo dục phổ thông 2018
+
+Câu 13. Thầy/Cô có đồng ý rằng các trò chơi học tập dạng trắc nghiệm chọn đáp án
+(như Kahoot, Quizizz) còn hạn chế trong việc giúp học sinh tự khám phá bản chất
+biểu thức đại số và đa thức? (Chọn 1 phương án)
+
+☐ 1 – Hoàn toàn không đồng ý                 ☐ 4 – Đồng ý
+
+☐ 2 – Không đồng ý                           ☐ 5 – Hoàn toàn đồng ý
+
+☐ 3 – Phân vân
+                                        70
+
+
+PHẦN D. NHẬN THỨC VÀ NHU CẦU ỨNG DỤNG TRÍ TUỆ NHÂN TẠO
+HỖ TRỢ THIẾT KẾ TRÒ CHƠI HỌC TẬP
+
+Câu 14. Mức độ sử dụng các công cụ trí tuệ nhân tạo (như ChatGPT, Claude,
+Gemini, Copilot...) trong công việc dạy học của Thầy/Cô hiện nay? (Chọn 1 phương
+án)
+
+☐ Chưa từng sử dụng
+
+☐ Đã biết nhưng rất ít sử dụng
+
+☐ Thỉnh thoảng sử dụng cho một số việc đơn giản
+
+☐ Sử dụng thường xuyên hằng tuần
+
+☐ Sử dụng thành thạo để xây dựng học liệu và công cụ tương tác
+
+Câu 15. Thầy/Cô đã từng dùng trí tuệ nhân tạo để hỗ trợ những công việc nào trong
+dạy học môn Toán? (Có thể chọn nhiều phương án)
+
+☐ Gợi ý ý tưởng bài dạy, soạn kế hoạch bài dạy
+
+☐ Tạo câu hỏi trắc nghiệm, đề kiểm tra, bài tập phân hóa
+
+☐ Tạo bài trình chiếu, hình ảnh minh họa
+
+☐ Hỗ trợ tạo mã nguồn trò chơi học tập tương tác trên máy tính
+
+☐ Chưa từng sử dụng trí tuệ nhân tạo trong dạy học Toán
+
+Câu 16. Thầy/Cô đánh giá mức độ cần thiết của việc xây dựng một quy trình hướng
+dẫn giáo viên Toán (không chuyên lập trình) ứng dụng trí tuệ nhân tạo tự thiết kế
+trò chơi học tập? (Chọn 1 phương án)
+
+☐ 1 – Không cần thiết                        ☐ 2 – Ít cần thiết
+                                         71
+
+
+☐ 3 – Bình thường                             ☐ 5 – Rất cần thiết
+
+☐ 4 – Cần thiết
+
+Câu 17. Mức độ sẵn sàng của Thầy/Cô trong việc sử dụng hệ thống trò chơi học tập
+chạy trực tiếp trên trình duyệt (chạy được khi không có mạng Internet và không yêu
+cầu học sinh đăng nhập tài khoản) vào dạy học Toán 7? (Chọn 1 phương án)
+
+☐ 1 – Hoàn toàn không sẵn sàng                ☐ 4 – Sẵn sàng
+
+☐ 2 – Ít sẵn sàng                             ☐ 5 – Rất sẵn sàng
+
+☐ 3 – Cân nhắc tùy điều kiện
+
+Câu 18. Theo Thầy/Cô, những tiêu chí nào là quan trọng nhất khi thiết kế trò chơi
+học tập giúp học sinh tự khám phá chủ đề Biểu thức đại số và đa thức một biến?
+(Chọn tối đa 3 phương án)
+
+☐ Bám sát đúng yêu cầu cần đạt và thuật ngữ của Chương trình giáo dục phổ thông
+2018
+
+☐ Cho phép học sinh kéo – thả, gom hạng tử, biến đổi trực quan để tự rút ra quy tắc
+
+☐ Có hệ thống gợi ý từng bước và giải thích lỗi sai khi học sinh làm chưa đúng
+
+☐ Thời lượng chơi gọn nhẹ (10–15 phút), dễ lồng ghép vào tiến trình bài học
+
+☐ Có nhiều mức độ khó phù hợp với các nhóm học sinh khác nhau
+
+☐ Giao diện tiếng Việt rõ ràng, mở chạy thuận tiện trên máy tính, tivi lớp học và
+điện thoại
+
+Câu 19. Mối lo ngại lớn nhất của Thầy/Cô khi ứng dụng trí tuệ nhân tạo hỗ trợ thiết
+kế trò chơi học tập môn Toán là gì? (Chọn tối đa 2 phương án)
+
+☐ Trí tuệ nhân tạo có thể gây sai sót về kiến thức toán học hoặc lỗi tính toán
+                                                                 72
+
+
+☐ Học sinh mải mê chơi, bấm thử ngẫu nhiên mà không đọng lại kiến thức
+
+☐ Khó chỉnh sửa nội dung bài tập trong trò chơi khi cần điều chỉnh
+
+☐ Lo ngại về quyền riêng tư và an toàn dữ liệu của học sinh
+
+☐ Gây phân tán sự chú ý hoặc ảnh hưởng tiến độ bài dạy
+
+Câu 20. Hình thức tổ chức lớp học nào khả thi nhất để triển khai trò chơi học tập tại
+đơn vị của Thầy/Cô? (Chọn 1 phương án)
+
+☐ Chơi tương tác chung cả lớp trên màn hình tivi hoặc máy chiếu (giáo viên điều
+phối)
+
+☐ Chơi theo cặp hoặc nhóm nhỏ (2–4 học sinh) trên máy tính hoặc máy tính bảng
+
+☐ Học sinh chơi cá nhân trên máy tính
+
+☐ Giao tệp trò chơi cho học sinh tự khám phá ở nhà rồi thảo luận trên lớp
+
+PHẦN E. Ý KIẾN ĐÓNG GÓP
+
+Câu 21. Theo kinh nghiệm giảng dạy của Thầy/Cô, đơn vị kiến thức cụ thể nào
+trong chủ đề Biểu thức đại số và đa thức một biến lớp 7 nên được ưu tiên thiết kế
+trò chơi học tập khám phá nhất? Vì sao?
+
+.......................................................................................................................................
+
+.......................................................................................................................................
+
+Câu 22. Thầy/Cô có đề xuất hoặc lưu ý thực tiễn nào thêm để hệ thống trò chơi học
+tập do trí tuệ nhân tạo hỗ trợ thiết kế có thể áp dụng hiệu quả trong dạy học Toán
+lớp 7?
+
+.......................................................................................................................................
+
+.......................................................................................................................................
+                                        73
+
+
+                                   PHỤ LỤC 2
+
+ PHIẾU KHẢO SÁT THỰC TRẠNG HỌC TẬP MÔN TOÁN VÀ NHU CẦU
+         THAM GIA TRÒ CHƠI HỌC TẬP CỦA HỌC SINH LỚP 7
+
+Chào các em học sinh lớp 7 tại Công ty TNHH Giáo dục Tấn Thịnh!
+
+Phiếu khảo sát này không tính điểm và không ghi tên, nhằm tìm hiểu cảm nhận của
+các em khi học môn Toán, mức độ tự tin với các kiến thức đã học ở lớp 6 – học kỳ I
+lớp 7 và mong muốn của các em nếu sắp tới được học kiến thức Toán mới thông
+qua trò chơi học tập trên máy tính hoặc điện thoại. Các em hãy đánh dấu ☑ vào lựa
+chọn đúng nhất với bản thân nhé!
+
+PHẦN A. THÔNG TIN CHUNG VÀ THÓI QUEN SỬ DỤNG THIẾT BỊ HỌC
+TẬP
+
+Câu 1. Kết quả môn Toán học kỳ gần nhất của em đạt mức nào? (Chọn 1 phương
+án)
+
+☐ Tốt (từ 8,0 trở lên)                       ☐ Đạt (từ 5,0 đến dưới 6,5)
+
+☐ Khá (từ 6,5 đến dưới 8,0)                  ☐ Chưa đạt (dưới 5,0)
+
+Câu 2. Em có thể sử dụng thiết bị nào sau đây để học tập (tại nhà hoặc khi thầy cô
+cho phép trên lớp)? (Có thể chọn nhiều phương án)
+
+☐ Điện thoại thông minh (cá nhân             ☐ Máy tính để bàn / Laptop
+hoặc của phụ huynh)
+                                             ☐ Em ít có điều kiện sử dụng thiết bị
+☐ Máy tính bảng (iPad / Tablet)              điện tử cá nhân
+
+Câu 3. Trong thời gian rảnh, em thích chơi thể loại trò chơi trên máy tính hoặc điện
+thoại nào nhất? (Chọn tối đa 2 phương án)
+
+☐ Giải đố, tìm quy luật, giải mã             ☐ Phiêu lưu, nhập vai vượt ải có cốt
+                                             truyện
+                                        74
+
+
+☐ Chiến thuật, xây dựng, quản lý tài         ☐ Em ít hoặc không chơi trò chơi
+nguyên                                       điện tử
+
+☐ Hành động, phản xạ nhanh
+
+PHẦN B. THÁI ĐỘ HỌC TOÁN VÀ KIỂM TRA, ĐÁNH GIÁ KIẾN THỨC
+NỀN TẢNG
+
+Câu 4. Mức độ hứng thú chung của em đối với môn Toán lớp 7 hiện nay như thế
+nào? (Chọn 1 phương án)
+
+☐ 1 – Rất không thích                        ☐ 4 – Thích
+
+☐ 2 – Không thích                            ☐ 5 – Rất thích
+
+☐ 3 – Bình thường
+
+Câu 5. Khi gặp các bài Toán đã học có chứa chữ cái đại diện cho số (như bài tìm x ,
+công thức chu vi, diện tích, tỉ lệ thức), em thường cảm thấy thế nào? (Chọn 1
+phương án)
+
+☐ 1 – Rất tự tin và thích thú
+
+☐ 2 – Khá thoải mái
+
+☐ 3 – Bình thường
+
+☐ 4 – Hơi bối rối, dễ tính nhầm
+
+☐ 5 – Rất lo lắng, ngại làm các bài có nhiều chữ và dấu
+
+Câu 6. Em tự đánh giá mức độ khó của các kỹ năng Toán đã học ở lớp 6 và học kỳ
+I lớp 7 sau đây như thế nào?
+
+       (Quy ước: 1 = Rất dễ; 2 = Dễ; 3 = Bình thường; 4 = Khó; 5 = Rất khó)
+                                         75
+
+
+           Kỹ năng nền tảng đã học ở lớp 6 và học kỳ I
+ STT                                                            1   2     3   4   5
+                                lớp 7
+          Cộng, trừ, nhân, chia số nguyên âm và số hữu tỉ
+  6a                                                            ☐   ☐     ☐   ☐   ☐
+          đúng dấu
+          Áp dụng quy tắc dấu ngoặc (đặc biệt khi trước
+  6b                                                            ☐   ☐     ☐   ☐   ☐
+          ngoặc có dấu “ − ”)
+          Vận dụng tính chất phân phối của phép nhân đối
+  6c                                                            ☐   ☐     ☐   ☐   ☐
+          với phép cộng: a(b + c) = ab + ac
+          Tính toán với lũy thừa (nhân, chia hai lũy thừa
+  6d                                                            ☐   ☐     ☐   ☐   ☐
+          cùng cơ số)
+          Đọc bài toán thực tế và viết thành phép tính hoặc
+  6e                                                            ☐   ☐     ☐   ☐   ☐
+          công thức có chứa chữ cái
+          Tự suy luận tìm ra quy tắc mới từ các ví dụ thay
+  6f                                                            ☐   ☐     ☐   ☐   ☐
+          vì chỉ học thuộc công thức
+
+Câu 7. Khi bỏ dấu ngoặc trong phép tính 15 − (8 − 3) , cách viết nào sau đây là
+đúng? (Chọn 1 phương án)
+
+☐ A. 15 − 8 − 3                               ☐ C. 15 + 8 − 3
+
+☐ B. 15 − 8 + 3                               ☐ D. Em chưa chắc chắn
+
+Câu 8. Kết quả của phép tính 23 + 23 bằng giá trị nào dưới đây? (Chọn 1 phương
+án)
+
+☐ A. 26                                       ☐ C. 2  23 (tức bằng 16)
+
+☐ B. 46                                       ☐ D. Em chưa chắc chắn
+
+Câu 9. Một quyển vở giá a đồng và một cây bút giá 5.000 đồng. Biểu thức nào
+biểu thị tổng số tiền mua 2 quyển vở và 1 cây bút? (Chọn 1 phương án)
+
+☐ A. 2  a + 5.000                            ☐ B. 2 + a + 5.000
+                                         76
+
+
+☐ C. 2  (a + 5.000)                          ☐ D. Em chưa rõ
+
+Câu 10. Khi tự học ở nhà và gặp một bài Toán khó hoặc chưa hiểu quy tắc, em
+thường làm gì đầu tiên? (Chọn 1 phương án)
+
+☐ Đọc lại ví dụ trong sách giáo khoa hoặc vở ghi để tự suy luận
+
+☐ Hỏi bạn bè, anh chị hoặc thầy cô
+
+☐ Tìm lời giải trên mạng hoặc chụp ảnh hỏi công cụ trí tuệ nhân tạo để xem đáp án
+
+☐ Bỏ qua, đợi đến buổi học nhờ thầy cô sửa
+
+PHẦN C. TRẢI NGHIỆM HIỆN TẠI VỚI TRÒ CHƠI HỌC TẬP TRONG
+MÔN TOÁN
+
+Câu 11. Trong các buổi học Toán từ đầu năm lớp 7 đến nay, em có thường được
+tham gia trò chơi học tập không? (Chọn 1 phương án)
+
+☐ Chưa bao giờ                                ☐ Thỉnh thoảng
+
+☐ Rất ít (1–2 lần)                            ☐ Thường xuyên
+
+Câu 12. Các trò chơi học tập trong giờ Toán mà em từng chơi chủ yếu thuộc dạng
+nào? (Có thể chọn nhiều phương án)
+
+☐ Trả lời trắc nghiệm nhanh tính điểm (Kahoot, Quizizz...)
+
+☐ Trò chơi bảng phụ, thẻ giấy, thi tiếp sức trên bảng
+
+☐ Trò chơi chọn ô số hoặc lật mảnh ghép trên PowerPoint
+
+☐ Trò chơi học tập tương tác cho phép kéo – thả, ghép thẻ để tự tìm ra quy luật
+Toán
+
+☐ Em chưa từng chơi trò chơi học tập trong giờ Toán
+                                        77
+
+
+Câu 13. Điều gì khiến em chưa thật sự thích ở các trò chơi trắc nghiệm tính giờ
+trong giờ Toán (nếu em từng tham gia)? (Chọn tối đa 2 phương án)
+
+☐ Đồng hồ đếm ngược quá gấp làm em hồi hộp, không kịp suy nghĩ
+
+☐ Nhiều khi phải bấm chọn đại cho kịp giờ nên không hiểu bản chất bài toán
+
+☐ Khi chọn sai không có hướng dẫn chi tiết để biết mình sai ở bước nào
+
+☐ Hay bị mất mạng, tải chậm hoặc rắc rối khi phải đăng nhập tài khoản
+
+☐ Em thấy các trò chơi đó đều ổn, không có bất tiện gì
+
+Câu 14. Em có đồng ý với nhận định: “Em dễ hiểu và nhớ bài lâu hơn khi được tự
+tay thử nghiệm, thao tác và tự phát hiện quy tắc Toán mới thông qua trò chơi học
+tập”? (Chọn 1 phương án)
+
+☐ 1 – Hoàn toàn không đồng ý                 ☐ 4 – Đồng ý
+
+☐ 2 – Không đồng ý                           ☐ 5 – Hoàn toàn đồng ý
+
+☐ 3 – Phân vân
+
+PHẦN D. NHU CẦU VÀ KỲ VỌNG ĐỐI VỚI TRÒ CHƠI HỌC TẬP
+TƯƠNG TÁC TRONG MÔN TOÁN
+
+Câu 15. Em sẽ hào hứng ở mức nào nếu các bài học Toán sắp tới (phần biểu thức
+chứa chữ cái và quy tắc tính toán mới) được lồng ghép một trò chơi học tập tương
+tác có cốt truyện và nhiệm vụ giải đố? (Chọn 1 phương án)
+
+☐ 1 – Không hào hứng                         ☐ 4 – Hào hứng
+
+☐ 2 – Ít hào hứng                            ☐ 5 – Rất hào hứng
+
+☐ 3 – Bình thường
+
+Câu 16. Khi làm sai một bước trong trò chơi học tập môn Toán, em muốn trò chơi
+hỗ trợ em như thế nào nhất? (Chọn 1 phương án)
+                                        78
+
+
+☐ Gợi ý từng bước nhỏ (như một câu hỏi dẫn dắt) để em tự tìm ra chỗ sai
+
+☐ Hiện hình ảnh trực quan (thẻ màu ghép nối) để em tự nhận ra quy luật
+
+☐ Chỉ báo “Chưa đúng” và cho em thử lại không giới hạn số lần
+
+☐ Hiện luôn đáp án đúng để em qua màn nhanh
+
+Câu 17. Những yếu tố nào trong một trò chơi học tập môn Toán khiến em muốn
+chơi đến cùng và tự khám phá kiến thức mới? (Chọn tối đa 3 phương án)
+
+☐ Được kéo – thả, ghép các thẻ số và chữ trực tiếp trên màn hình
+
+☐ Có cốt truyện hấp dẫn, mở khóa màn chơi mới khi tìm ra quy luật đúng
+
+☐ Độ khó tăng dần từ dễ đến khó, không bị quá tải ngay từ đầu
+
+☐ Không bị giới hạn thời gian gắt gao khi đang tìm hiểu kiến thức mới
+
+☐ Mở lên là chơi được ngay, không phải tạo tài khoản rườm rà
+
+☐ Có thanh tiến độ hoặc sổ tay ghi lại kiến thức mình vừa khám phá được
+
+Câu 18. Trong buổi học, em thích hình thức tham gia trò chơi học tập nào nhất?
+(Chọn 1 phương án)
+
+☐ Tự chơi một mình theo tốc độ riêng của bản thân
+
+☐ Chơi theo cặp hoặc nhóm nhỏ (2–4 bạn) để cùng bàn bạc tìm quy luật
+
+☐ Chơi thi đua giữa các nhóm trên màn hình lớn của lớp
+
+Câu 19. Theo em, thời lượng chơi trò chơi học tập trong một buổi học Toán bao
+nhiêu là hợp lý nhất? (Chọn 1 phương án)
+
+☐ Khoảng 5–10 phút
+
+☐ Khoảng 10–15 phút
+                                                                 79
+
+
+☐ Khoảng 15–20 phút
+
+☐ Nên chơi tự do ở nhà trước, đến lớp chỉ thảo luận lại kết quả
+
+Câu 20. Em có tin rằng việc học kiến thức Toán mới qua trò chơi học tập tương tác
+sẽ giúp em đỡ ngại môn Toán và tự tin làm bài hơn không? (Chọn 1 phương án)
+
+☐ 1 – Hoàn toàn không tin                                               ☐ 4 – Khá tin tưởng
+
+☐ 2 – Ít tin                                                            ☐ 5 – Rất tin tưởng
+
+☐ 3 – Bình thường / chưa rõ
+
+PHẦN E. Ý KIẾN ĐÓNG GÓP
+
+Câu 21. Nếu được tự chọn chủ đề cốt truyện cho trò chơi học tập Toán lớp 7 sắp tới
+(ví dụ: học viện phép thuật, thám hiểm kho báu, giải cứu hành tinh, xây dựng thành
+phố, giải mã mật thư...), em thích chủ đề nào nhất?
+
+.......................................................................................................................................
+
+.......................................................................................................................................
+
+Câu 22. Em có mong muốn hoặc góp ý gì thêm để giờ học Toán có lồng ghép trò
+chơi học tập trở nên thú vị và dễ hiểu hơn với em không?
+
+.......................................................................................................................................
+
+.......................................................................................................................................
+                                      80
+
+
+                                PHỤ LỤC 3
+
+MINH HỌA GIAO DIỆN VÀ KỊCH BẢN 5 MÀN CHƠI ĐẠI CHIẾN ĐẠI SỐ
+
+      [Chèn nguyên bản phiếu khảo sát / hình ảnh minh họa. Lưu ý: Tổng độ dày
+phần Phụ lục không được vượt quá phần chính của luận văn.]
+

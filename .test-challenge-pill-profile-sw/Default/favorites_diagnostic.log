@@ -1,0 +1,13 @@
+2026-12-04 04:56:05.963: [INFO] CurrentProfilePath: E:\Luận Văn\.test-challenge-pill-profile-sw\Default
+2026-12-04 04:56:05.963: [INFO] Profiles total count: 1
+2026-12-04 04:56:05.963: [INFO] Profile: name=Profile 1 path=E:\Luận Văn\.test-challenge-pill-profile-sw\Default lastActive=null
+2026-12-04 04:56:05.963: [INFO] LastUsedProfileDir: E:\Luận Văn\.test-challenge-pill-profile-sw\Default
+2026-12-04 04:56:05.963: [INFO] VisibilityChanged: 0
+2026-12-04 04:56:05.997: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 04:56:05.997: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 04:56:05.997: [INFO] BookmarkNodeAdded, ABU: 0
+2026-12-04 04:56:05.997: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 04:56:05.998: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 04:56:05.998: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 04:56:05.998: [INFO] BookmarksSnapshot Startup total=3 bar=3 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 04:56:06.004: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0

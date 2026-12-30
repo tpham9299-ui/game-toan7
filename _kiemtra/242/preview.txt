@@ -1,0 +1,1053 @@
+                                                        iii
+
+
+                                                      MỤC LỤC
+
+LỜI CAM ĐOAN ..................................................................................................... i
+
+LỜI CẢM ƠN .......................................................................................................... ii
+
+MỤC LỤC ............................................................................................................... iii
+
+DANH MỤC CÁC KÝ HIỆU, CÁC CHỮ VIẾT TẮT ...................................... vii
+
+DANH MỤC CÁC BIỂU, BẢNG ....................................................................... viii
+
+DANH MỤC CÁC HÌNH ẢNH, SƠ ĐỒ .............................................................. ix
+
+MỞ ĐẦU .................................................................................................................. 1
+
+   1. Lý do chọn đề tài ............................................................................................. 1
+
+   2. Tổng quan tình hình nghiên cứu .................................................................... 2
+
+   3. Mục đích và nhiệm vụ nghiên cứu ................................................................. 4
+
+   4. Đối tượng và phạm vi nghiên cứu .................................................................. 5
+
+   5. Phương pháp nghiên cứu ................................................................................ 6
+
+   6. Giả thuyết khoa học ........................................................................................ 6
+
+   7. Những đóng góp mới ....................................................................................... 7
+
+   8. Cấu trúc của luận văn ..................................................................................... 7
+
+CHƯƠNG 1. CƠ SỞ LÝ LUẬN VÀ THỰC TIỄN .............................................. 8
+
+   1.1. Cơ sở lý luận về trò chơi học tập ................................................................. 8
+
+       1.1.1. Học thông qua chơi và trò chơi học tập .................................................. 8
+
+       1.1.2. Vai trò của trò chơi học tập trong việc phát triển năng lực toán
+       học ................................................................................................................... 11
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN              /   Dàn trang tạm tính ngoài Microsoft Word
+                                                      iv
+
+
+  1.2. Trí tuệ nhân tạo và ứng dụng trong thiết kế trò chơi học tập ................ 13
+
+     1.2.1. Khái quát về trí tuệ nhân tạo trong giáo dục ........................................ 13
+
+     1.2.2. Vai trò của trí tuệ nhân tạo trong việc hỗ trợ giáo viên thiết kế trò
+     chơi học tập ..................................................................................................... 15
+
+     1.2.3. Nguyên tắc ứng dụng trí tuệ nhân tạo vào thiết kế trò chơi học tập ..... 17
+
+  1.3. Cơ sở lý luận về dạy học chủ đề Biểu thức đại số và đa thức một
+  biến lớp 7 ............................................................................................................ 18
+
+     1.3.1. Yêu cầu cần đạt và nội dung chủ đề Biểu thức đại số và đa thức
+     một biến theo Chương trình giáo dục phổ thông 2018 ................................... 18
+
+     1.3.2. Những khó khăn và sai lầm phổ biến của học sinh khi học chủ đề
+     Biểu thức đại số và đa thức một biến .............................................................. 20
+
+  1.4. Thực trạng dạy học chủ đề và ứng dụng trí tuệ nhân tạo thiết kế
+  trò chơi học tập .................................................................................................. 23
+
+     1.4.1. Khái quát quá trình khảo sát thực trạng ............................................... 23
+
+     1.4.2. Kết quả khảo sát .................................................................................... 24
+
+  1.5. Kết luận Chương 1 ..................................................................................... 26
+
+CHƯƠNG 2. ỨNG DỤNG TRÍ TUỆ NHÂN TẠO HỖ TRỢ THIẾT KẾ
+CÁC TRÒ CHƠI HỌC TẬP THUỘC CHỦ ĐỀ BIỂU THỨC ĐẠI SỐ
+VÀ ĐA THỨC MỘT BIẾN LỚP 7 ...................................................................... 27
+
+  2.1. Nguyên tắc sư phạm, lựa chọn công cụ và quy trình ứng dụng trí
+  tuệ nhân tạo hỗ trợ thiết kế trò chơi học tập .................................................. 27
+
+     2.1.1. Các nguyên tắc sư phạm trong thiết kế trò chơi học tập chủ đề
+     Biểu thức đại số và đa thức một biến lớp 7 ..................................................... 27
+
+     2.1.2. Lựa chọn công cụ trí tuệ nhân tạo hỗ trợ thiết kế trò chơi học tập ...... 29
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN            /   Dàn trang tạm tính ngoài Microsoft Word
+                                                       v
+
+
+     2.1.3. Quy trình ứng dụng trí tuệ nhân tạo hỗ trợ thiết kế trò chơi học tập ... 32
+
+  2.2. Thiết kế hệ thống trò chơi học tập Đại Chiến Đại Số gắn với tình
+  huống dạy học .................................................................................................... 36
+
+     2.2.1. Màn 1: Biểu thức đại số và tính giá trị (Golem Đá Cổ Ngữ) ............... 39
+
+     2.2.2. Màn 2: Đơn thức, đa thức một biến, thu gọn và bậc (Pháp Sư Hỗn
+     Loạn) ............................................................................................................... 40
+
+     2.2.3. Màn 3: Nghiệm của đa thức một biến (Đại Ma Vương Zero) ............... 41
+
+     2.2.4. Màn 4: Cộng, trừ đa thức một biến và quy tắc dấu ngoặc (Kỵ Sĩ
+     Gương Đảo Chiều) .......................................................................................... 43
+
+     2.2.5. Màn 5: Nhân, chia đa thức một biến (Thủ Lĩnh Lò Luyện Giả Kim) .... 44
+
+     2.2.6. Các chế độ tổ chức lớp học và bảng tổng hợp năm màn chơi .............. 46
+
+  2.3. Hệ thống ghi nhận dữ liệu học tập và cơ chế nhận diện, khắc phục
+  sáu nhóm sai lầm ............................................................................................... 47
+
+     2.3.1. Cấu trúc hệ thống ghi nhận dữ liệu quá trình học tập .......................... 48
+
+     2.3.2. Cơ chế nhận diện và phản hồi khắc phục sáu nhóm sai lầm phổ
+     biến của học sinh lớp 7 ................................................................................... 51
+
+  2.4. Kế hoạch bài dạy minh họa tổ chức dạy học có sử dụng trò chơi
+  học tập ................................................................................................................ 53
+
+     2.4.1. Phương án tích hợp trò chơi học tập vào tiến trình dạy học ................ 54
+
+     2.4.2. Khái quát tiến trình kế hoạch bài dạy cho năm màn chơi .................... 56
+
+     2.4.3. Một số lưu ý sư phạm khi tổ chức dạy học có sử dụng trò chơi học
+     tập .................................................................................................................... 65
+
+  2.5. Kết luận Chương 2 ..................................................................................... 67
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN             /   Dàn trang tạm tính ngoài Microsoft Word
+                                                     vi
+
+
+CHƯƠNG 3. THỰC NGHIỆM SƯ PHẠM ........................................................ 69
+
+   3.1. Mục đích, nội dung và kế hoạch thực nghiệm sư phạm ......................... 69
+
+   3.2. Công cụ đo lường và tiêu chí đánh giá kết quả thực nghiệm ................. 69
+
+   3.3. Phân tích kết quả thực nghiệm (định lượng từ dữ liệu quá trình
+   học tập – kiểm tra và định tính) ....................................................................... 69
+
+   3.4. Đánh giá tính khả thi, hiệu quả và bài học kinh nghiệm ........................ 69
+
+   3.5. Kết luận Chương 3 ..................................................................................... 69
+
+KẾT LUẬN VÀ KHUYẾN NGHỊ ....................................................................... 70
+
+DANH MỤC CÁC CÔNG TRÌNH CỦA TÁC GIẢ .......................................... 71
+
+TÀI LIỆU THAM KHẢO .................................................................................... 72
+
+PHỤ LỤC 1 ............................................................................................................ 76
+
+PHỤ LỤC 2 ............................................................................................................ 84
+
+PHỤ LỤC 3 ............................................................................................................ 91
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN            /   Dàn trang tạm tính ngoài Microsoft Word
+                                                   viii
+
+
+                                DANH MỤC CÁC BIỂU, BẢNG
+Bảng 1.1. Nội dung và yêu cầu cần đạt chủ đề Biểu thức đại số và đa thức một
+          biến lớp 7 (Bộ Giáo dục và Đào tạo, 2018) ............................................ 19
+Bảng 1.2. Đánh giá của giáo viên về mức độ phổ biến các sai lầm của học
+          sinh lớp 7 trong chủ đề Biểu thức đại số và đa thức một biến ............... 24
+Bảng 1.3. Thực trạng kiến thức nền tiền đề và nhu cầu đối với trò chơi học tập
+          của học sinh lớp 7 tại Công ty TNHH Giáo dục Tấn Thịnh .................. 25
+Bảng 2.1. Tiêu chí đánh giá và căn cứ lựa chọn công cụ trí tuệ nhân tạo
+          Claude hỗ trợ thiết kế trò chơi học tập ................................................... 31
+Bảng 2.2. Quy trình năm bước ứng dụng công cụ trí tuệ nhân tạo Claude hỗ
+          trợ thiết kế trò chơi học tập .................................................................... 34
+Bảng 2.3. Tổng hợp cấu trúc năm màn chơi và tiến trình bốn pha trong trò
+          chơi Đại Chiến Đại Số ............................................................................ 47
+Bảng 2.4. Cấu trúc mười bốn chỉ số ghi nhận quá trình học tập trong trò chơi
+          học tập Đại Chiến Đại Số ....................................................................... 49
+Bảng 2.5. Cơ chế nhận diện và phản hồi khắc phục sáu nhóm sai lầm đại số
+          trong trò chơi học tập ............................................................................. 52
+Bảng 2.6. Phương án tích hợp trò chơi học tập theo tiến trình Chương VII
+          sách giáo khoa Toán 7, tập hai (Kết nối tri thức với cuộc sống) ............ 54
+Bảng 2.7. Khái quát tiến trình dạy học Bài 24: Biểu thức đại số (1 tiết, tích
+          hợp Màn 1) ............................................................................................. 57
+Bảng 2.8. Khái quát tiến trình dạy học Bài 25 − Tiết 2: Đơn thức, đa thức một
+          biến, thu gọn và bậc (tích hợp Màn 2) ................................................... 58
+Bảng 2.9. Khái quát tiến trình dạy học Bài 25 − Tiết 3: Nghiệm của đa thức
+          một biến (tích hợp Màn 3) ...................................................................... 60
+Bảng 2.10. Khái quát tiến trình dạy học Bài 26 − Tiết 2: Phép trừ đa thức một
+         biến (tích hợp Màn 4) ............................................................................. 61
+Bảng 2.11. Khái quát tiến trình dạy học Bài 27 − Tiết 2: Phép nhân đa thức
+         với đa thức (tích hợp Màn 5 − phần phép nhân) .................................... 62
+Bảng 2.12. Khái quát tiến trình dạy học Bài 28 − Tiết 2 và Tiết 3: Phép chia
+         đa thức một biến (tích hợp Màn 5 − phần phép chia) ............................ 64
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN           /   Dàn trang tạm tính ngoài Microsoft Word
+                                                      ix
+
+
+                            DANH MỤC CÁC HÌNH ẢNH, SƠ ĐỒ
+Hình 2.1. Giao diện màn hình chính của trò chơi học tập Đại Chiến Đại Số ......... 37
+Hình 2.2. Cấu trúc vận hành bốn pha tình huống dạy học trên giao diện sân
+          đấu .......................................................................................................... 38
+Hình 2.3. Hướng dẫn thao tác ở pha Hành động (a) và pha Hợp thức hóa (b)
+          của Màn 1 ............................................................................................... 40
+Hình 2.4. Hướng dẫn thao tác kéo − thả ở pha Hành động (a) và pha Hợp thức
+          hóa (b) của Màn 2 ................................................................................... 41
+Hình 2.5. Hướng dẫn thao tác thử nghiệm ở pha Hành động (a) và pha Hợp
+          thức hóa (b) của Màn 3 ........................................................................... 43
+Hình 2.6. Hướng dẫn thao tác bỏ dấu ngoặc ở pha Hành động (a) và pha Hợp
+          thức hóa (b) của Màn 4 ........................................................................... 44
+Hình 2.7. Hướng dẫn thao tác phép nhân (a) và phép chia đa thức (b) ở pha
+          Hành động của Màn 5 ............................................................................ 46
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN             /   Dàn trang tạm tính ngoài Microsoft Word
+                                            54
+
+
+pha, yêu cầu học sinh diễn đạt quy tắc bằng lời, đặt câu hỏi phản biện và chốt lại
+kiến thức chuẩn xác trên bảng. Xuất phát từ yêu cầu cần đạt của Chương trình giáo
+dục phổ thông môn Toán (Bộ Giáo dục và Đào tạo, 2018, tr. 42–43) và khung xây
+dựng kế hoạch bài dạy theo Công văn số 5512/BGDĐT-GDTrH (Bộ Giáo dục và
+Đào tạo, 2020), mục này trình bày phương án tích hợp tổng thể cho toàn bộ chủ đề,
+khái quát tiến trình tổ chức dạy học cho cả năm màn chơi (các kế hoạch bài dạy chi
+tiết theo mẫu hai cột được đặt tại Phụ lục 4) và tổng hợp một số lưu ý sư phạm khi
+triển khai trên lớp.
+
+2.4.1. Phương án tích hợp trò chơi học tập vào tiến trình dạy học
+
+       Trong sách giáo khoa Toán 7, tập hai thuộc bộ sách Kết nối tri thức với cuộc
+sống (Hà Huy Khoái và cộng sự, 2022), Chương VII (Biểu thức đại số và đa thức
+một biến) sắp xếp các đơn vị kiến thức chính từ Bài 24 đến Bài 28 gồm mười ba tiết
+học (chưa tính các tiết ôn tập cuối chương). Để bám sát trình tự bài học trên lớp mà
+vẫn phát huy trọn vẹn cấu trúc năm màn chơi của Đại Chiến Đại Số − Học Viện
+Phép Thuật, giáo viên phân bổ từng màn chơi và chế độ tương tác tương ứng như
+trình bày tại Bảng 2.6.
+
+Bảng 2.6. Phương án tích hợp trò chơi học tập theo tiến trình Chương VII sách giáo
+                  khoa Toán 7, tập hai (Kết nối tri thức với cuộc sống)
+
+                          Nội dung
+         Bài học                              Màn chơi và cách tích         Sai lầm trọng
+ STT                      chính theo
+         (số tiết)                                   hợp dự kiến            tâm cần lưu ý
+                       sách giáo khoa
+                                             Màn 1 (15 đến 20             Thay số âm vào
+        Bài 24.
+                       Biểu thức đại         phút): học sinh thao tác     biến sai thứ tự
+        Biểu thức
+ 1                     số Giá trị của        cá nhân hoặc nhóm đôi; phép tính, thiếu
+        đại số (1
+                       biểu thức đại số tổng kết nhanh bằng               dấu ngoặc ở lũy
+        tiết)
+                                             chế độ Đột kích lớp          thừa
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN    /   Dàn trang tạm tính ngoài Microsoft Word
+                                           55
+
+
+                       Nội dung
+        Bài học                              Màn chơi và cách tích         Sai lầm trọng
+STT                   chính theo
+        (số tiết)                                   hợp dự kiến            tâm cần lưu ý
+                    sách giáo khoa
+                                            Màn 2 gắn với Tiết 1 và Gộp các hạng tử
+                    Đơn thức, đa
+                                            Tiết 2, dành 20 phút ở       không đồng dạng;
+                    thức một biến;
+       Bài 25.                              Tiết 2 để thu gọn và xác cộng dồn số mũ;
+                    thu gọn, sắp
+       Đa thức                              định bậc. Học sinh hoàn xác định bậc khi
+ 2                  xếp; bậc và các
+       một biến                             thành Màn 3 ở Tiết 3         chưa thu gọn;
+                    hệ số; nghiệm
+       (3 tiết)                             (15 đến 20 phút) khi         nhầm lẫn khái
+                    của đa thức
+                                            học về nghiệm của đa         niệm nghiệm của
+                    một biến
+                                            thức một biến                đa thức
+       Bài 26.
+                                            Tiết 1 minh họa lượt         Quên đổi dấu khi
+       Phép         Tiết 1: Cộng
+                                            cộng của Màn 4 trên          bỏ dấu ngoặc có
+       cộng và      hai đa thức một
+                                            màn chiếu; Tiết 2 cho        dấu trừ đứng
+ 3     phép trừ     biếnTiết 2: Trừ
+                                            học sinh chơi trọn vẹn       trước; gộp các
+       đa thức      hai đa thức một
+                                            bốn pha của Màn 4 (20        hạng tử không
+       một biến     biến
+                                            đến 22 phút)                 đồng dạng
+       (2 tiết)
+                    Củng cố và vận Sử dụng chế độ Đấu                    Các sai lầm còn
+       Luyện tập dụng tổng hợp              trường 2P và Đột kích        lặp lại nhiều theo
+ 4     chung (2     kiến thức của           lớp (15 phút cuối tiết)      thống kê từ Góc
+       tiết)        Bài 24, Bài 25          để ôn tập nhanh kiến         Giáo viên ở ba bài
+                    và Bài 26               thức đã học                  trước
+       Bài 27.
+                    Nhân đơn thức           Màn 5 − phần phép            Bỏ sót các tích
+       Phép
+                    với đa                  nhân ở Tiết 2 (20 phút): chéo khi nhân đa
+       nhân đa
+ 5                  thứcNhân đa             khai thác lưới diện tích     thức; cộng nhầm
+       thức một
+                    thức với đa             và bước phản biện bỏ         số mũ khi nhân
+       biến (2
+                    thức                    sót tích chéo                đơn thức
+       tiết)
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN   /   Dàn trang tạm tính ngoài Microsoft Word
+                                             56
+
+
+                        Nội dung
+        Bài học                                Màn chơi và cách tích         Sai lầm trọng
+STT                    chính theo
+        (số tiết)                                     hợp dự kiến            tâm cần lưu ý
+                     sách giáo khoa
+                                              Màn 5 − phần phép chia
+       Bài 28.                                                             Nhầm bước kiểm
+                     Làm quen phép ở Tiết 2 và Tiết 3 (20
+       Phép chia                                                           tra phép chia bằng
+                     chia đa thức;            phút): khai thác mô
+ 6     đa thức                                                             phép nhân ngược;
+                     chia hết; chia           hình diện tích ngược và
+       một biến                                                            quên kiểm tra bậc
+                     có dư                    bước kiểm tra bằng
+       (3 tiết)                                                            của đa thức dư
+                                              nhân ngược
+
+ Nguồn: Tác giả tổng hợp từ Hà Huy Khoái và cộng sự (2022) và Bộ Giáo dục và Đào tạo (2018).
+
+      Năm màn chơi được sắp xếp theo đúng trình tự các bài học trong Chương
+VII của sách Toán 7, tập hai (Kết nối tri thức với cuộc sống). Học sinh hoàn thành
+trọn vẹn Màn 3 về nghiệm của đa thức một biến ở Tiết 3 của Bài 25, sau đó chuyển
+sang Màn 4 về phép cộng và phép trừ (Bài 26) rồi đến Màn 5 về phép nhân và phép
+chia (Bài 27–28). Ở Tiết 1 của Bài 26, giáo viên chỉ minh họa lượt cộng hai đa thức.
+Giáo viên dành trọn lượt chơi Màn 4 cho Tiết 2 để học sinh trải qua đủ bốn pha
+trong cùng một tiết học. Tùy điều kiện thiết bị, giáo viên có thể tổ chức cho học
+sinh chơi cá nhân, làm việc theo nhóm đôi hoặc trình chiếu chung kết hợp với chế
+độ Đột kích lớp.
+
+2.4.2. Khái quát tiến trình kế hoạch bài dạy cho năm màn chơi
+
+      Từ phương án phân bổ tổng thể tại Bảng 2.6, tác giả xây dựng thống nhất sáu
+kế hoạch bài dạy chi tiết cho bảy tiết học trọng tâm có tích hợp trực tiếp năm màn
+chơi của Đại Chiến Đại Số − Học Viện Phép Thuật, bảo đảm bám sát cấu trúc bốn
+hoạt động theo Công văn số 5512/BGDĐT-GDTrH (Bộ Giáo dục và Đào tạo, 2020)
+và mạch kiến thức trong sách giáo khoa Toán 7, tập hai thuộc bộ sách Kết nối tri
+thức với cuộc sống (Hà Huy Khoái và cộng sự, 2022). Nhằm giữ cho mạch trình
+bày của Chương 2 gọn gàng, dễ đối chiếu sự liên thông giữa các bài học, mục này
+trình bày khái quát tiến trình tổ chức của từng tiết học từ Bảng 2.7 đến Bảng 2.12;
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN     /   Dàn trang tạm tính ngoài Microsoft Word
+                                           57
+
+
+toàn bộ sáu kế hoạch bài dạy chi tiết trình bày theo mẫu hai cột (nêu rõ mục tiêu,
+thiết bị, bốn bước tổ chức thực hiện và sản phẩm dự kiến) được đặt tại Phụ lục 4 (từ
+Phụ lục 4.1 đến Phụ lục 4.6). Ở mỗi bảng dưới đây, thời lượng tương tác trực tiếp
+với trò chơi học tập được khống chế trong khoảng 15 đến 22 phút để dành đủ thời
+gian cho học sinh chuyển hóa quy tắc sang thao tác viết tay trên vở và giải bài tập
+trong sách giáo khoa.
+
+  Bảng 2.7. Khái quát tiến trình dạy học Bài 24: Biểu thức đại số (1 tiết, tích hợp
+                                             Màn 1)
+
+   Hoạt động     Trọng tâm nội dung và              Tích hợp trò chơi    Vai trò giáo viên và
+  (thời lượng)         nhiệm vụ                          học tập           sản phẩm chốt
+
+                                                  Giới thiệu ngắn bối    Nêu vấn đề, nhắc
+                 Đặt bài toán thực tế có
+                                                  cảnh Học viện Phép     quy ước sử dụng mã
+                 đại lượng thay đổi để
+Hoạt động 1:                                      thuật và nhiệm vụ      học sinh ẩn danh và
+                 học sinh nhận ra nhu cầu
+Mở đầu (5                                         khôi phục mảnh ký      giao nhiệm vụ khám
+                 dùng chữ đại diện cho số
+phút)                                             ức thứ nhất ở Màn 1    phá. Sản phẩm: câu
+                 thay vì chỉ tính trên các
+                                                  (không bật bộ đếm      hỏi trọng tâm của
+                 số rời rạc.
+                                                  giờ).                  bài học.
+
+                                            Học sinh hoàn thành          Quan sát thao tác
+                                            đủ bốn pha của Màn           của học sinh, chốt
+                                            1 − Golem Đá Cổ              lại vì sao phải đặt số
+                 Hình thành khái niệm       Ngữ (xem Hình 2.3):          âm trong dấu ngoặc
+                 biểu thức đại số, cách     tính giá trị trên            trước khi nâng lên
+Hoạt động 2:
+                 viết biểu thức từ quy luật Gương Thử Số với x           lũy thừa (so sánh
+Hình thành
+                 bằng lời và quy tắc tính = −6 (đối chiếu thêm           (−3)² = 9 với −3² =
+kiến thức mới
+                 giá trị của biểu thức tại  x = 7, x = −2), ghép         −9). Sản phẩm: ghi
+(20 phút)
+                 giá trị cho trước của biến biểu thức 2x − 6, phát       chép chuẩn theo
+                 (tr. 22–23).               biểu quy tắc và bác          Trang 1 của Sổ tay
+                                            bỏ lỗi tính sai lũy          Ma pháp và 2 câu
+                                            thừa số âm của x² +          kiểm tra độc lập
+                                            2x tại x = −3.               cuối màn.
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN   /   Dàn trang tạm tính ngoài Microsoft Word
+                                           58
+
+
+   Hoạt động     Trọng tâm nội dung và              Tích hợp trò chơi     Vai trò giáo viên và
+  (thời lượng)         nhiệm vụ                          học tập            sản phẩm chốt
+
+                                                                  Chấm, chữa 2 bài
+                 Viết biểu thức đại số     Dành 3 đến 4 phút      mẫu trên bảng, nhấn
+                 đơn giản và tính giá trị  cuối tổ chức nhanh 2 mạnh bước trình bày
+Hoạt động 3:
+                 của biểu thức khi thay số lượt Đột kích lớp trên dấu ngoặc khi thay
+Luyện tập (14
+                 nguyên dương, số          màn chiếu để củng cố số âm. Sản phẩm:
+phút)
+                 nguyên âm và phân số      thứ tự phép tính (nếu lời giải trình bày
+                 trên vở.                  còn thời gian).        bằng tay của học
+                                                                  sinh.
+
+                                                                          Liên hệ vai trò của
+                                                                          biểu thức đại số cho
+                 Lập biểu thức đại số             Không sử dụng trò       bài đa thức một biến
+Hoạt động 4:     biểu thị chu vi, diện tích       chơi học tập; chuyển    kế tiếp; thu tệp dữ
+Vận dụng (6      hoặc chi phí trong tình          hoàn toàn sang bài      liệu từ Góc Giáo
+phút)            huống quen thuộc và              tập trên giấy và giao   viên sau tiết học.
+                 tính giá trị tương ứng.          nhiệm vụ về nhà.        Sản phẩm: câu trả
+                                                                          lời miệng và bài làm
+                                                                          về nhà.
+
+Bảng 2.8. Khái quát tiến trình dạy học Bài 25 − Tiết 2: Đơn thức, đa thức một biến,
+                           thu gọn và bậc (tích hợp Màn 2)
+
+   Hoạt động     Trọng tâm nội dung và              Tích hợp trò chơi     Vai trò giáo viên và
+  (thời lượng)         nhiệm vụ                          học tập            sản phẩm chốt
+
+                 Nhắc lại khái niệm đơn                                   Ghi nhận các dự
+                                                  Chưa mở trò chơi;
+                 thức, đa thức một biến                                   đoán khác nhau của
+                                                  chiếu một đa thức
+Hoạt động 1:     đã học ở Tiết 1; đặt câu                                 lớp để tạo động lực
+                                                  chưa thu gọn gồm
+Mở đầu (5        hỏi làm sao xác định                                     đối chiếu ở hoạt
+                                                  sáu hạng tử để học
+phút)            nhanh bậc của một đa                                     động khám phá. Sản
+                                                  sinh dự đoán bậc
+                 thức còn nhiều hạng tử                                   phẩm: câu trả lời dự
+                                                  trước khi thao tác.
+                 cùng bậc.                                                đoán ban đầu.
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN   /   Dàn trang tạm tính ngoài Microsoft Word
+                                           59
+
+
+   Hoạt động     Trọng tâm nội dung và              Tích hợp trò chơi     Vai trò giáo viên và
+  (thời lượng)         nhiệm vụ                          học tập            sản phẩm chốt
+
+                                                  Học sinh hoàn thành
+                                                  đủ bốn pha của Màn      Phân tích ngay ba
+                                                  2 − Pháp Sư Hỗn         lỗi thường gặp: gộp
+                                                  Loạn (xem Hình 2.4):    hạng tử không đồng
+                 Thu gọn đa thức một
+                                                  kéo − thả sáu thẻ       dạng, cộng dồn số
+Hoạt động 2:     biến, sắp xếp theo lũy
+                                                  phân màu theo bậc để    mũ và đọc bậc trước
+Hình thành       thừa giảm hoặc tăng dần
+                                                  thu gọn 5x² − 3x + x²   khi thu gọn. Sản
+kiến thức mới    của biến, xác định bậc,
+                                                  + 7x − 2 − 2 thành      phẩm: quy tắc chốt
+(20 phút)        hệ số cao nhất và hệ số
+                                                  6x² + 4x − 4, ghép      từ Trang 2 của Sổ
+                 tự do (tr. 26–28).
+                                                  quy tắc và phản biện    tay Ma pháp và kết
+                                                  nhận định sai về bậc    quả 2 câu kiểm tra
+                                                  của 3x² + 2x² − 5x² +   độc lập cuối màn.
+                                                  4x − 1.
+
+                                                                          Mời học sinh lên
+                                           Không sử dụng thêm
+                                                                          bảng trình bày đủ
+                 Thu gọn, sắp xếp đa       trò chơi để tập trung
+                                                                          bước nhóm và giữ
+Hoạt động 3:     thức theo lũy thừa giảm rèn kỹ năng gạch
+                                                                          nguyên dấu đi kèm
+Luyện tập (14    dần của biến rồi nêu rõ   chân, nhóm hạng tử
+                                                                          mỗi hạng tử. Sản
+phút)            bậc, hệ số cao nhất và hệ đồng dạng bằng bút
+                                                                          phẩm: bài tập hoàn
+                 số tự do trên vở.         trên giấy (không còn
+                                                                          chỉnh trong vở học
+                                           màu thẻ gợi ý).
+                                                                          sinh.
+
+                                                                          Đánh giá nhanh mức
+                 Giải bài toán rút gọn            Khuyến khích học
+                                                                          độ làm bài, chuẩn bị
+                 biểu thức diện tích hoặc         sinh xem lại mục
+                                                                          tâm thế cho Tiết 3
+Hoạt động 4:     tổng số lượng biểu thị           “Cẩn thận” ở Trang 2
+                                                                          về nghiệm của đa
+Vận dụng (6      bằng đa thức một biến;           của Sổ tay Ma pháp
+                                                                          thức một biến. Sản
+phút)            mở hướng sang câu hỏi            trên màn chiếu nếu
+                                                                          phẩm: bài giải ngắn
+                 khi nào đa thức nhận giá         còn nhầm hệ số tự do
+                                                                          và nhiệm vụ chuẩn
+                 trị bằng 0.                      và bậc.
+                                                                          bị Tiết 3.
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN   /   Dàn trang tạm tính ngoài Microsoft Word
+                                           60
+
+
+  Bảng 2.9. Khái quát tiến trình dạy học Bài 25 − Tiết 3: Nghiệm của đa thức một
+                                   biến (tích hợp Màn 3)
+
+   Hoạt động     Trọng tâm nội dung và              Tích hợp trò chơi    Vai trò giáo viên và
+  (thời lượng)         nhiệm vụ                          học tập           sản phẩm chốt
+
+                                                                         Dẫn dắt kết nối trực
+                 Kiểm tra nhanh kỹ năng           Giới thiệu Màn 3 −     tiếp từ kỹ năng tính
+                 tính giá trị đa thức một         Đại Ma Vương Zero:     giá trị ở Bài 24 và
+Hoạt động 1:
+                 biến tại vài số nguyên           ấn chú chỉ vỡ khi      Màn 1 sang khái
+Mở đầu (5
+                 cho trước; nêu câu hỏi           chọn đúng viên ngọc    niệm nghiệm. Sản
+phút)
+                 giá trị nào của x làm cho        số làm đa thức bằng    phẩm: bảng hai đến
+                 P(x) = 0.                        0.                     ba giá trị thử ban
+                                                                         đầu trên bảng.
+
+                                                                        Khẳng định rõ sự
+                                                                        khác biệt giữa
+                                                  Học sinh hoàn thành
+                                                                        nghiệm của đa thức
+                                                  đủ bốn pha của Màn
+                                                                        (giá trị x làm cho
+                                                  3 (15 đến 20 phút,
+                 Hình thành khái niệm                                   P(x) = 0) với giá trị
+                                                  xem Hình 2.5): thử
+                 nghiệm của đa thức một                                 P(0); lưu ý nghiệm
+Hoạt động 2:                                      các viên ngọc số vào
+                 biến, cách kiểm tra một                                có thể là số âm, số 0
+Hình thành                                        P(x) = 3x + 3 (đối
+                 số có là nghiệm hay                                    hoặc một đa thức có
+kiến thức mới                                     chiếu P(−6) = −15 ≠
+                 không và nhận xét về số                                thể vô nghiệm, có
+(20 phút)                                         0 và P(−1) = 0), ghép
+                 nghiệm của một đa thức                                 nhiều nghiệm. Sản
+                                                  định nghĩa và bác bỏ
+                 (tr. 29–30).                                           phẩm: định nghĩa
+                                                  lỗi nhầm P(0) = −6 là
+                                                                        chuẩn theo Trang 3
+                                                  nghiệm của P(x) = 2x
+                                                                        của Sổ tay Ma pháp
+                                                  − 6.
+                                                                        và 2 câu kiểm tra
+                                                                        độc lập cuối màn.
+
+                                           Không mở lại Màn 3;           Sửa lỗi chỉ ghi đáp
+                 Kiểm tra một tập giá trị giáo viên đối chiếu            số mà thiếu bước
+Hoạt động 3:     cho trước và trình bày    cách trình bày phép           tính P(a) = 0 hoặc
+Luyện tập (14    lời giải tìm nghiệm của   thế số đầy đủ theo            bỏ sót nghiệm âm.
+phút)            một số đa thức bậc nhất, mẫu câu kết luận               Sản phẩm: lời giải
+                 bậc hai đơn giản trên vở. “vậy x = … là                 kiểm tra và tìm
+                                           nghiệm của đa thức”.          nghiệm trong vở.
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN   /   Dàn trang tạm tính ngoài Microsoft Word
+                                           61
+
+
+   Hoạt động     Trọng tâm nội dung và              Tích hợp trò chơi    Vai trò giáo viên và
+  (thời lượng)         nhiệm vụ                          học tập           sản phẩm chốt
+
+                                                              Tổng kết trọn bộ
+                                         Có thể chiếu nhanh 1 kiến thức Bài 25;
+                 Đặt bài toán tìm thời
+                                         lượt kiểm tra nhóm   xuất tệp dữ liệu từ
+Hoạt động 4:     điểm mực nước cạn hoặc
+                                         qua Đột kích lớp     Góc Giáo viên để
+Vận dụng (6      số dư bằng 0 được mô tả
+                                         hoặc thảo luận miệng chuẩn bị cho Bài 26.
+phút)            bằng đa thức một biến
+                                         theo cặp (không bắt  Sản phẩm: câu trả
+                 đơn giản.
+                                         buộc).               lời vận dụng và bài
+                                                              tập về nhà.
+
+Bảng 2.10. Khái quát tiến trình dạy học Bài 26 − Tiết 2: Phép trừ đa thức một biến
+                                      (tích hợp Màn 4)
+
+   Hoạt động     Trọng tâm nội dung và              Tích hợp trò chơi    Vai trò giáo viên và
+  (thời lượng)         nhiệm vụ                          học tập           sản phẩm chốt
+
+                                                                         Thu thập dự đoán
+                 Nhắc lại quy tắc cộng
+                                                  Nhắc lại ngắn lượt     của học sinh, đặc
+                 hai đa thức một biến đã
+                                                  cộng đã minh họa ở     biệt chú ý cách xử lý
+Hoạt động 1:     học ở Tiết 1 và quy tắc
+                                                  Tiết 1 trên Màn 4 và   dấu của hạng tử thứ
+Mở đầu (5        dấu ngoặc với số hữu tỉ;
+                                                  giao nhiệm vụ vượt     hai và thứ ba trong
+phút)            dự đoán điều gì xảy ra
+                                                  qua Kỵ Sĩ Gương        ngoặc. Sản phẩm:
+                 khi thay dấu cộng bằng
+                                                  Đảo Chiều.             câu hỏi trọng tâm về
+                 dấu trừ giữa hai đa thức.
+                                                                         phép trừ hai đa thức.
+
+                                          Học sinh hoàn thành            Minh họa bổ sung
+                                          trọn vẹn bốn pha của           trên bảng cách đặt
+                                          Màn 4 (20 đến 22               tính theo cột dọc
+                                          phút, xem Hình 2.6):           (chừa trống hoặc
+                 Hình thành hai cách trừ thực hiện lượt cộng             điền hệ số 0 ở bậc
+Hoạt động 2:
+                 đa thức một biến: bỏ dấu nối tiếp lượt trừ (4x²         khuyết), so sánh với
+Hình thành
+                 ngoặc theo hàng ngang    − 5x + 3) − (−4x² +            kết quả bỏ ngoặc
+kiến thức mới
+                 và đặt tính theo cột dọc 5x − 4) = 8x² − 10x +          theo hàng ngang.
+(22 phút)
+                 (tr. 32–33).             7, ghép quy tắc dấu            Sản phẩm: hai cách
+                                          ngoặc và phản biện             trừ chuẩn từ Trang 4
+                                          lỗi chỉ đổi dấu hạng           của Sổ tay Ma pháp
+                                          tử đầu ở (4x² + 2x) −          và 2 câu kiểm tra
+                                          (x² − 3x + 5).                 độc lập cuối màn.
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN   /   Dàn trang tạm tính ngoài Microsoft Word
+                                           62
+
+
+   Hoạt động     Trọng tâm nội dung và              Tích hợp trò chơi      Vai trò giáo viên và
+  (thời lượng)         nhiệm vụ                          học tập             sản phẩm chốt
+
+                                                                Quan sát, hỗ trợ
+                                           Không sử dụng trò    riêng nhóm học sinh
+                 Thực hiện Luyện tập 2     chơi; yêu cầu mỗi    vẫn quên đổi dấu
+Hoạt động 3:     (tr. 33) tính hiệu M − N bàn chia đôi: một em hạng tử cuối hoặc
+Luyện tập (12    với đa thức có hệ số thập làm theo hàng ngang, đặt lệch cột cùng
+phút)            phân và bậc khuyết trên một em đặt tính dọc    bậc. Sản phẩm: bài
+                 vở.                       rồi đổi vở đối chiếu giải đúng của Luyện
+                                           kết quả.             tập 2 trình bày đủ
+                                                                bước.
+
+                                                                           Gợi ý mối liên hệ B
+                                                  Không sử dụng trò
+                 Thực hiện Vận dụng 2                                      = (A + B) − A và C =
+                                                  chơi; tổng hợp nhanh
+Hoạt động 4:     (tr. 33): cho đa thức A,                                  A − (A − C); nhấn
+                                                  báo cáo lỗi quên đổi
+Vận dụng (6      tìm đa thức B biết A + B                                  mạnh đặt ngoặc khi
+                                                  dấu từ Góc Giáo viên
+phút)            cho trước và tìm C biết                                   thay đa thức. Sản
+                                                  để dặn dò cho hai tiết
+                 A − C cho trước.                                          phẩm: hướng giải và
+                                                  Luyện tập chung.
+                                                                           lời giải Vận dụng 2.
+
+ Bảng 2.11. Khái quát tiến trình dạy học Bài 27 − Tiết 2: Phép nhân đa thức với đa
+                      thức (tích hợp Màn 5 − phần phép nhân)
+
+   Hoạt động     Trọng tâm nội dung và              Tích hợp trò chơi      Vai trò giáo viên và
+  (thời lượng)         nhiệm vụ                          học tập             sản phẩm chốt
+
+                                                                       Hỏi trước dự đoán
+                 Ôn nhanh phép nhân đơn
+                                                  Chiếu giao diện      kết quả phép nhân
+                 thức với đa thức đã học
+                                                  xưởng luyện giả kim hai nhị thức nhằm
+Hoạt động 1:     ở Tiết 1; đưa hình chữ
+                                                  của Màn 5 − Thủ      làm bộc lộ xu hướng
+Mở đầu (5        nhật có hai cạnh (x + 5)
+                                                  Lĩnh Lò Luyện Giả    bỏ sót tích chéo nếu
+phút)            và (x − 3) (với x > 3) để
+                                                  Kim để giới thiệu mô có. Sản phẩm: sơ đồ
+                 hỏi tổng diện tích gồm
+                                                  hình bảng diện tích. chia hình chữ nhật
+                 mấy phần.
+                                                                       và dự đoán ban đầu.
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN   /   Dàn trang tạm tính ngoài Microsoft Word
+                                           63
+
+
+   Hoạt động     Trọng tâm nội dung và              Tích hợp trò chơi    Vai trò giáo viên và
+  (thời lượng)         nhiệm vụ                          học tập           sản phẩm chốt
+
+                                          Học sinh hoàn thành
+                                                                         Khắc sâu vai trò của
+                                          phần phép nhân của
+                                                                         hai tích chéo 3x và
+                                          Màn 5 (20 phút, xem
+                 Hình thành quy tắc nhân                                 2x, đồng thời hướng
+                                          Hình 2.2a, 2.2c và
+                 đa thức với đa thức bằng                                dẫn cách đếm nhanh
+Hoạt động 2:                              Hình 2.7a): khởi
+                 cách nhân từng hạng tử                                  số tích riêng trước
+Hình thành                                động với 2x · (3x − 3)
+                 của đa thức này với từng                                khi thu gọn (nhị
+kiến thức mới                             = 6x² − 6x, điền đủ
+                 hạng tử của đa thức kia                                 thức nhân tam thức
+(20 phút)                                 bốn ô lưới cho (x + 5)
+                 rồi cộng các tích (tr.                                  cho sáu tích). Sản
+                                          · (x − 3) = x² + 2x −
+                 37–38).                                                 phẩm: quy tắc nhân
+                                          15 và phản biện lỗi
+                                                                         đa thức trên Trang 5
+                                          viết (x + 2) · (x + 3) =
+                                                                         của Sổ tay Ma pháp.
+                                          x² + 6.
+
+                                                                  Gọi học sinh trình
+                 Thực hiện phép nhân hai Dừng trò chơi sau        bày từng mũi tên
+                 đa thức bằng ký hiệu đại phần phép nhân (giữ nhân hoặc từng hàng
+Hoạt động 3:     số không còn lưới diện     phần phép chia sang tích, nhắc cộng số
+Luyện tập (14    tích trên vở, chú ý bài    Bài 28); chuyển sang mũ đúng khi nhân
+phút)            nhân có dấu trừ và nhiều rèn thao tác nhân       lũy thừa cùng cơ số.
+                 hạng tử như (2x − 3) ·     phân phối và kiểm tra Sản phẩm: lời giải
+                 (x² − 5x + 1) (tr. 37–38). dấu từng tích.        đầy đủ trên vở học
+                                                                  sinh.
+
+                                                                         Đánh giá nhanh,
+                                           Không sử dụng trò
+                 Lập biểu thức biểu thị                                  tổng kết các lỗi dấu
+                                           chơi; gợi mở câu hỏi
+                 diện tích phần mở rộng                                  và sót hạng tử cần
+Hoạt động 4:                               ngược: biết diện tích
+                 của mảnh vườn hoặc rút                                  tránh; giao bài tập
+Vận dụng (6                                và một cạnh thì tìm
+                 gọn biểu thức chứa phép                                 về nhà. Sản phẩm:
+phút)                                      cạnh còn lại như thế
+                 nhân đa thức rồi tính giá                               biểu thức vận dụng
+                                           nào để dẫn sang Bài
+                 trị.                                                    và phần chuẩn bị
+                                           28.
+                                                                         Bài 28.
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN   /   Dàn trang tạm tính ngoài Microsoft Word
+                                            64
+
+
+Bảng 2.12. Khái quát tiến trình dạy học Bài 28 − Tiết 2 và Tiết 3: Phép chia đa thức
+                      một biến (tích hợp Màn 5 − phần phép chia)
+
+   Hoạt động       Trọng tâm nội dung và             Tích hợp trò chơi       Vai trò giáo viên và
+  (thời lượng)           nhiệm vụ                         học tập              sản phẩm chốt
+
+               Tiết 2 ôn phép chia đơn                                    Nhắc học sinh liên
+               thức đã học ở Tiết 1 và                                    hệ với phép chia số
+                                                   Chiếu lại kết quả lưới
+               đặt câu hỏi ngược từ tích                                  tự nhiên (chia hết và
+Hoạt động 1:                                       diện tích của Màn 5
+               (x + 5) · (x − 3) = x² + 2x                                chia có dư) đã quen
+Mở đầu (5 phút                                     để nối liền hai phép
+               − 15. Tiết 3 đặt trường                                    thuộc. Sản phẩm:
+mỗi tiết)                                          toán nhân và chia đa
+               hợp tăng hệ số tự do để                                    câu hỏi khởi động
+                                                   thức.
+               xuất hiện phần dư khác                                     tương ứng của Tiết 2
+               0.                                                         và Tiết 3.
+
+                                                   Tổng 20 phút trò chơi
+                                                   chia đều hai tiết: Tiết
+                                                                             Hướng dẫn chi tiết
+                                                   2 dùng 10 phút Màn
+                                                                             cách đặt tính chia
+                                                   5 − phần phép chia
+                                                                             dọc trên bảng, nhấn
+                                                   (xem Hình 2.7b)
+                                                                             mạnh sắp xếp theo
+                                                   ghép thẻ thương cho
+                   Tiết 2: quy trình đặt tính                                lũy thừa giảm dần,
+Hoạt động 2:                                       (x² + 2x − 15) : (x +
+                   chia hết đa thức một                                      chừa trống bậc
+Hình thành                                         5) = x − 3 và nhấn
+                   biến (tr. 40–41). Tiết 3:                                 khuyết và chỉ dừng
+kiến thức mới                                      nút “Kiểm tra bằng
+                   phép chia đa thức có dư,                                  chia khi số dư bằng
+(Tiết 2: 18                                        nhân ngược”; Tiết 3
+                   đẳng thức A = B · Q + R                                   0 hoặc bậc của đa
+phút; Tiết 3: 18                                   dùng 10 phút hoàn tất
+                   và điều kiện dừng (tr.                                    thức dư nhỏ hơn bậc
+phút)                                              bước kiểm chứng
+                   42–43).                                                   của đa thức chia.
+                                                   chia có dư, chốt
+                                                                             Sản phẩm: đẳng
+                                                   Trang 5 của Sổ tay
+                                                                             thức A = B · Q + R
+                                                   Ma pháp (xem Hình
+                                                                             và kết quả hoàn
+                                                   2.2d) và làm 2 câu
+                                                                             thành Màn 5.
+                                                   kiểm tra độc lập cuối
+                                                   màn.
+
+                                                                          Soi kỹ bước trừ hai
+                 Tiết 2: làm bài chia hết
+                                                   Không dùng thêm trò đa thức từng dòng
+                 trên vở (trong đó có
+Hoạt động 3:                                       chơi trong thời gian   trong phép chia dọc
+                 Luyện tập 2, tr. 41). Tiết
+Luyện tập (Tiết                                    luyện tập viết tay để (đặc biệt khi hạng tử
+                 3: đặt tính chia có dư và
+2: 16 phút; Tiết                                   bảo đảm học sinh       mang dấu trừ). Sản
+                 tự thử lại bằng phép
+3: 16 phút)                                        thành thạo kỹ thuật    phẩm: bài đặt tính
+                 nhân ngược rồi cộng số
+                                                   đặt tính chia cột dọc. chia có kèm dòng
+                 dư.
+                                                                          kiểm tra lại.
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN    /   Dàn trang tạm tính ngoài Microsoft Word
+                                           65
+
+
+   Hoạt động       Trọng tâm nội dung và            Tích hợp trò chơi    Vai trò giáo viên và
+  (thời lượng)           nhiệm vụ                        học tập           sản phẩm chốt
+
+                                                                   Xuất tệp dữ liệu
+                  Tiết 2: tìm chiều dài                            tổng hợp cả năm
+                                             Cuối Tiết 3 chiếu
+                  cạnh còn lại khi biết diện                       màn từ Góc Giáo
+                                             nhanh biểu tượng
+Hoạt động 4:      tích hình chữ nhật và                            viên sau Tiết 3; định
+                                             hoàn thành hành trình
+Vận dụng (6       một cạnh. Tiết 3: bài                            hướng ôn tập cuối
+                                             khôi phục Đồng hồ
+phút mỗi tiết)    toán tìm hệ số để phép                           Chương VII. Sản
+                                             Toán học để khích lệ
+                  chia hết hoặc đối chiếu                          phẩm: lời giải vận
+                                             tinh thần cả lớp.
+                  bậc của đa thức dư.                              dụng và kế hoạch ôn
+                                                                   tập cá nhân.
+
+       Bên cạnh bảy tiết học trọng tâm có bảng tiến trình riêng nêu trên, sáu tiết học
+còn lại trong tổng số mười ba tiết của Chương VII được tổ chức gọn nhẹ để giữ
+đúng nhịp phân phối chương trình mà không gây quá tải thiết bị. Cụ thể, ở Tiết 1
+của Bài 25, Bài 27 và Bài 28, giáo viên chủ yếu tổ chức hình thành các khái niệm và
+quy tắc nền tảng theo sách giáo khoa, chuẩn bị điều kiện trực tiếp để học sinh thao
+tác trọn vẹn trò chơi học tập ở Tiết 2; riêng Tiết 1 của Bài 26 chỉ trích chiếu nhanh
+lượt cộng hai đa thức của Màn 4 nhằm tạo cầu nối sang lượt trừ ở Tiết 2. Đối với
+hai tiết Luyện tập chung sau Bài 26 (tr. 34–35), giáo viên dựa vào thống kê tần suất
+của sáu nhóm sai lầm đại số xuất từ Góc Giáo viên ở ba bài trước để chọn hệ thống
+bài tập giấy trọng tâm, đồng thời dành khoảng 15 phút cuối tiết tổ chức ôn tập bằng
+chế độ Đấu trường 2P hoặc Đột kích lớp. Để đối chiếu đầy đủ các bước chuyển
+giao, câu hỏi dẫn dắt, phiếu học tập và lời giải mẫu dự kiến của từng tiết học, độc
+giả theo dõi chi tiết tại Phụ lục 4.
+
+2.4.3. Một số lưu ý sư phạm khi tổ chức dạy học có sử dụng trò chơi học tập
+
+       Thứ nhất, giáo viên cần giữ vững vai trò tổ chức, dẫn dắt và chuyển hóa kiến
+thức từ thao tác trong trò chơi học tập sang kỹ năng trình bày đại số trên giấy. Như
+các tổng hợp nghiên cứu về học tập khám phá đã chỉ ra, việc để học sinh tự thử
+nghiệm hoàn toàn không có định hướng dễ dẫn tới thao tác mò mẫm và hiểu lệch
+bản chất khái niệm (Alfieri và cộng sự, 2011); do đó, hoạt động thảo luận sau lượt
+chơi do giáo viên điều phối có ý nghĩa quyết định đối với chất lượng thể chế hóa
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN   /   Dàn trang tạm tính ngoài Microsoft Word
+                                           66
+
+
+kiến thức (Wang và cộng sự, 2026). Sau khi học sinh khép lại mỗi màn chơi, giáo
+viên không chuyển ngay sang làm bài tập mà cần dừng lại khoảng ba đến năm phút
+để gọi đại diện giải thích bằng lời vì sao mình chọn phương án phản biện ở pha Hợp
+thức hóa, đối chiếu lại trang tóm tắt trong Sổ tay Ma pháp và ghi chốt kiến thức
+chuẩn xác lên bảng. Ngay sau đó, hoạt động luyện tập bắt buộc phải rời khỏi các
+gợi ý trực quan như thẻ phân màu hay bảng diện tích để học sinh tự viết tay, tự đặt
+dấu ngoặc và tự kiểm tra lại kết quả trên vở, tránh tâm lý phụ thuộc vào màn hình.
+
+       Thứ hai, giáo viên cần kiểm soát chặt chẽ quỹ thời gian của hoạt động chơi
+và tôn trọng nhịp độ suy nghĩ tự nhiên của học sinh trong giai đoạn khám phá.
+Trong mỗi tiết học 45 phút, thời lượng tương tác trực tiếp với trò chơi học tập chỉ
+nên duy trì từ 15 đến 22 phút (riêng Màn 5 được tách thành hai phần theo Bài 27 và
+Bài 28) để không lấn át khâu luyện tập viết tay và vận dụng. Đặc biệt, trong suốt
+pha Hành động, pha Phát biểu và pha Hợp thức hóa, trò chơi đã chủ động loại bỏ
+đồng hồ đếm ngược; giáo viên không nên tạo thêm áp lực thi đua tốc độ bằng cách
+thúc giục hoặc xếp hạng ai xong sớm nhất, bởi sự vội vàng dễ khiến học sinh bỏ qua
+dòng phản hồi sửa sai và bấm thử liên tiếp theo cảm tính. Với những em hoàn thành
+sớm hơn dự kiến, giáo viên có thể giao trước một bài luyện tập mở rộng trong sách
+giáo khoa hoặc mời các em hỗ trợ kiểm tra chéo bài với bạn cùng bàn trong lúc chờ
+cả lớp hoàn tất.
+
+       Thứ ba, giáo viên cần linh hoạt lựa chọn hình thức tổ chức theo điều kiện cơ
+sở vật chất thực tế của phòng học và chuẩn bị kỹ phương án kỹ thuật ngoại tuyến
+trước giờ lên lớp. Tại phòng máy tính có đủ thiết bị, học sinh có thể thao tác cá
+nhân để mỗi em tự trải nghiệm đủ bốn pha và tạo ra bộ dữ liệu quá trình học tập độc
+lập. Nếu phòng học chỉ có máy tính bảng hoặc máy tính xách tay dùng chung, hình
+thức làm việc theo cặp tỏ ra hiệu quả hơn cả, miễn là giáo viên quy định rõ hai em
+luân phiên cầm chuột hoặc chạm màn hình và phải thống nhất lý do toán học trước
+khi xác nhận đáp án. Trong trường hợp lớp học chỉ trang bị một máy tính kết nối
+máy chiếu hoặc tivi thông minh, giáo viên vẫn triển khai tốt bằng cách trình chiếu
+chung màn chơi, cho cả lớp suy nghĩ độc lập trên nháp rồi cử đại diện lên thao tác,
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN   /   Dàn trang tạm tính ngoài Microsoft Word
+                                           67
+
+
+kết hợp với chế độ Đột kích lớp ở khâu củng cố. Trước mỗi buổi dạy, giáo viên nên
+sao chép sẵn toàn bộ thư mục trò chơi vào ổ cứng máy tính, mở chạy thử trực tiếp
+trên trình duyệt mà không cần kết nối mạng, đồng thời chuẩn bị sẵn phương án dạy
+học trên bảng và phiếu giấy dự phòng trường hợp mất điện đột xuất.
+
+      Thứ tư, việc khai thác mười bốn chỉ số ghi nhận quá trình học tập trong Góc
+Giáo viên phải bảo đảm đúng mục đích đánh giá vì sự tiến bộ của người học và tuân
+thủ nguyên tắc bảo vệ quyền riêng tư theo các khuyến nghị quốc tế về đạo đức giáo
+dục (Miao và Holmes, 2023; OECD, 2026). Học sinh chỉ sử dụng mã học sinh ẩn
+danh (chẳng hạn 7A1-HS05) và tên lớp do giáo viên quy ước, tuyệt đối không nhập
+họ tên đầy đủ hay thông tin cá nhân nhạy cảm; giáo viên cần bảo mật mã PIN
+(2026) và chủ động xuất tệp dữ liệu dạng bảng sau mỗi tiết học để tránh thất lạc khi
+đổi máy tính. Khi đọc kết quả, giáo viên nên đặt song song các chỉ số quá trình như
+thời gian tự khám phá, tổng số lần thao tác chưa đúng, tần suất các nhóm sai lầm đại
+số và số lần sử dụng gợi ý với điểm kiểm tra độc lập cuối màn, mức độ tự đánh giá
+hiểu bài và mức độ hứng thú học tập để nhận diện đúng nhóm học sinh cần bồi
+dưỡng thêm. Tuyệt đối không dùng số lần thao tác sai hay số lần dùng gợi ý để trừ
+điểm thi đua, phê bình hoặc công khai bảng xếp hạng lỗi sai trước lớp, nhằm giữ
+trọn vẹn ý nghĩa của trò chơi học tập như một không gian thử sai an toàn.
+
+2.5. Kết luận Chương 2
+
+      Trên cơ sở lý luận và kết quả khảo sát thực trạng đã xác lập ở Chương 1,
+Chương 2 đã giải quyết trọng tâm nhiệm vụ thiết kế hệ thống trò chơi học tập có sự
+hỗ trợ của trí tuệ nhân tạo cho chủ đề Biểu thức đại số và đa thức một biến lớp 7.
+Trước hết, luận văn đã cụ thể hóa bốn nguyên tắc sư phạm trực tiếp, giải trình rõ
+căn cứ lựa chọn công cụ trí tuệ nhân tạo Claude theo năm tiêu chí phù hợp với điều
+kiện của giáo viên Toán phổ thông không chuyên lập trình, đồng thời chuẩn hóa
+quy trình phối hợp năm bước từ phân tích yêu cầu cần đạt, xây dựng bản mô tả yêu
+cầu sư phạm và kỹ thuật, trao đổi thiết kế nhiều lượt với Claude, kiểm thử thẩm
+định toán học đa chiều đến đóng gói học liệu độc lập. Xuyên suốt quy trình này,
+giáo viên luôn giữ quyền quyết định về tính chuẩn xác toán học và ý đồ sư phạm,
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN   /   Dàn trang tạm tính ngoài Microsoft Word
+                                           68
+
+
+trong khi trí tuệ nhân tạo đóng vai trò công cụ hỗ trợ hiện thực hóa nhanh ý tưởng
+tương tác.
+
+       Từ quy trình nêu trên, luận văn đã thiết kế và hoàn thiện sản phẩm trò chơi
+học tập Đại Chiến Đại Số − Học Viện Phép Thuật vận hành hoàn toàn ngoại tuyến
+bằng ngôn ngữ web tiêu chuẩn trên nhiều loại thiết bị lớp học. Hệ thống gồm năm
+màn chơi được sắp xếp tuyến tính theo đúng trình tự các bài học trong Chương VII
+của sách giáo khoa Toán 7, tập hai (Kết nối tri thức với cuộc sống), từ biểu thức đại
+số (Màn 1), thu gọn và xác định bậc đa thức một biến (Màn 2), nghiệm của đa thức
+một biến (Màn 3), phép cộng và phép trừ đa thức một biến (Màn 4) đến phép nhân
+và phép chia đa thức một biến (Màn 5). Mỗi màn chơi vận hành nhất quán qua bốn
+pha Hành động, Phát biểu, Hợp thức hóa và Thể chế hóa, kết hợp với Sổ tay Ma
+pháp, hai câu kiểm tra độc lập cuối màn cùng hai chế độ tổ chức tập thể là Đấu
+trường 2P và Đột kích lớp. Song song với trải nghiệm học tập, trò chơi tích hợp sẵn
+hệ thống ghi nhận tự động mười bốn chỉ số quá trình học tập trong Góc Giáo viên
+và cơ chế nhận diện, phản hồi khắc phục sáu nhóm sai lầm đại số đặc trưng của học
+sinh lớp 7.
+
+       Để bảo đảm sản phẩm được triển khai khả thi trong bối cảnh lớp học thực tế,
+Chương 2 cũng đã xây dựng phương án tích hợp tổng thể cho toàn bộ mười ba tiết
+học của chủ đề, trình bày khái quát tiến trình dạy học cho cả năm màn chơi (gắn với
+sáu kế hoạch bài dạy chi tiết tại Phụ lục 4) và đúc kết bốn lưu ý sư phạm cốt lõi về
+vai trò dẫn dắt của giáo viên, kiểm soát thời gian, tổ chức thiết bị linh hoạt và khai
+thác dữ liệu học tập an toàn. Những kết quả thiết kế và định hướng tổ chức dạy học
+này tạo nền tảng trực tiếp để tác giả tiến hành thực nghiệm sư phạm nhằm kiểm
+chứng tính khả thi và hiệu quả giáo dục của trò chơi học tập tại Công ty TNHH
+Giáo dục Tấn Thịnh trong Chương 3 tiếp theo.
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN   /   Dàn trang tạm tính ngoài Microsoft Word
+                                           69
+
+
+                 CHƯƠNG 3. THỰC NGHIỆM SƯ PHẠM
+
+3.1. Mục đích, nội dung và kế hoạch thực nghiệm sư phạm
+
+[Nhập nội dung mục này…]
+
+3.2. Công cụ đo lường và tiêu chí đánh giá kết quả thực nghiệm
+
+[Nhập nội dung mục này…]
+
+3.3. Phân tích kết quả thực nghiệm (định lượng từ dữ liệu quá trình học tập –
+kiểm tra và định tính)
+
+[Nhập nội dung mục này…]
+
+3.4. Đánh giá tính khả thi, hiệu quả và bài học kinh nghiệm
+
+[Nhập nội dung mục này…]
+
+3.5. Kết luận Chương 3
+
+[Nhập nội dung mục này…]
+
+
+
+
+BẢN XEM TRƯỚC TRÍCH ĐOẠN   /   Dàn trang tạm tính ngoài Microsoft Word
+

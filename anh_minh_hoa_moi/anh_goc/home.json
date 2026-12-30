@@ -1,0 +1,311 @@
+{
+  "body": "x\nx²\n+\n=\nx²\n−\n3\nx\n3x²\n−2x\n5\n2x²\nx³\n+\nx²\n?\nx\n+\nx²\n+\n∑\nx³\n−\nπ\nπ\n⚑\nĐột kích lớp\n⚔\nĐấu trường 2P\n✦\nTủ đồ\nGóc Giáo viên\nSổ tay\nĐẠI CHIẾN ĐẠI SỐ\n\nHỌC VIỆN PHÉP THUẬT · TOÁN 7\n\nBẮT ĐẦU TRÒ CHƠI",
+  "els": [
+    {
+      "cls": "title25",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "title-shade",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "opening-step",
+      "tag": "DIV",
+      "step": "title",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": "⚑\nĐột kích lớp\n⚔\nĐấu trường 2P\n✦\nTủ đồ\nGóc Giáo viên\nSổ tay\nĐẠI CHIẾN ĐẠI SỐ\n\nHỌC VIỆN PHÉP THUẬT · TOÁN 7\n\nBẮT ĐẦU TRÒ CHƠI"
+    },
+    {
+      "cls": "title-depth",
+      "tag": "DIV",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "title-landscape",
+      "tag": "DIV",
+      "rect": [
+        -10.27,
+        -26.62,
+        1480.47,
+        843.38
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "title-fx",
+      "tag": "CANVAS",
+      "rect": [
+        0,
+        0,
+        1440,
+        810
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "home-menu",
+      "tag": "NAV",
+      "rect": [
+        28.8,
+        11.31,
+        1382.41,
+        40
+      ],
+      "txt": "⚑\nĐột kích lớp\n⚔\nĐấu trường 2P\n✦\nTủ đồ\nGóc Giáo viên\nSổ tay"
+    },
+    {
+      "cls": "home-modes",
+      "tag": "DIV",
+      "rect": [
+        28.8,
+        11.31,
+        375.67,
+        40
+      ],
+      "txt": "⚑\nĐột kích lớp\n⚔\nĐấu trường 2P\n✦\nTủ đồ"
+    },
+    {
+      "cls": "btn home-btn",
+      "tag": "BUTTON",
+      "a": "raid",
+      "rect": [
+        28.8,
+        11.31,
+        128.77,
+        40
+      ],
+      "txt": "⚑\nĐột kích lớp"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        43.8,
+        21.52,
+        9.61,
+        19.59
+      ],
+      "txt": "⚑"
+    },
+    {
+      "cls": "btn home-btn",
+      "tag": "BUTTON",
+      "a": "duel",
+      "rect": [
+        165.56,
+        11.31,
+        144.03,
+        40
+      ],
+      "txt": "⚔\nĐấu trường 2P"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        180.56,
+        21.52,
+        10.14,
+        19.59
+      ],
+      "txt": "⚔"
+    },
+    {
+      "cls": "btn home-btn",
+      "tag": "BUTTON",
+      "a": "wardrobe",
+      "rect": [
+        317.59,
+        11.31,
+        86.88,
+        40
+      ],
+      "txt": "✦\nTủ đồ"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        332.59,
+        21.52,
+        10.86,
+        19.59
+      ],
+      "txt": "✦"
+    },
+    {
+      "cls": "title-corner",
+      "tag": "DIV",
+      "rect": [
+        1061.84,
+        11.31,
+        349.36,
+        40
+      ],
+      "txt": "Góc Giáo viên\nSổ tay"
+    },
+    {
+      "cls": "btn icon-btn",
+      "tag": "BUTTON",
+      "t": "sfx",
+      "rect": [
+        1061.84,
+        11.31,
+        40,
+        40
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn icon-btn",
+      "tag": "BUTTON",
+      "t": "music",
+      "rect": [
+        1109.84,
+        11.31,
+        40,
+        40
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "btn home-btn",
+      "tag": "BUTTON",
+      "a": "gv",
+      "rect": [
+        1157.84,
+        11.31,
+        148.13,
+        40
+      ],
+      "txt": "Góc Giáo viên"
+    },
+    {
+      "cls": "btn home-btn",
+      "tag": "BUTTON",
+      "a": "book",
+      "rect": [
+        1313.97,
+        11.31,
+        97.23,
+        40
+      ],
+      "txt": "Sổ tay"
+    },
+    {
+      "cls": "title-logo",
+      "tag": "HEADER",
+      "rect": [
+        243.49,
+        82.68,
+        940.67,
+        130.98
+      ],
+      "txt": "ĐẠI CHIẾN ĐẠI SỐ\n\nHỌC VIỆN PHÉP THUẬT · TOÁN 7"
+    },
+    {
+      "cls": "logo",
+      "tag": "H1",
+      "rect": [
+        243.49,
+        82.68,
+        940.67,
+        107.61
+      ],
+      "txt": "ĐẠI CHIẾN ĐẠI SỐ"
+    },
+    {
+      "cls": "",
+      "tag": "SPAN",
+      "rect": [
+        373.82,
+        95.21,
+        680.02,
+        97
+      ],
+      "txt": "ĐẠI CHIẾN ĐẠI SỐ"
+    },
+    {
+      "cls": "logo-sub",
+      "tag": "P",
+      "rect": [
+        408.97,
+        196.39,
+        609.69,
+        17.28
+      ],
+      "txt": "HỌC VIỆN PHÉP THUẬT · TOÁN 7"
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        408.97,
+        204.53,
+        141.42,
+        1
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "",
+      "tag": "I",
+      "rect": [
+        877.24,
+        204.53,
+        141.42,
+        1
+      ],
+      "txt": ""
+    },
+    {
+      "cls": "title-actions",
+      "tag": "DIV",
+      "rect": [
+        617.78,
+        719.86,
+        204.44,
+        49.64
+      ],
+      "txt": "BẮT ĐẦU TRÒ CHƠI"
+    },
+    {
+      "cls": "btn btn-gold opening-primary",
+      "tag": "BUTTON",
+      "a": "start",
+      "rect": [
+        617.78,
+        719.86,
+        204.44,
+        49.64
+      ],
+      "txt": "BẮT ĐẦU TRÒ CHƠI"
+    }
+  ]
+}

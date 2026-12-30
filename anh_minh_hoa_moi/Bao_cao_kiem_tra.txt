@@ -1,0 +1,50 @@
+﻿KIỂM TRA LUẬN VĂN · Mau_Luan_Van_Thac_Si_SGU_Pham_Minh_Tri.docx
+Bản sao lưu · Mau_Luan_Van_Thac_Si_SGU_Pham_Minh_Tri_backup_20261216_121536.docx
+SHA-256 bản sao lưu · 3DEAE548627F46BA717919E55296F1EF586143C80817CA5272D0FCF2679706BC
+SHA-256 bản mới · F5758AEE9EBA467CF899C9E0D57531BE739527DE6A905BEC9B760A83198D0B93
+
+anh_minh_hoa_moi\Hinh_2_1.png · 3600 × 2088 px · 15.25 cm · căn giữa, đúng tỷ lệ, gắn chú thích
+anh_minh_hoa_moi\Hinh_2_2.png · 3600 × 3868 px · 15.25 cm · căn giữa, đúng tỷ lệ, gắn chú thích
+anh_minh_hoa_moi\Hinh_2_3.png · 3600 × 1936 px · 15.25 cm · căn giữa, đúng tỷ lệ, gắn chú thích
+anh_minh_hoa_moi\Hinh_2_4.png · 3600 × 1936 px · 15.25 cm · căn giữa, đúng tỷ lệ, gắn chú thích
+anh_minh_hoa_moi\Hinh_2_5.png · 3600 × 1936 px · 15.25 cm · căn giữa, đúng tỷ lệ, gắn chú thích
+anh_minh_hoa_moi\Hinh_2_6.png · 3600 × 1936 px · 15.25 cm · căn giữa, đúng tỷ lệ, gắn chú thích
+anh_minh_hoa_moi\Hinh_2_7.png · 3600 × 1936 px · 15.25 cm · căn giữa, đúng tỷ lệ, gắn chú thích
+
+MathType · 198 → 198, giữ nguyên các đối tượng, tệp nhúng và ảnh WMF.
+OMML · 0 → 18. Công thức bổ sung dùng OMML. Lề trang và các section giữ nguyên.
+Bảng 2.4 đủ 14 chỉ số. Dòng nguồn Bảng 2.6 nghiêng, căn phải, 12 pt. Đủ 6 bảng lặp tiêu đề theo yêu cầu.
+Hà Huy Khoái ngay trước Hui. Hai nhan đề 2020 và 2022 in nghiêng. Giữ nguyên các tài liệu tham khảo.
+Đã kiểm tra 23 Heading 3 đậm nghiêng, ba tiêu đề kết chương Heading 2 và ba phụ lục Heading 1.
+Đã kiểm tra toàn văn, không còn các cụm cần loại bỏ hoặc mã tạm. Giữ nguyên phần khảo sát và các mục chờ số liệu. Các mục 2.4.2, 2.4.3 và 2.5 chưa có nội dung.
+Mục lục 3 cấp, updateFields=true. Đã liên kết 9 tên bảng và 7 tên hình với chú thích, dùng PAGEREF, dấu chấm dẫn và tab phải. Bảng 1.2 và 1.3 liên kết tới tiêu đề hiện có, chưa có số liệu.
+Word COM báo 0x80070520. Chưa xuất được PDF và chưa kiểm tra ngắt trang in. Số trang mục lục cũ chưa được xác nhận. Không điền số trang dự đoán.
+Mở bằng Microsoft Word, nhấn Ctrl + A rồi F9, chọn cập nhật toàn bộ mục lục. Nhấn Ctrl + A rồi F9 thêm một lần sau khi Word phân trang và lưu tệp.
+Đã dừng máy chủ HTTP. SHA-256 của 33 tệp game không đổi.
+
+ĐỐI CHIẾU ẢNH CHỤP VÀ LỜI VĂN MỤC 2.2
+Playwright · Microsoft Edge · 1440 × 810 · hệ số 2 · PNG 2880 × 1620
+Nhãn HUD gốc ghi “Màn n ▾”. Cột n/5 thể hiện vị trí trong năm màn, không chèn thêm chữ vào HUD.
+Màn | HUD | Sổ tay | Kiểm tra ảnh đơn
+1/5 | Màn 1 ▾ | Trang 1 | anh_goc/page1.png · Sổ tay Ma pháp: trang 1 vừa được viết
+2/5 | Màn 2 ▾ | Trang 2 | anh_goc/page2.png · Sổ tay Ma pháp: trang 2 vừa được viết
+3/5 | Màn 3 ▾ | Trang 3 | anh_goc/page3.png · Sổ tay Ma pháp: trang 3 vừa được viết
+4/5 | Màn 4 ▾ | Trang 4 | anh_goc/page4.png · Sổ tay Ma pháp: trang 4 vừa được viết
+5/5 | Màn 5 ▾ | Trang 5 | anh_goc/page5.png · Sổ tay Ma pháp: trang 5 vừa được viết
+
+Hình | Ảnh gốc | Nội dung trên ảnh | Đối chiếu lời văn và kết quả đã kiểm tra bằng Python
+2.1 | home, choose, enroll | Màn hình chính, chọn nhân vật và ghi danh | Mở đầu 2.2
+2.2a | s5.png | (x + 5) · (x − 3) | 2.2.5 · x² − 3x + 5x − 15 = x² + 2x − 15
+2.2b | words.png | NHỮNG GÌ EM ĐÃ TÌM THẤY | 2.2.5 · 6x² − 6x, x² + 2x − 15 và x − 3
+2.2c | r5.png | “Nhân (x + 2)(x + 3) chỉ cần lấy đầu nhân đầu, cuối nhân cuối là được x² + 6.” | 2.2.5 · Bổ sung 3x và 2x để được x² + 5x + 6
+2.2d | page5.png | Sổ tay Ma pháp: trang 5 | 2.2.5 · A = B · Q + R, bậc của dư khác 0 nhỏ hơn bậc của đa thức chia
+2.3a | s1.png | Khiên Golem bằng 2 lần x rồi bớt 6. | 2.2.1 · x = −6, 2 · (−6) − 6 = −18
+2.3b | r1.png | “Khi x = −3, giá trị của x² + 2x là −3² + 2·(−3) = −9 − 6 = −15.” | 2.2.1 · (−3)² + 2 · (−3) = 9 − 6 = 3
+2.4a | s2.png | 5x² − 3x + x² + 7x − 2 − 2 | 2.2.2 · 6x² + 4x − 4
+2.4b | r2.png | “Đa thức 3x² + 2x² − 5x² + 4x − 1 có bậc là 2 vì có hạng tử 3x².” | 2.2.2 · 4x − 1, bậc 1
+2.5a | s3.png | P(x) = 3x + 3 | 2.2.3 · P(−6) = 3 · (−6) + 3 = −15 ≠ 0, P(−1) = 0
+2.5b | r3.png | “Muốn tìm nghiệm của P(x) = 2x − 6, ta thay x = 0 được P(0) = −6, vậy −6 là nghiệm.” | 2.2.3 · P(0) = −6, P(3) = 0, nghiệm là 3
+2.6a | flip.png | (4x² − 5x + 3) − (−4x² + 5x − 4) | 2.2.4 · 4x² − 5x + 3 + 4x² − 5x + 4 = 8x² − 10x + 7
+2.6b | r4.png | “Bỏ dấu ngoặc ở (4x² + 2x) − (x² − 3x + 5), chỉ cần đổi dấu hạng tử đầu thành 4x² + 2x − x² − 3x + 5.” | 2.2.4 · −x² + 3x − 5 sau đổi dấu, hiệu là 3x² + 5x − 5
+2.7a | mul0.png | 2x · (3x − 3) | 2.2.5 · 6x² − 6x
+2.7b | div.png | (x² + 2x − 15) : (x + 5) | 2.2.5 · x − 3, dư 0

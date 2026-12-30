@@ -1,0 +1,278 @@
+﻿ĐỐI CHIẾU ẢNH CHỤP VÀ LỜI VĂN MỤC 2.2
+Playwright · Microsoft Edge · 1440 × 810 · hệ số 2 · PNG 2880 × 1620
+Nhãn HUD gốc ghi “Màn n ▾”. Cột n/5 thể hiện vị trí trong năm màn, không chèn thêm chữ vào HUD.
+Màn | HUD | Sổ tay | Kiểm tra ảnh đơn
+1/5 | Màn 1 ▾ | Trang 1 | anh_goc/page1.png · Sổ tay Ma pháp: trang 1 vừa được viết
+2/5 | Màn 2 ▾ | Trang 2 | anh_goc/page2.png · Sổ tay Ma pháp: trang 2 vừa được viết
+3/5 | Màn 3 ▾ | Trang 3 | anh_goc/page3.png · Sổ tay Ma pháp: trang 3 vừa được viết
+4/5 | Màn 4 ▾ | Trang 4 | anh_goc/page4.png · Sổ tay Ma pháp: trang 4 vừa được viết
+5/5 | Màn 5 ▾ | Trang 5 | anh_goc/page5.png · Sổ tay Ma pháp: trang 5 vừa được viết
+
+Hình | Ảnh gốc | Nội dung trên ảnh | Đối chiếu lời văn và kết quả đã kiểm tra bằng Python
+2.1 | home, choose, enroll | Màn hình chính, chọn nhân vật và ghi danh | Mở đầu 2.2
+2.2a | s5.png | (x + 5) · (x − 3) | 2.2.5 · x² − 3x + 5x − 15 = x² + 2x − 15
+2.2b | words.png | NHỮNG GÌ EM ĐÃ TÌM THẤY | 2.2.5 · 6x² − 6x, x² + 2x − 15 và x − 3
+2.2c | r5.png | “Nhân (x + 2)(x + 3) chỉ cần lấy đầu nhân đầu, cuối nhân cuối là được x² + 6.” | 2.2.5 · Bổ sung 3x và 2x để được x² + 5x + 6
+2.2d | page5.png | Sổ tay Ma pháp: trang 5 | 2.2.5 · A = B · Q + R, bậc của dư khác 0 nhỏ hơn bậc của đa thức chia
+2.3a | s1.png | Khiên Golem bằng 2 lần x rồi bớt 6. | 2.2.1 · x = −6, 2 · (−6) − 6 = −18
+2.3b | r1.png | “Khi x = −3, giá trị của x² + 2x là −3² + 2·(−3) = −9 − 6 = −15.” | 2.2.1 · (−3)² + 2 · (−3) = 9 − 6 = 3
+2.4a | s2.png | 5x² − 3x + x² + 7x − 2 − 2 | 2.2.2 · 6x² + 4x − 4
+2.4b | r2.png | “Đa thức 3x² + 2x² − 5x² + 4x − 1 có bậc là 2 vì có hạng tử 3x².” | 2.2.2 · 4x − 1, bậc 1
+2.5a | s3.png | P(x) = 3x + 3 | 2.2.3 · P(−6) = 3 · (−6) + 3 = −15 ≠ 0, P(−1) = 0
+2.5b | r3.png | “Muốn tìm nghiệm của P(x) = 2x − 6, ta thay x = 0 được P(0) = −6, vậy −6 là nghiệm.” | 2.2.3 · P(0) = −6, P(3) = 0, nghiệm là 3
+2.6a | flip.png | (4x² − 5x + 3) − (−4x² + 5x − 4) | 2.2.4 · 4x² − 5x + 3 + 4x² − 5x + 4 = 8x² − 10x + 7
+2.6b | r4.png | “Bỏ dấu ngoặc ở (4x² + 2x) − (x² − 3x + 5), chỉ cần đổi dấu hạng tử đầu thành 4x² + 2x − x² − 3x + 5.” | 2.2.4 · −x² + 3x − 5 sau đổi dấu, hiệu là 3x² + 5x − 5
+2.7a | mul0.png | 2x · (3x − 3) | 2.2.5 · 6x² − 6x
+2.7b | div.png | (x² + 2x − 15) : (x + 5) | 2.2.5 · x − 3, dư 0
+
+Bản chép từ giao diện lúc chụp, giữ cả các phương án nhiễu. Các nhận định của thủ lĩnh cần được phản biện.
+
+2.2a · s5.png
+BIA ĐÁ THỬ THÁCH
+(x + 5) · (x − 3)
+
+Khám phá 2/3. Mỗi phép tính trên bia là diện tích một tấm đồng chia thành nhiều ô. Hãy tìm diện tích từng ô, hoặc cạnh còn thiếu của tấm đồng.
+
+Gợi ý
+x
+−3
+x
+?
+?
+5
+?
+?
+
+Ô được chọn nằm ở hàng x và cột x. Diện tích của ô là:
+
+x²
+x
+−x²
+2x²
+
+2.2b · words.png
+NHỮNG GÌ EM ĐÃ TÌM THẤY
+2x · (3x − 3) = 6x² − 6x
+(x + 5) · (x − 3) = x² + 2x − 15
+(x² + 2x − 15) : (x + 5) = x − 3
+
+Em đã nhận ra điều gì? Ghép các mảnh chữ thành quy luật để phá vỡ lá chắn.
+
+Muốn nhân hai đa thức, ta nhân … của đa thức này với … của đa thức kia (nhân hệ số, … số mũ), rồi … các tích. Phép chia đa thức dừng lại khi … của đa thức dư … bậc của đa thức chia.
+hạng tử đầu
+nhân
+nhỏ hơn
+bằng
+lớn hơn
+hệ số
+từng hạng tử
+cộng lại
+bậc
+cộng
+mỗi hạng tử
+Phát biểu quy luật
+
+2.2c · r5.png
+THỦ LĨNH LÒ LUYỆN GIẢ KIM TUYÊN BỐ
+“Nhân (x + 2)(x + 3) chỉ cần lấy đầu nhân đầu, cuối nhân cuối là được x² + 6.”
+
+Kiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng.
+
+Đúng, vì chỉ cần nhân các hạng tử cùng bậc ở hai ngoặc với nhau.
+Sai, vì còn thiếu x·3 = 3x, nên kết quả là x² + 3x + 6.
+Sai, vì bỏ sót hai tích chéo 3x và 2x; kết quả đúng là x² + 5x + 6.
+
+2.2d · page5.png
+Sổ tay Ma pháp: trang 5 vừa được viết
+Trang 1
+Trang 2
+Trang 3
+Trang 4
+Trang 5
+mới
+🏅 Huy hiệu 4/8
+Trang mới
+TRANG 5 · BÍ KÍP CỔ NGỮ MÀN 5
+Nhân, chia đa thức một biến
+Nhân đơn thức: nhân hệ số với hệ số, cộng số mũ của biến.
+Nhân hai đa thức: nhân từng hạng tử của đa thức này với từng hạng tử của đa thức kia rồi cộng các tích (bảng ô diện tích giúp không sót tích chéo).
+Chia đơn thức: chia hệ số, trừ số mũ của biến. Chia đa thức cho đơn thức: chia từng hạng tử rồi cộng các thương.
+Chia đa thức cho đa thức: đặt tính, mỗi bước lấy hạng tử bậc cao nhất chia cho hạng tử bậc cao nhất, rồi nhân ngược và trừ.
+Phép chia có dư: A = B · Q + R. Phép chia dừng khi bậc của R nhỏ hơn bậc của B.
+(x + 2)(x + 3) = x² + 5x + 6; (2x² + 5x + 4) : (x + 2) được thương 2x + 1, dư 2
+Cẩn thận: Sót tích chéo: (x + 2)(x + 3) không phải x² + 6. Chia chưa dừng đúng lúc: thương 2x, dư x + 4 chưa xong vì bậc của dư (1) chưa nhỏ hơn bậc của x + 2 (1).
+Làm bài kiểm tra
+
+2.3a · s1.png
+BIA ĐÁ THỬ THÁCH
+Khiên Golem bằng 2 lần x rồi bớt 6.
+x = −6
+
+Khám phá 1/2. Lõi phép thuật hiện giá trị của x và nó đổi sau mỗi lượt. Hãy tìm cách phá khiên dù x thay đổi.
+
+Gợi ý
+
+Golem đang có x = −6. Chọn thẻ số bằng sức mạnh của khiên.
+
+24
+thẻ số
+−6
+thẻ số
+−18
+thẻ số
+6
+thẻ số
+
+2.3b · r1.png
+GOLEM ĐÁ CỔ NGỮ TUYÊN BỐ
+“Khi x = −3, giá trị của x² + 2x là −3² + 2·(−3) = −9 − 6 = −15.”
+
+Kiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng.
+
+Đúng, vì bình phương một số âm vẫn là số âm nên (−3)² = −9.
+Sai, vì (−3)² = 9 và 2·(−3) = 6 nên kết quả là 15.
+Sai, vì (−3)² = 9 nên giá trị đúng là 9 − 6 = 3.
+
+2.4a · s2.png
+BIA ĐÁ THỬ THÁCH
+5x² − 3x + x² + 7x − 2 − 2
+
+Khám phá 1/2. Sáu thẻ đang bay rời rạc. Kéo một thẻ thả lên thẻ khác, xem thẻ nào gộp được với nhau.
+
+Gợi ý
+5x²
+bậc 2
+−3x
+bậc 1
+x²
+bậc 2
+7x
+bậc 1
+−2
+hằng số
+−2
+hằng số
+
+Kéo một thẻ thả lên thẻ khác (hoặc chạm hai thẻ lần lượt) để gộp chúng.
+
+2.4b · r2.png
+PHÁP SƯ HỖN LOẠN TUYÊN BỐ
+“Đa thức 3x² + 2x² − 5x² + 4x − 1 có bậc là 2 vì có hạng tử 3x².”
+
+Kiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng.
+
+Đúng, vì chỉ cần tìm số mũ lớn nhất trong các hạng tử ban đầu.
+Sai, vì 3x² + 2x² = 5x⁴ nên đa thức có bậc là 4.
+Sai, vì phải thu gọn trước: 3x² + 2x² − 5x² = 0, đa thức còn 4x − 1 nên có bậc là 1.
+
+2.5a · s3.png
+BIA ĐÁ THỬ THÁCH
+P(x) = 3x + 3
+Gợi ý
+Tại x = −6, P(−6) = −15 ≠ 0 → Ấn chú chưa về 0! P(−6) = 3 · (−6) + 3 = −15
+P(x)
+−15
+P(−6) = 3 · (−6) + 3 = −15≠ 0
+5
+1
+−4
+0
+−6
+3
+−1
+
+2.5b · r3.png
+ĐẠI MA VƯƠNG ZERO TUYÊN BỐ
+“Muốn tìm nghiệm của P(x) = 2x − 6, ta thay x = 0 được P(0) = −6, vậy −6 là nghiệm.”
+
+Kiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng.
+
+Sai, vì phải chọn x = 0 làm nghiệm để hạng tử 2x bằng 0.
+Đúng, vì giá trị của đa thức khi thay x = 0 chính là nghiệm của đa thức.
+Sai, vì nghiệm là giá trị của x làm P(x) = 0; ở đây P(3) = 2·3 − 6 = 0 nên x = 3 mới là nghiệm.
+
+2.6a · flip.png
+BIA ĐÁ THỬ THÁCH
+(4x² − 5x + 3) − (−4x² + 5x − 4)
+
+Khám phá 2/2. Hai đa thức bị Kỵ Sĩ Gương nhốt vào hai bên tấm gương. Hãy tìm cách ghép chúng lại sao cho Gương Thử Số không còn lệch.
+
+Gợi ý
+P(x) =
+4x²
+cố định
+−5x
+cố định
+3
+cố định
+− Q(x) = − (
+4x²
+đã đảo dấu
+−5x
+đã đảo dấu
+4
+đã đảo dấu
+)
+
+Sau khi bỏ ngoặc: 4x² − 5x + 3 + 4x² − 5x + 4
+
+Phá ngoặc
+
+Chạm từng thẻ trong ngoặc để giữ nguyên hoặc đảo dấu qua gương.
+
+2.6b · r4.png
+KỴ SĨ GƯƠNG ĐẢO CHIỀU TUYÊN BỐ
+“Bỏ dấu ngoặc ở (4x² + 2x) − (x² − 3x + 5), chỉ cần đổi dấu hạng tử đầu thành 4x² + 2x − x² − 3x + 5.”
+
+Kiểm tra lập luận của Thủ lĩnh · Chọn nhận xét có lý do đúng.
+
+Sai, vì trước ngoặc có dấu trừ nên phải đổi dấu tất cả hạng tử trong ngoặc thành −x² + 3x − 5.
+Đúng, vì dấu trừ trước ngoặc chỉ tác động đến x² đứng ngay sau nó.
+Sai, vì chỉ các hạng tử chứa x đổi dấu, nên trong ngoặc thành −x² + 3x + 5.
+
+2.7a · mul0.png
+BIA ĐÁ THỬ THÁCH
+2x · (3x − 3)
+
+Khám phá 1/3. Mỗi phép tính trên bia là diện tích một tấm đồng chia thành nhiều ô. Hãy tìm diện tích từng ô, hoặc cạnh còn thiếu của tấm đồng.
+
+Gợi ý
+3x
+−3
+2x
+?
+?
+
+Ô được chọn nằm ở hàng 2x và cột 3x. Diện tích của ô là:
+
+6x²
+6x
+−6x²
+5x²
+
+2.7b · div.png
+BIA ĐÁ THỬ THÁCH
+(x² + 2x − 15) : (x + 5)
+
+Khám phá 3/3. Mỗi phép tính trên bia là diện tích một tấm đồng chia thành nhiều ô. Hãy tìm diện tích từng ô, hoặc cạnh còn thiếu của tấm đồng.
+
+Gợi ý
+?
+x + 5
+x² + 2x − 15
+diện tích
+Thương
+x²
+bậc 2
+−3
+hằng số
+−3x
+bậc 1
+−2
+hằng số
+x
+bậc 1
+−x
+bậc 1
+Kiểm tra bằng nhân ngược
+Làm lại

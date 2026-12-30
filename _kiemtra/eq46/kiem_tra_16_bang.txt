@@ -1,0 +1,1222 @@
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                      1
+
+
+
+
+                 DANH MỤC CÁC KÝ HIỆU, CÁC CHỮ VIẾT TẮT
+
+  STT              Chữ viết tắt                                    Viết đầy đủ
+
+    1       AI                              Trí tuệ nhân tạo (Artificial Intelligence)
+
+    2       CTGDPT                          Chương trình giáo dục phổ thông
+
+    3       ĐC                              Đối chứng
+
+    4       GV                              Giáo viên
+
+    5       HS                              Học sinh
+
+    6       THCS                            Trung học cơ sở
+
+    7       TN                              Thực nghiệm
+
+    8       TNHH                            Trách nhiệm hữu hạn
+
+                        Bảng 1.1. Nội dung và yêu cầu cần đạt chủ đề
+     Biểu thức đại số và đa thức một biến lớp 7 (Bộ Giáo dục và Đào tạo, 2018)
+
+        Nội dung                                       Yêu cầu cần đạt
+
+                            Nhận biết được biểu thức số; nhận biết được biểu thức đại
+Biểu thức đại số
+                            số; tính được giá trị của một biểu thức đại số.
+
+                            Nhận biết được định nghĩa đa thức một biến; nhận biết được
+                            cách biểu diễn đa thức một biến; xác định được bậc của đa
+                            thức một biến; tính được giá trị của đa thức khi biết giá trị
+Đa thức một biến            của biến; nhận biết được khái niệm nghiệm của đa thức một
+                            biến; thực hiện được các phép tính cộng, trừ, nhân, chia
+                            trong tập hợp các đa thức một biến và vận dụng được các
+                            tính chất của phép tính trong tính toán.
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /    DÀN TRANG MÔ PHỎNG                                         2
+
+
+
+
+   Bảng 2.1. Tiêu chí đánh giá và căn cứ lựa chọn công cụ trí tuệ nhân tạo Claude
+                                   hỗ trợ thiết kế trò chơi học tập
+
+            Tiêu chí                                                 Mức độ đáp ứng của công
+ STT                          Yêu cầu đặt ra của đề tài
+            lựa chọn                                                            cụ Claude
+
+                                                                    Ghi nhớ và xử lý tốt nội
+          Bám sát          Giữ nhất quán 5 màn chơi,
+                                                                    dung trao đổi dài, đọc trực
+          bản mô tả        tiến trình 4 pha tình huống dạy
+    1                                                               tiếp tệp hướng dẫn cố định
+          yêu cầu sư       học và 6 nhóm lỗi sai xuyên
+                                                                    qua nhiều lượt chỉnh sửa liên
+          phạm dài         suốt quá trình xây dựng
+                                                                    tiếp
+
+                                                                    Viết mã quy tắc toán học cố
+          Độ chính         Xử lý chuẩn đa thức một biến,
+                                                                    định rõ ràng, dễ tách riêng
+          xác trong        nhận diện biểu thức đúng giá
+    2                                                               phần xử lý toán học để giáo
+          xử lý toán       trị nhưng chưa thu gọn, phân
+                                                                    viên kiểm tra kỹ các trường
+          học              biệt chính xác 6 nhóm lỗi sai
+                                                                    hợp dễ gây sai sót
+
+                                                                    Tạo được hệ thống tệp
+                           Chạy 100% không cần
+          Khả năng                                                  HTML/CSS/JavaScript
+                           Internet, không dùng tài khoản
+          chạy độc                                                  thuần gọn nhẹ, không phụ
+    3                      học sinh, tự tạo âm thanh và
+          lập và an                                                 thuộc thư viện trực tuyến
+                           hình ảnh gọn nhẹ trên trình
+          toàn                                                      hay kết nối trí tuệ nhân tạo
+                           duyệt
+                                                                    khi chơi
+
+                                                                    Hỗ trợ làm việc trực tiếp trên
+          Thuận tiện       Cho phép sửa lỗi ở từng màn
+                                                                    các tệp mã nguồn tách biệt
+          chỉnh sửa        chơi hoặc giao diện mà không
+    4                                                               theo từng phần chức năng,
+          từng phần        làm ảnh hưởng đến phần toán
+                                                                    dễ đối chiếu và kiểm soát
+          riêng            học của các màn còn lại
+                                                                    thay đổi
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /    DÀN TRANG MÔ PHỎNG                                           3
+
+
+
+
+            Tiêu chí                                                 Mức độ đáp ứng của công
+ STT                          Yêu cầu đặt ra của đề tài
+            lựa chọn                                                            cụ Claude
+
+                           Giáo viên không chuyên lập               Tiếp nhận tốt yêu cầu bằng
+          Mức độ
+                           trình có thể điều phối bằng              tiếng Việt, giải thích mạch
+          phù hợp
+    5                      ngôn ngữ sư phạm tiếng Việt              lạc cách vận hành để giáo
+          với giáo
+                           tự nhiên kèm bản mô tả rõ                viên giữ quyền kiểm soát
+          viên Toán
+                           ràng                                     chuyên môn
+
+        Bảng 2.2. Quy trình năm bước ứng dụng công cụ trí tuệ nhân tạo Claude
+                                   hỗ trợ thiết kế trò chơi học tập
+
+             Nội dung        Vai trò chủ đạo Vai trò hỗ trợ của công                       Sản phẩm
+  Bước
+             thực hiện         của giáo viên                 cụ Claude                      đầu ra
+
+                            Chia nhỏ 5 mạch
+            Phân tích                                                                 Khung kịch
+                            kiến thức, xác
+            yêu cầu                                 Không tham gia (hoặc              bản sư phạm 5
+                            định 6 nhóm sai
+            cần đạt và                              chỉ gợi mở thêm ý tưởng màn chơi và
+    1                       lầm, xây dựng
+            xây dựng                                bối cảnh nếu giáo viên            bảng đối chiếu
+                            cốt truyện và 4
+            kịch bản sư                             yêu cầu)                          6 nhóm sai
+                            pha tình huống
+            phạm                                                                      lầm
+                            dạy học
+
+            Xây dựng        Soạn thảo và cố                                           Bản mô tả yêu
+            bản mô tả       định các yêu cầu                                          cầu sư phạm –
+                                                    Rà soát tính đầy đủ của
+            yêu cầu sư toán học, giao                                                 kỹ thuật chuẩn
+    2                                               bản mô tả kỹ thuật theo
+            phạm và         diện, dữ liệu và                                          dùng chung
+                                                    yêu cầu giáo viên
+            kỹ thuật        lộ trình làm từng                                         xuyên suốt dự
+            chuẩn hóa       phần                                                      án
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                             4
+
+
+
+
+             Nội dung        Vai trò chủ đạo Vai trò hỗ trợ của công                       Sản phẩm
+  Bước
+             thực hiện         của giáo viên                 cụ Claude                      đầu ra
+
+                                                                                      Bản thử
+            Thiết kế và Điều phối từng              Viết mã HTML/CSS/
+                                                                                      nghiệm trò
+            lập trình       lượt làm việc,          JavaScript tách biệt theo
+                                                                                      chơi học tập
+            qua nhiều       cung cấp ví dụ          từng phần chức năng,
+    3                                                                                 hoàn chỉnh
+            lượt theo       toán học chuẩn          cài đặt quy tắc toán học
+                                                                                      theo từng màn
+            từng phần       và phản hồi sửa         cố định và giao diện
+                                                                                      chơi và chức
+            chức năng       đổi sau mỗi bước trực quan
+                                                                                      năng
+
+                            Kiểm tra kỹ các
+                                                                                      Phiên bản trò
+            Kiểm thử        trường hợp toán         Chỉnh sửa cục bộ mã
+                                                                                      chơi học tập
+            đa chiều,       học đặc biệt, thử       nguồn theo đúng danh
+                                                                                      đã qua thẩm
+            thẩm định       nghiệm 6 lỗi sai,       mục lỗi giáo viên phát
+    4                                                                                 định, không
+            toán học và đánh giá độ vừa             hiện
+                                                                                      còn lỗi toán
+            chỉnh sửa       sức và kiểm tra         (quay lại Bước 3 nếu
+                                                                                      học và kỹ
+            lặp             chạy không cần          chưa đạt)
+                                                                                      thuật
+                            mạng
+
+                            Đóng gói tệp
+                                                                                      Bộ học liệu trò
+            Đóng gói        chạy độc lập,
+                                                    Hỗ trợ chuẩn hóa định             chơi học tập
+            học liệu và soạn kế hoạch
+                                                    dạng bảng xuất dữ liệu            hoàn chỉnh
+    5       hoàn thiện      bài dạy và cách
+                                                    và tài liệu hướng dẫn sử kèm kế hoạch
+            phương án khai thác bảng
+                                                    dụng                              bài dạy minh
+            dạy học         dữ liệu quá trình
+                                                                                      họa
+                            học tập
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                          5
+
+
+
+
+Bảng 2.3. Tổng hợp cấu trúc năm màn chơi và tiến trình bốn pha trong trò chơi Đại
+                                            Chiến Đại Số
+
+  Màn chơi        Kiến thức trọng            Thao tác pha Hành                Nội dung phản biện
+ và nhân vật           tâm lớp 7                       động                  ở pha Hợp thức hóa
+
+                                          Tính giá trị khi       đổi liên
+    Màn 1:                                                                   Bác bỏ lỗi tính sai lũy
+                  Biểu thức đại số tục trên Gương Thử Số
+  Golem Đá                                                                   thừa số âm
+                  và tính giá trị         rồi ghép biểu thức tổng
+   Cổ Ngữ
+                                          quát
+
+                                                                             Bác bỏ lỗi đọc bậc
+    Màn 2:        Đơn thức, đa            Kéo − thả 6 thẻ đơn thức
+                                                                             của đa thức khi chưa
+   Pháp Sư        thức một biến,          phân màu theo bậc để tự
+                                                                             thu gọn hết hạng tử
+  Hỗn Loạn        thu gọn và bậc          gộp hạng tử đồng dạng
+                                                                             bậc cao
+
+                                          Chọn từng viên ngọc số
+ Màn 3: Đại                                                                  Bác bỏ lỗi nhầm
+                  Nghiệm của đa           thế vào          để quan sát
+  Ma Vương                                                                   nghiệm của đa thức
+                  thức một biến           trực tiếp              và
+     Zero                                                                    với giá trị
+
+                  Cộng, trừ đa            Phá ngoặc giữ dấu hoặc             Bác bỏ lỗi chỉ đổi dấu
+  Màn 4: Kỵ
+                  thức một biến và đảo dấu toàn bộ thẻ sau                   hạng tử đầu mà quên
+  Sĩ Gương
+                  quy tắc dấu             dấu trừ rồi gộp thẻ cùng           đổi dấu các hạng tử
+  Đảo Chiều
+                  ngoặc                   bậc                                sau trong ngoặc
+
+ Màn 5: Thủ                               Điền từng ô bảng diện
+                                                                             Bác bỏ lỗi bỏ sót hai
+   Lĩnh Lò        Nhân, chia đa           tích (nhân); ghép thẻ
+                                                                             tích chéo khi nhân hai
+  Luyện Giả       thức một biến           thương và kiểm tra bằng
+                                                                             đa thức
+      Kim                                 nhân ngược (chia)
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /    DÀN TRANG MÔ PHỎNG                                        6
+
+
+
+
+             Bảng 2.4. Cấu trúc mười bốn chỉ số ghi nhận quá trình học tập
+                           trong trò chơi học tập Đại Chiến Đại Số
+
+           Tên chỉ số dữ            Cách thức ghi nhận tự                 Ý nghĩa sư phạm và
+ STT
+                  liệu                         động                             nghiên cứu
+
+                                Mã học sinh ẩn danh do                 Theo dõi tiến bộ của từng
+    1     Mã học sinh           người học nhập ở màn hình              cá nhân qua năm màn chơi
+                                mở đầu                                 mà vẫn bảo mật thông tin
+
+                                                                       Phân nhóm dữ liệu theo
+                                Tên lớp học của người học
+    2     Tên lớp                                                      lớp thực nghiệm khi tổng
+                                (ví dụ: 7A1)
+                                                                       hợp kết quả
+
+                                                                       Đối chiếu mức độ tiếp thu
+          Thứ tự màn            Số thứ tự màn chơi từ 1 đến
+    3                                                                  theo từng đơn vị kiến thức
+          chơi                  5
+                                                                       của chủ đề
+
+                                                                       Xác định đúng buổi học
+          Thời điểm             Ngày và giờ kết thúc lượt
+    4                                                                  trên lớp và sắp xếp trình
+          hoàn thành            chơi
+                                                                       tự các lần chơi lại
+
+                                                                       Phản ánh mức độ chủ
+                                Số giây tính từ lúc bắt đầu
+          Thời gian tự                                                 động và thời gian cần thiết
+    5                           đến khi hoàn tất pha Hành
+          khám phá                                                     để học sinh tự tìm ra quy
+                                động
+                                                                       luật
+
+          Tổng thời gian                                               Giúp giáo viên ước lượng
+                                Tổng số giây hoàn thành trọn
+    6     hoàn thành                                                   quỹ thời gian phù hợp khi
+                                vẹn cả bốn pha của màn chơi
+          màn chơi                                                     tổ chức hoạt động trên lớp
+
+          Tổng số lần           Tổng số lần học sinh thao tác Cho biết mức độ gặp khó
+    7     thao tác chưa         hoặc chọn phương án chưa               khăn chung của học sinh
+          đúng                  đúng trong màn chơi                    trước nội dung đại số mới
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                          7
+
+
+
+
+           Tên chỉ số dữ           Cách thức ghi nhận tự                  Ý nghĩa sư phạm và
+ STT
+                  liệu                         động                             nghiên cứu
+
+                                                                       Xác định chính xác dạng
+          Tần suất các          Số lần mắc cụ thể của từng
+                                                                       sai lầm cốt lõi mà từng
+    8     nhóm sai lầm          nhóm trong sáu nhóm sai lầm
+                                                                       học sinh hoặc cả lớp đang
+          đại số                đại số đặc trưng
+                                                                       vướng phải
+
+                                                                       Phân biệt học sinh tự giải
+                                Tổng số lần học sinh nhấn
+          Số lần sử dụng                                               quyết vấn đề với học sinh
+    9                           nút Gợi ý trong suốt màn
+          gợi ý                                                        cần nhiều hỗ trợ từng
+                                chơi
+                                                                       bước
+
+                                                                       Đánh giá khả năng chuyển
+          Kết quả phát          Ghi nhận học sinh có hoàn
+                                                                       hóa trải nghiệm thao tác
+   10     biểu quy tắc          thành đúng pha Phát biểu
+                                                                       thành quy tắc toán học
+          lần đầu               ngay lần đầu hay không
+                                                                       bằng lời
+
+                                                                       Đo lường khả năng vận
+          Điểm kiểm tra Điểm số hai câu hỏi độc lập
+                                                                       dụng kiến thức mới sang
+   11     độc lập cuối          cuối màn (thang 0 đến 2
+                                                                       bài tập thuần túy sau khi
+          màn                   điểm, không có gợi ý)
+                                                                       chơi
+
+          Thời gian làm         Số giây học sinh hoàn thành            Hỗ trợ đánh giá mức độ
+   12     bài kiểm tra          hai câu hỏi kiểm tra độc lập           thành thạo và sự tự tin khi
+          cuối màn              cuối màn                               vận dụng quy tắc vừa học
+
+          Mức độ tự             Mức độ học sinh tự nhận xét            Đối chiếu cảm nhận chủ
+   13     đánh giá hiểu         về sự hiểu bài ngay sau màn            quan của học sinh với kết
+          bài                   chơi (thang 1 đến 5)                   quả kiểm tra thực tế
+
+                                Mức độ học sinh tự đánh giá            Đánh giá tác động của trò
+          Mức độ hứng           sự hào hứng, thích thú sau             chơi học tập đến thái độ,
+   14
+          thú học tập           khi hoàn thành màn chơi                động lực và hứng thú học
+                                (thang 1 đến 5)                        môn Toán
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG             /       DÀN TRANG MÔ PHỎNG                                      8
+
+
+
+
+         Bảng 2.5. Cơ chế nhận diện và phản hồi khắc phục sáu nhóm sai lầm
+                                         đại số trong trò chơi học tập
+
+                                                             Màn
+           Tên nhóm           Biểu hiện sai lầm              chơi        Cơ chế phản hồi và định
+ STT
+             sai lầm                     phổ biến            phát            hướng khắc phục
+                                                             hiện
+
+                                                                         Thẻ bị đẩy bật trở lại vị trí
+                           Gộp hai hạng tử khác
+          Gộp các                                                        cũ, làm nổi bật màu sắc
+                           phần biến hoặc khác
+          hạng tử                                           Màn 2        khác nhau theo bậc của
+    1                      bậc
+          không                                             Màn 4        biến và nhắc chỉ được gộp
+                           (ví dụ gộp               với
+          đồng dạng                                                      các hạng tử có cùng phần
+                                     )
+                                                                         biến
+
+          Cộng dồn         Cộng thêm số mũ thay                          Giữ nguyên thẻ phần biến
+          số mũ khi        vì giữ nguyên phần                               , tách riêng phép cộng
+                                                            Màn 2
+    2     cộng, trừ        biến                                          hai hệ số và nhắc quy tắc
+                                                            Màn 4
+          hạng tử          (ví dụ viết                                   giữ nguyên phần biến khi
+          đồng dạng                             )                        thu gọn
+
+                                                                         Dẫn dắt học sinh thu gọn
+          Xác định                                                       trước qua bước phản biện
+                           Chọn ngay số mũ lớn
+          bậc của đa                                                     lập luận của Thủ lĩnh
+                           nhất nhìn thấy mà bỏ
+    3     thức khi                                          Màn 2        (chẳng hạn
+                           qua các hạng tử triệt
+          chưa thu                                                                            ), giúp
+                           tiêu nhau
+          gọn                                                            thấy rõ bậc thực sự của đa
+                                                                         thức
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                           9
+
+
+
+
+                                                            Màn
+           Tên nhóm           Biểu hiện sai lầm             chơi       Cơ chế phản hồi và định
+ STT
+             sai lầm               phổ biến                 phát            hướng khắc phục
+                                                            hiện
+
+                                                                       Khóa thao tác gộp cho tới
+          Quên đổi
+                           Chỉ đổi dấu hạng tử                         khi học sinh đổi dấu đủ
+          dấu khi bỏ
+                           đầu tiên, giữ nguyên                        từng thẻ trong ngoặc; tô
+    4     dấu ngoặc                                        Màn 4
+                           dấu các hạng tử phía                        sáng các thẻ chưa đổi dấu
+          có dấu trừ
+                           sau trong ngoặc                             để học sinh tự nhận ra quy
+          đứng trước
+                                                                       tắc đổi dấu đồng loạt
+
+                                                                       Lưới diện tích hiển thị bốn
+          Bỏ sót các       Nhân từng cặp hạng tử
+                                                                       ô rõ rệt bắt buộc điền đủ
+          tích chéo        tương ứng
+    5                                                      Màn 5       từng tích riêng lẻ; ở pha
+          khi nhân         (ví dụ viết
+                                                                       Hợp thức hóa yêu cầu chỉ
+          đa thức                                     )
+                                                                       rõ hai tích chéo bị bỏ sót
+
+                                                                       Hiển thị ngay phép thế số
+          Nhầm lẫn         Nhầm nghiệm với giá                         cụ thể cho thấy kết quả
+          khái niệm        trị của đa thức tại                         khác      nên phong ấn
+    6                                                      Màn 3
+          nghiệm                   hoặc chọn số                        không vỡ; củng cố điều
+          của đa thức làm cho                                          kiện nghiệm là giá trị của
+                                                                       biến làm
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                             10
+
+
+
+
+        Bảng 2.6. Phương án tích hợp trò chơi học tập theo tiến trình Chương VII
+             sách giáo khoa Toán 7, tập hai (Kết nối tri thức với cuộc sống)
+
+                              Nội dung
+            Bài học                              Màn chơi và cách tích              Sai lầm trọng
+ STT                          chính theo
+            (số tiết)                                   hợp dự kiến                 tâm cần lưu ý
+                           sách giáo khoa
+
+                                                 Màn 1 (15 đến 20                Thay số âm vào
+           Bài 24.        Biểu thức đại số
+                                                 phút): học sinh thao tác biến sai thứ tự
+           Biểu thức
+    1                                            cá nhân hoặc nhóm đôi; phép tính, thiếu
+           đại số         Giá trị của biểu
+                                                 tổng kết nhanh bằng             dấu ngoặc ở lũy
+           (1 tiết)       thức đại số
+                                                 chế độ Đột kích lớp             thừa
+
+                                                 Màn 2 gắn với Tiết 1            Gộp các hạng tử
+                          Đơn thức, đa
+                                                 và Tiết 2, dành 20 phút không đồng dạng;
+                          thức một biến;
+           Bài 25. Đa                            ở Tiết 2 để thu gọn và          cộng dồn số mũ;
+                          thu gọn, sắp
+           thức một                              xác định bậc. Học sinh          xác định bậc khi
+    2                     xếp; bậc và các
+           biến                                  hoàn thành Màn 3 ở              chưa thu gọn;
+                          hệ số; nghiệm
+           (3 tiết)                              Tiết 3 (15 đến 20 phút) nhầm lẫn khái
+                          của đa thức một
+                                                 khi học về nghiệm của           niệm nghiệm của
+                          biến
+                                                 đa thức một biến                đa thức
+
+           Bài 26.        Tiết 1: Cộng hai Tiết 1 minh họa lượt                  Quên đổi dấu khi
+           Phép cộng đa thức một                 cộng của Màn 4 trên             bỏ dấu ngoặc có
+           và phép        biến                   màn chiếu; Tiết 2 cho           dấu trừ đứng
+    3
+           trừ đa thức Tiết 2: Trừ hai           học sinh chơi trọn vẹn          trước; gộp các
+           một biến       đa thức một            bốn pha của Màn 4 (20 hạng tử không
+           (2 tiết)       biến                   đến 22 phút)                    đồng dạng
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                           11
+
+
+
+
+                               Nội dung
+            Bài học                              Màn chơi và cách tích              Sai lầm trọng
+ STT                          chính theo
+            (số tiết)                                   hợp dự kiến                 tâm cần lưu ý
+                           sách giáo khoa
+
+                          Củng cố và vận Sử dụng chế độ Đấu                      Các sai lầm còn
+          Luyện tập       dụng tổng hợp          trường 2P và Đột kích           lặp lại nhiều theo
+    4     chung           kiến thức của          lớp (15 phút cuối tiết)         thống kê từ Góc
+          (2 tiết)        Bài 24, Bài 25         để ôn tập nhanh kiến            Giáo viên ở ba bài
+                          và Bài 26              thức đã học                     trước
+
+          Bài 27.                                Màn 5 − phần phép               Bỏ sót các tích
+                          Nhân đơn thức
+          Phép nhân                              nhân ở Tiết 2 (20 phút): chéo khi nhân đa
+                          với đa thức
+    5     đa thức                                khai thác lưới diện tích thức; cộng nhầm
+                          Nhân đa thức
+          một biến                               và bước phản biện bỏ            số mũ khi nhân
+                          với đa thức
+          (2 tiết)                               sót tích chéo                   đơn thức
+
+                                                 Màn 5 − phần phép
+          Bài 28.                                                                Nhầm bước kiểm
+                          Làm quen phép chia ở Tiết 2 và Tiết 3
+          Phép chia                                                              tra phép chia bằng
+                          chia đa thức;          (20 phút): khai thác mô
+    6     đa thức                                                                phép nhân ngược;
+                          chia hết; chia có hình diện tích ngược và
+          một biến                                                               quên kiểm tra bậc
+                          dư                     bước kiểm tra bằng
+          (3 tiết)                                                               của đa thức dư
+                                                 nhân ngược
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG             /   DÀN TRANG MÔ PHỎNG                                          12
+
+
+
+
+   Bảng 2.7. Khái quát tiến trình dạy học Bài 24: Biểu thức đại số (1 tiết, tích hợp
+                                                Màn 1)
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                                                                                Nêu vấn đề, nhắc
+                   Đặt bài toán thực tế
+                                               Giới thiệu ngắn bối              quy ước sử dụng
+                   có đại lượng thay
+                                               cảnh Học viện Phép               mã học sinh ẩn
+Hoạt động          đổi để học sinh nhận
+                                               thuật và nhiệm vụ khôi           danh và giao
+1: Mở đầu          ra nhu cầu dùng chữ
+                                               phục mảnh ký ức thứ              nhiệm vụ khám
+(5 phút)           đại diện cho số thay
+                                               nhất ở Màn 1 (không bật phá. Sản phẩm: câu
+                   vì chỉ tính trên các
+                                               bộ đếm giờ).                     hỏi trọng tâm của
+                   số rời rạc.
+                                                                                bài học.
+
+                                                                                Quan sát thao tác
+                                               Học sinh hoàn thành đủ           của học sinh, chốt
+                                               bốn pha của Màn 1 −              lại vì sao phải đặt
+                   Hình thành khái
+                                               Golem Đá Cổ Ngữ (xem số âm trong dấu
+                   niệm biểu thức đại
+                                               Hình 2.3): tính giá trị          ngoặc trước khi
+Hoạt động          số, cách viết biểu
+                                               trên Gương Thử Số với            nâng lên lũy thừa
+2: Hình            thức từ quy luật
+                                               𝑥 = −6 (đối chiếu thêm (so sánh (−3)2 = 9
+thành kiến         bằng lời và quy tắc
+                                               𝑥 = 7, 𝑥 = −2), ghép             với −32 = −9).
+thức mới           tính giá trị của biểu
+                                               biểu thức 2𝑥 − 6, phát           Sản phẩm: ghi
+(20 phút)          thức tại giá trị cho
+                                               biểu quy tắc và bác bỏ           chép chuẩn theo
+                   trước của biến (tr.
+                                               lỗi tính sai lũy thừa số         Trang 1 của Sổ tay
+                   22–23).
+                                               âm của 𝑥2 + 2𝑥 tại 𝑥             Ma pháp và 2 câu
+                                               = −3.                            kiểm tra độc lập
+                                                                                cuối màn.
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                            13
+
+
+
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                                                                                Chấm, chữa 2 bài
+                   Viết biểu thức đại số
+                                               Dành 3 đến 4 phút cuối           mẫu trên bảng,
+                   đơn giản và tính giá
+                                               tổ chức nhanh 2 lượt             nhấn mạnh bước
+Hoạt động          trị của biểu thức khi
+                                               Đột kích lớp trên màn            trình bày dấu
+3: Luyện tập thay số nguyên
+                                               chiếu để củng cố thứ tự          ngoặc khi thay số
+(14 phút)          dương, số nguyên
+                                               phép tính (nếu còn thời          âm. Sản phẩm: lời
+                   âm và phân số trên
+                                               gian).                           giải trình bày bằng
+                   vở.
+                                                                                tay của học sinh.
+
+                                                                                Liên hệ vai trò của
+                                                                                biểu thức đại số
+                   Lập biểu thức đại số
+                                               Không sử dụng trò chơi           cho bài đa thức
+                   biểu thị chu vi, diện
+Hoạt động                                      học tập; chuyển hoàn             một biến kế tiếp;
+                   tích hoặc chi phí
+4: Vận dụng                                    toàn sang bài tập trên           thu tệp dữ liệu từ
+                   trong tình huống
+(6 phút)                                       giấy và giao nhiệm vụ            Góc Giáo viên sau
+                   quen thuộc và tính
+                                               về nhà.                          tiết học. Sản phẩm:
+                   giá trị tương ứng.
+                                                                                câu trả lời miệng
+                                                                                và bài làm về nhà.
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /    DÀN TRANG MÔ PHỎNG                                            14
+
+
+
+
+Bảng 2.8. Khái quát tiến trình dạy học Bài 25 − Tiết 2: Đơn thức, đa thức một biến,
+                                   thu gọn và bậc (tích hợp Màn 2)
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                   Nhắc lại khái niệm                                           Ghi nhận các dự
+                   đơn thức, đa thức                                            đoán khác nhau
+                                               Chưa mở trò chơi; chiếu
+                   một biến đã học ở                                            của lớp để tạo
+Hoạt động                                      một đa thức chưa thu
+                   Tiết 1; đặt câu hỏi                                          động lực đối chiếu
+1: Mở đầu                                      gọn gồm sáu hạng tử để
+                   làm sao xác định                                             ở hoạt động khám
+(5 phút)                                       học sinh dự đoán bậc
+                   nhanh bậc của một                                            phá. Sản phẩm: câu
+                                               trước khi thao tác.
+                   đa thức còn nhiều                                            trả lời dự đoán ban
+                   hạng tử cùng bậc.                                            đầu.
+
+                                               Học sinh hoàn thành đủ           Phân tích ngay ba
+                                               bốn pha của Màn 2 −              lỗi thường gặp:
+                                               Pháp Sư Hỗn Loạn                 gộp hạng tử không
+                   Thu gọn đa thức một
+                                               (xem Hình 2.4): kéo −            đồng dạng, cộng
+Hoạt động          biến, sắp xếp theo
+                                               thả sáu thẻ phân màu             dồn số mũ và đọc
+2: Hình            lũy thừa giảm hoặc
+                                               theo bậc để thu gọn 5𝑥2 bậc trước khi thu
+thành kiến         tăng dần của biến,
+                                               − 3𝑥 + 𝑥2 + 7𝑥 − 2               gọn. Sản phẩm:
+thức mới           xác định bậc, hệ số
+                                               − 2 thành 6𝑥2 + 4𝑥               quy tắc chốt từ
+(20 phút)          cao nhất và hệ số tự
+                                               − 4, ghép quy tắc và             Trang 2 của Sổ tay
+                   do (tr. 26–28).
+                                               phản biện nhận định sai          Ma pháp và kết
+                                               về bậc của 3𝑥2 + 2𝑥2             quả 2 câu kiểm tra
+                                               − 5𝑥2 + 4𝑥 − 1.                  độc lập cuối màn.
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                            15
+
+
+
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                                                                                Mời học sinh lên
+                   Thu gọn, sắp xếp đa Không sử dụng thêm trò bảng trình bày đủ
+                   thức theo lũy thừa          chơi để tập trung rèn kỹ bước nhóm và giữ
+Hoạt động
+                   giảm dần của biến           năng gạch chân, nhóm             nguyên dấu đi kèm
+3: Luyện tập
+                   rồi nêu rõ bậc, hệ số hạng tử đồng dạng bằng mỗi hạng tử. Sản
+(14 phút)
+                   cao nhất và hệ số tự        bút trên giấy (không còn phẩm: bài tập hoàn
+                   do trên vở.                 màu thẻ gợi ý).                  chỉnh trong vở học
+                                                                                sinh.
+
+                                                                                Đánh giá nhanh
+                   Giải bài toán rút gọn
+                                                                                mức độ làm bài,
+                   biểu thức diện tích         Khuyến khích học sinh
+                                                                                chuẩn bị tâm thế
+                   hoặc tổng số lượng          xem lại mục “Cẩn thận”
+Hoạt động                                                                       cho Tiết 3 về
+                   biểu thị bằng đa            ở Trang 2 của Sổ tay
+4: Vận dụng                                                                     nghiệm của đa thức
+                   thức một biến; mở           Ma pháp trên màn chiếu
+(6 phút)                                                                        một biến. Sản
+                   hướng sang câu hỏi          nếu còn nhầm hệ số tự
+                                                                                phẩm: bài giải
+                   khi nào đa thức nhận do và bậc.
+                                                                                ngắn và nhiệm vụ
+                   giá trị bằng 0.
+                                                                                chuẩn bị Tiết 3.
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                             16
+
+
+
+
+  Bảng 2.9. Khái quát tiến trình dạy học Bài 25 − Tiết 3: Nghiệm của đa thức một
+                                       biến (tích hợp Màn 3)
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                                                                                Dẫn dắt kết nối
+                   Kiểm tra nhanh kỹ                                            trực tiếp từ kỹ
+                   năng tính giá trị đa        Giới thiệu Màn 3 − Đại           năng tính giá trị ở
+Hoạt động          thức một biến tại vài Ma Vương Zero: ấn chú Bài 24 và Màn 1
+1: Mở đầu          số nguyên cho               chỉ vỡ khi chọn đúng             sang khái niệm
+(5 phút)           trước; nêu câu hỏi          viên ngọc số làm đa              nghiệm. Sản phẩm:
+                   giá trị nào của 𝑥 làm thức bằng 0.                           bảng hai đến ba giá
+                   cho 𝑃(𝑥) = 0.                                                trị thử ban đầu trên
+                                                                                bảng.
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                             17
+
+
+
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                                                                                Khẳng định rõ sự
+                                                                                khác biệt giữa
+                                                                                nghiệm của đa thức
+                                               Học sinh hoàn thành đủ
+                                                                                (giá trị 𝑥 làm cho
+                                               bốn pha của Màn 3 (15
+                   Hình thành khái                                              𝑃(𝑥) = 0) với giá
+                                               đến 20 phút, xem Hình
+                   niệm nghiệm của đa                                           trị 𝑃(0); lưu ý
+Hoạt động                                      2.5): thử các viên ngọc
+                   thức một biến, cách                                          nghiệm có thể là số
+2: Hình                                        số vào 𝑃(𝑥) = 3𝑥 + 3
+                   kiểm tra một số có là                                        âm, số 0 hoặc một
+thành kiến                                     (đối chiếu 𝑃(−6)
+                   nghiệm hay không                                             đa thức có thể vô
+thức mới                                       = −15 ≠ 0 và 𝑃(−1)
+                   và nhận xét về số                                            nghiệm, có nhiều
+(20 phút)                                      = 0), ghép định nghĩa
+                   nghiệm của một đa                                            nghiệm. Sản phẩm:
+                                               và bác bỏ lỗi nhầm 𝑃(0)
+                   thức (tr. 29–30).                                            định nghĩa chuẩn
+                                               = −6 là nghiệm của
+                                                                                theo Trang 3 của
+                                               𝑃(𝑥) = 2𝑥 − 6.
+                                                                                Sổ tay Ma pháp và
+                                                                                2 câu kiểm tra độc
+                                                                                lập cuối màn.
+
+                   Kiểm tra một tập giá                                         Sửa lỗi chỉ ghi đáp
+                                               Không mở lại Màn 3;
+                   trị cho trước và trình                                       số mà thiếu bước
+                                               giáo viên đối chiếu cách
+Hoạt động          bày lời giải tìm                                             tính 𝑃(𝑎) = 0 hoặc
+                                               trình bày phép thế số
+3: Luyện tập nghiệm của một số                                                  bỏ sót nghiệm âm.
+                                               đầy đủ theo mẫu câu kết
+(14 phút)          đa thức bậc nhất,                                            Sản phẩm: lời giải
+                                               luận “vậy 𝑥 = … là
+                   bậc hai đơn giản trên                                        kiểm tra và tìm
+                                               nghiệm của đa thức”.
+                   vở.                                                          nghiệm trong vở.
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                             18
+
+
+
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                                                                                Tổng kết trọn bộ
+                   Đặt bài toán tìm thời                                        kiến thức Bài 25;
+                                               Có thể chiếu nhanh 1
+                   điểm mực nước cạn                                            xuất tệp dữ liệu từ
+Hoạt động                                      lượt kiểm tra nhóm qua
+                   hoặc số dư bằng 0                                            Góc Giáo viên để
+4: Vận dụng                                    Đột kích lớp hoặc thảo
+                   được mô tả bằng đa                                           chuẩn bị cho Bài
+(6 phút)                                       luận miệng theo cặp
+                   thức một biến đơn                                            26. Sản phẩm: câu
+                                               (không bắt buộc).
+                   giản.                                                        trả lời vận dụng và
+                                                                                bài tập về nhà.
+
+ Bảng 2.10. Khái quát tiến trình dạy học Bài 26 − Tiết 2: Phép trừ đa thức một biến
+                                          (tích hợp Màn 4)
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                   Nhắc lại quy tắc                                             Thu thập dự đoán
+                   cộng hai đa thức                                             của học sinh, đặc
+                   một biến đã học ở           Nhắc lại ngắn lượt cộng biệt chú ý cách xử
+Hoạt động          Tiết 1 và quy tắc dấu đã minh họa ở Tiết 1                   lý dấu của hạng tử
+1: Mở đầu          ngoặc với số hữu tỉ;        trên Màn 4 và giao               thứ hai và thứ ba
+(5 phút)           dự đoán điều gì xảy         nhiệm vụ vượt qua Kỵ             trong ngoặc. Sản
+                   ra khi thay dấu cộng Sĩ Gương Đảo Chiều.                     phẩm: câu hỏi
+                   bằng dấu trừ giữa                                            trọng tâm về phép
+                   hai đa thức.                                                 trừ hai đa thức.
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                            19
+
+
+
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                                                                                Minh họa bổ sung
+                                               Học sinh hoàn thành              trên bảng cách đặt
+                                               trọn vẹn bốn pha của             tính theo cột dọc
+                                               Màn 4 (20 đến 22 phút,           (chừa trống hoặc
+                   Hình thành hai cách         xem Hình 2.6): thực              điền hệ số 0 ở bậc
+Hoạt động
+                   trừ đa thức một biến: hiện lượt cộng nối tiếp                khuyết), so sánh
+2: Hình
+                   bỏ dấu ngoặc theo           lượt trừ (4𝑥2 − 5𝑥 + 3) với kết quả bỏ
+thành kiến
+                   hàng ngang và đặt           − (−4𝑥2 + 5𝑥 − 4)                ngoặc theo hàng
+thức mới
+                   tính theo cột dọc (tr. = 8𝑥2 − 10𝑥 + 7, ghép                 ngang. Sản phẩm:
+(22 phút)
+                   32–33).                     quy tắc dấu ngoặc và             hai cách trừ chuẩn
+                                               phản biện lỗi chỉ đổi            từ Trang 4 của Sổ
+                                               dấu hạng tử đầu ở (4𝑥2           tay Ma pháp và 2
+                                               + 2𝑥) − (𝑥2 − 3𝑥 + 5). câu kiểm tra độc
+                                                                                lập cuối màn.
+
+                                                                                Quan sát, hỗ trợ
+                                                                                riêng nhóm học
+                                               Không sử dụng trò chơi; sinh vẫn quên đổi
+                   Thực hiện Luyện tập
+                                               yêu cầu mỗi bàn chia             dấu hạng tử cuối
+Hoạt động          2 (tr. 33) tính hiệu 𝑀
+                                               đôi: một em làm theo             hoặc đặt lệch cột
+3: Luyện tập − 𝑁 với đa thức có
+                                               hàng ngang, một em đặt cùng bậc. Sản
+(12 phút)          hệ số thập phân và
+                                               tính dọc rồi đổi vở đối          phẩm: bài giải
+                   bậc khuyết trên vở.
+                                               chiếu kết quả.                   đúng của Luyện
+                                                                                tập 2 trình bày đủ
+                                                                                bước.
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                           20
+
+
+
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                                                                                Gợi ý mối liên hệ
+                   Thực hiện Vận dụng Không sử dụng trò chơi; 𝐵 = (𝐴 + 𝐵) − 𝐴
+                   2 (tr. 33): cho đa          tổng hợp nhanh báo cáo và 𝐶 = 𝐴 − (𝐴
+Hoạt động
+                   thức 𝐴, tìm đa thức         lỗi quên đổi dấu từ Góc          − 𝐶); nhấn mạnh
+4: Vận dụng
+                   𝐵 biết 𝐴 + 𝐵 cho            Giáo viên để dặn dò cho đặt ngoặc khi thay
+(6 phút)
+                   trước và tìm 𝐶 biết 𝐴 hai tiết Luyện tập                     đa thức. Sản phẩm:
+                   − 𝐶 cho trước.              chung.                           hướng giải và lời
+                                                                                giải Vận dụng 2.
+
+ Bảng 2.11. Khái quát tiến trình dạy học Bài 27 − Tiết 2: Phép nhân đa thức với đa
+                           thức (tích hợp Màn 5 − phần phép nhân)
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                                                                                Hỏi trước dự đoán
+                   Ôn nhanh phép nhân
+                                                                                kết quả phép nhân
+                   đơn thức với đa thức
+                                               Chiếu giao diện xưởng            hai nhị thức nhằm
+                   đã học ở Tiết 1; đưa
+Hoạt động                                      luyện giả kim của Màn            làm bộc lộ xu
+                   hình chữ nhật có hai
+1: Mở đầu                                      5 − Thủ Lĩnh Lò Luyện            hướng bỏ sót tích
+                   cạnh (𝑥 + 5) và (𝑥
+(5 phút)                                       Giả Kim để giới thiệu            chéo nếu có. Sản
+                   − 3) (với 𝑥 > 3) để
+                                               mô hình bảng diện tích.          phẩm: sơ đồ chia
+                   hỏi tổng diện tích
+                                                                                hình chữ nhật và
+                   gồm mấy phần.
+                                                                                dự đoán ban đầu.
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                            21
+
+
+
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                                                                                Khắc sâu vai trò
+                                               Học sinh hoàn thành              của hai tích chéo
+                                               phần phép nhân của               3𝑥 và 2𝑥, đồng
+                   Hình thành quy tắc
+                                               Màn 5 (20 phút, xem              thời hướng dẫn
+                   nhân đa thức với đa
+Hoạt động                                      Hình 2.2a, 2.2c và Hình cách đếm nhanh số
+                   thức bằng cách nhân
+2: Hình                                        2.7a): khởi động với 2𝑥          tích riêng trước khi
+                   từng hạng tử của đa
+thành kiến                                     · (3𝑥 − 3) = 6𝑥2 − 6𝑥,           thu gọn (nhị thức
+                   thức này với từng
+thức mới                                       điền đủ bốn ô lưới cho           nhân tam thức cho
+                   hạng tử của đa thức
+(20 phút)                                      (𝑥 + 5) · (𝑥 − 3) = 𝑥2           sáu tích). Sản
+                   kia rồi cộng các tích
+                                               + 2𝑥 − 15 và phản biện phẩm: quy tắc
+                   (tr. 37–38).
+                                               lỗi viết (𝑥 + 2) · (𝑥            nhân đa thức trên
+                                               + 3) = 𝑥2 + 6.                   Trang 5 của Sổ tay
+                                                                                Ma pháp.
+
+                   Thực hiện phép                                               Gọi học sinh trình
+                   nhân hai đa thức                                             bày từng mũi tên
+                   bằng ký hiệu đại số         Dừng trò chơi sau phần           nhân hoặc từng
+                   không còn lưới diện phép nhân (giữ phần                      hàng tích, nhắc
+Hoạt động
+                   tích trên vở, chú ý         phép chia sang Bài 28);          cộng số mũ đúng
+3: Luyện tập
+                   bài nhân có dấu trừ         chuyển sang rèn thao tác khi nhân lũy thừa
+(14 phút)
+                   và nhiều hạng tử            nhân phân phối và kiểm cùng cơ số. Sản
+                   như (2𝑥 − 3) · (𝑥2          tra dấu từng tích.               phẩm: lời giải đầy
+                   − 5𝑥 + 1) (tr.                                               đủ trên vở học
+                   37–38).                                                      sinh.
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                          22
+
+
+
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                                                                                Đánh giá nhanh,
+                   Lập biểu thức biểu
+                                               Không sử dụng trò chơi; tổng kết các lỗi dấu
+                   thị diện tích phần
+                                               gợi mở câu hỏi ngược:            và sót hạng tử cần
+Hoạt động          mở rộng của mảnh
+                                               biết diện tích và một            tránh; giao bài tập
+4: Vận dụng vườn hoặc rút gọn
+                                               cạnh thì tìm cạnh còn lại về nhà. Sản phẩm:
+(6 phút)           biểu thức chứa phép
+                                               như thế nào để dẫn sang biểu thức vận dụng
+                   nhân đa thức rồi tính
+                                               Bài 28.                          và phần chuẩn bị
+                   giá trị.
+                                                                                Bài 28.
+
+Bảng 2.12. Khái quát tiến trình dạy học Bài 28 − Tiết 2 và Tiết 3: Phép chia đa thức
+                         một biến (tích hợp Màn 5 − phần phép chia)
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                   Tiết 2 ôn phép chia                                          Nhắc học sinh liên
+                   đơn thức đã học ở                                            hệ với phép chia số
+                   Tiết 1 và đặt câu hỏi                                        tự nhiên (chia hết
+Hoạt động                                      Chiếu lại kết quả lưới
+                   ngược từ tích (𝑥                                             và chia có dư) đã
+1: Mở đầu                                      diện tích của Màn 5 để
+                   + 5) · (𝑥 − 3) = 𝑥2                                          quen thuộc. Sản
+(5 phút mỗi                                    nối liền hai phép toán
+                   + 2𝑥 − 15. Tiết 3                                            phẩm: câu hỏi khởi
+tiết)                                          nhân và chia đa thức.
+                   đặt trường hợp tăng                                          động tương ứng
+                   hệ số tự do để xuất                                          của Tiết 2 và Tiết
+                   hiện phần dư khác 0.                                         3.
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                            23
+
+
+
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)       dung và nhiệm vụ                        tập                  và sản phẩm chốt
+
+                                               Tổng 20 phút trò chơi            Hướng dẫn chi tiết
+                                               chia đều hai tiết: Tiết 2        cách đặt tính chia
+                                               dùng 10 phút Màn 5 −             dọc trên bảng,
+                                               phần phép chia (xem              nhấn mạnh sắp xếp
+                   Tiết 2: quy trình đặt       Hình 2.7b) ghép thẻ              theo lũy thừa giảm
+Hoạt động
+                   tính chia hết đa thức thương cho (𝑥2 + 2𝑥                    dần, chừa trống
+2: Hình
+                   một biến (tr. 40–41). − 15) : (𝑥 + 5) = 𝑥 − 3 bậc khuyết và chỉ
+thành kiến
+                   Tiết 3: phép chia đa        và nhấn nút “Kiểm tra            dừng chia khi số
+thức mới
+                   thức có dư, đẳng            bằng nhân ngược”; Tiết           dư bằng 0 hoặc bậc
+(Tiết 2: 18
+                   thức 𝐴 = 𝐵 · 𝑄 + 𝑅          3 dùng 10 phút hoàn tất          của đa thức dư nhỏ
+phút; Tiết 3:
+                   và điều kiện dừng           bước kiểm chứng chia             hơn bậc của đa
+18 phút)
+                   (tr. 42–43).                có dư, chốt Trang 5 của          thức chia. Sản
+                                               Sổ tay Ma pháp (xem              phẩm: đẳng thức 𝐴
+                                               Hình 2.2d) và làm 2 câu = 𝐵 · 𝑄 + 𝑅 và kết
+                                               kiểm tra độc lập cuối            quả hoàn thành
+                                               màn.                             Màn 5.
+
+                                                                                Soi kỹ bước trừ hai
+                   Tiết 2: làm bài chia
+                                                                                đa thức từng dòng
+                   hết trên vở (trong đó Không dùng thêm trò
+Hoạt động                                                                       trong phép chia
+                   có Luyện tập 2, tr.         chơi trong thời gian
+3: Luyện tập                                                                    dọc (đặc biệt khi
+                   41). Tiết 3: đặt tính       luyện tập viết tay để bảo
+(Tiết 2: 16                                                                     hạng tử mang dấu
+                   chia có dư và tự thử        đảm học sinh thành thạo
+phút; Tiết 3:                                                                   trừ). Sản phẩm: bài
+                   lại bằng phép nhân          kỹ thuật đặt tính chia
+16 phút)                                                                        đặt tính chia có
+                   ngược rồi cộng số           cột dọc.
+                                                                                kèm dòng kiểm tra
+                   dư.
+                                                                                lại.
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /    DÀN TRANG MÔ PHỎNG                                             24
+
+
+
+
+  Hoạt động           Trọng tâm nội             Tích hợp trò chơi học            Vai trò giáo viên
+ (thời lượng)        dung và nhiệm vụ                       tập                  và sản phẩm chốt
+
+                                                                                Xuất tệp dữ liệu
+                    Tiết 2: tìm chiều dài                                       tổng hợp cả năm
+                    cạnh còn lại khi biết Cuối Tiết 3 chiếu nhanh màn từ Góc Giáo
+Hoạt động           diện tích hình chữ         biểu tượng hoàn thành            viên sau Tiết 3;
+4: Vận dụng nhật và một cạnh.                  hành trình khôi phục             định hướng ôn tập
+(6 phút mỗi         Tiết 3: bài toán tìm       Đồng hồ Toán học để              cuối Chương VII.
+tiết)               hệ số để phép chia         khích lệ tinh thần cả            Sản phẩm: lời giải
+                    hết hoặc đối chiếu         lớp.                             vận dụng và kế
+                    bậc của đa thức dư.                                         hoạch ôn tập cá
+                                                                                nhân.
+
+                                        Phụ lục 1 · Câu 5
+
+  STT                  Nhóm sai lầm của học sinh lớp 7                           1         2   3        4
+
+           Gộp nhầm các hạng tử không đồng dạng
+   5a                                                                            ☐      ☐      ☐    ☐
+           (ví dụ                   )
+
+           Cộng nhầm cả hệ số lẫn số mũ khi thu gọn
+   5b                                                                            ☐      ☐      ☐    ☐
+           (ví dụ                       )
+
+           Xác định sai bậc hoặc hệ số cao nhất do quên thu
+   5c                                                                            ☐      ☐      ☐    ☐
+           gọn đa thức trước
+
+           Sai quy tắc dấu ngoặc khi thực hiện phép trừ hai đa
+   5d                                                                            ☐      ☐      ☐    ☐
+           thức
+
+           Bỏ sót hạng tử tích chéo khi nhân phân phối hoặc
+   5e                                                                            ☐      ☐      ☐    ☐
+           nhầm dấu khi chia đa thức
+
+           Nhầm lẫn khái niệm nghiệm của đa thức một biến
+    5f                                                                           ☐      ☐      ☐    ☐
+           (nhầm với               hoặc sót nghiệm)
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+BẢN KIỂM TRA 16 BẢNG           /   DÀN TRANG MÔ PHỎNG                                              25
+
+
+
+
+                                        Phụ lục 2 · Câu 6
+
+             Kỹ năng nền tảng đã học ở lớp 6 và học kỳ I
+  STT                                                                        1     2       3   4        5
+                                       lớp 7
+
+           Cộng, trừ, nhân, chia số nguyên âm và số hữu tỉ
+   6a                                                                       ☐     ☐        ☐   ☐    ☐
+           đúng dấu
+
+           Áp dụng quy tắc dấu ngoặc (đặc biệt khi trước
+   6b                                                                       ☐     ☐        ☐   ☐    ☐
+           ngoặc có dấu “ ”)
+
+           Vận dụng tính chất phân phối của phép nhân đối
+   6c                                                                       ☐     ☐        ☐   ☐    ☐
+           với phép cộng:
+
+           Tính toán với lũy thừa (nhân, chia hai lũy thừa
+   6d                                                                       ☐     ☐        ☐   ☐    ☐
+           cùng cơ số)
+
+           Đọc bài toán thực tế và viết thành phép tính hoặc
+   6e                                                                       ☐     ☐        ☐   ☐    ☐
+           công thức có chứa chữ cái
+
+           Tự suy luận tìm ra quy tắc mới từ các ví dụ thay
+   6f                                                                       ☐     ☐        ☐   ☐    ☐
+           vì chỉ học thuộc công thức
+
+
+
+
+Chỉ dùng để soát nội dung và độ rộng cột. Phân trang thực tế do Microsoft Word xác định.
+
