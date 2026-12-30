@@ -379,7 +379,7 @@
 /* bóng mờ tốc độ khi lao (JS chèn <img class="afterimg"> vào body) */
 .afterimg{position:fixed;z-index:60;pointer-events:none;object-fit:contain;object-position:50% 100%;opacity:0;animation:afterimg .34s ease-out forwards;filter:brightness(1.6) saturate(1.3) drop-shadow(0 0 8px var(--ai,#7DE3FF))}
 @keyframes afterimg{0%{opacity:.5}100%{opacity:0;transform:scale(.97)}}
-#vfxcv{position:fixed;inset:0;width:100%;height:100vh;height:100dvh;pointer-events:none;z-index:71}
+#vfxcv{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:71}
 
 /* ---------- chữ bay lên khi trúng đòn ---------- */
 .ft{position:fixed;z-index:75;translate:-50% -50%;pointer-events:none;font:800 clamp(1.5rem,3vw,2.6rem)/1 var(--display);letter-spacing:.01em;white-space:nowrap;-webkit-text-stroke:2px #1a0508;paint-order:stroke fill;animation:ftUp 1.25s cubic-bezier(.2,.8,.3,1) forwards}

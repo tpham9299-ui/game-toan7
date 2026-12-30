@@ -421,13 +421,13 @@ body.fx-low .arena.m25>.scene>.plate.hhud button.ult.full,body.fx-low .arena.m25
 @media(prefers-reduced-motion:reduce){.boss-cutin small,.boss-cutin b{animation:none}}
 /* Mở đầu · Thung Lũng Tinh Thể */
 .title-fallback {
-  position:fixed; inset:0; width:100%; height:100%; background:#7ec4f2 url('../assets/cute/clean/bg-1.jpg') center/cover no-repeat; background-size:cover;
+  position:fixed; top:0; right:0; bottom:0; left:0; background:#7ec4f2 url('../assets/cute/clean/bg-1.jpg') center/cover no-repeat; background-size:cover;
 }
 .title-fallback img { position:absolute; object-fit:contain; filter:drop-shadow(0 12px 15px #0a1228a6); }
 .fallback-hero { left:50%; bottom:22%; width:min(52vw,36vh); height:50%; translate:-50% 0; }
 .fallback-lumi { left:calc(50% - min(33vw,25vh)); bottom:47%; width:min(17vw,13vh); }
 .title-shade {
-  position:fixed; inset:0; width:100%; height:100%; pointer-events:none;
+  position:fixed; top:0; right:0; bottom:0; left:0; pointer-events:none;
   background:linear-gradient(180deg,#10192bdb,#111b2c59 23%,transparent 43% 67%,#0a1222c9 100%);
 }
 .opening-step { position:absolute; z-index:4; inset:0; }
@@ -436,13 +436,18 @@ body.fx-low .arena.m25>.scene>.plate.hhud button.ult.full,body.fx-low .arena.m25
 .screen.login-cover > :is(.title25,.title-fallback) { visibility:hidden; }
 .screen.login-cover > .title-shade { display:none; }
 .title-depth {
-  position:fixed; inset:0; width:100%; height:100%; isolation:isolate; overflow:hidden;
-  background:#7ec4f2 url('../assets/cute/clean/bg-1.jpg') center/cover no-repeat;
-  background-size:cover;
+  position:fixed; top:0; right:0; bottom:0; left:0; isolation:isolate; overflow:hidden;
+  background:transparent;
 }
 .title-landscape {
-  position:absolute;
-  inset:calc(-12px - env(safe-area-inset-top, 0px)) calc(-12px - env(safe-area-inset-right, 0px)) calc(-12px - env(safe-area-inset-bottom, 0px)) calc(-12px - env(safe-area-inset-left, 0px));
+  position:fixed;
+  top:calc(-12px - env(safe-area-inset-top, 0px));
+  right:calc(-12px - env(safe-area-inset-right, 0px));
+  bottom:calc(-12px - env(safe-area-inset-bottom, 0px));
+  left:calc(-12px - env(safe-area-inset-left, 0px));
+  min-width:calc(100vw + 24px);
+  min-height:calc(100vh + 24px);
+  min-height:calc(100lvh + 24px);
   z-index:0;
   background:url('../assets/cute/bg-1.png') center/cover no-repeat;
   background-size:cover;
@@ -468,7 +473,22 @@ body.fx-low .arena.m25>.scene>.plate.hhud button.ult.full,body.fx-low .arena.m25
   0%,48% { background-position:100% 0; }
   100% { background-position:0 0; }
 }
-.home-menu,.title-actions { pointer-events:auto; }
+.home-menu,.title-actions,.fs-btn { pointer-events:auto; }
+.screen.login .fs-btn {
+  position:absolute;
+  right:calc(clamp(.65rem,2vw,1.8rem) + env(safe-area-inset-right,0px));
+  bottom:calc(max(12px,2.2vh) + env(safe-area-inset-bottom,0px));
+  bottom:calc(max(12px,2.2dvh) + env(safe-area-inset-bottom,0px));
+  z-index:8; display:inline-flex; align-items:center; min-height:38px; gap:6px; padding:0 13px;
+  border-radius:999px; font-size:.73rem; background:#192436e6; color:var(--s-text);
+  border:1px solid #b8cbe24d; box-shadow:0 3px 10px #0b12254d; white-space:nowrap;
+}
+.screen.login .fs-btn:hover { background:#303d53; border-color:#f2d9a8; }
+@media (display-mode:fullscreen),(display-mode:standalone) { .screen.login .fs-btn { display:none!important; } }
+@media (max-width:760px) {
+  .screen.login .fs-btn { min-height:36px; width:36px; padding:0; justify-content:center; right:calc(.65rem + env(safe-area-inset-right,0px)); bottom:calc(12px + env(safe-area-inset-bottom,0px)); }
+  .screen.login .fs-btn span { display:none; }
+}
 .screen.login .home-menu {
   position:absolute; inset:.65rem clamp(.65rem,2vw,1.8rem) auto;
   padding-top:env(safe-area-inset-top, 0px);

@@ -1,0 +1,20 @@
+{
+  "name": "Đại Chiến Đại Số — Học Viện Phép Thuật",
+  "short_name": "Đại Chiến Đại Số",
+  "description": "Trò chơi học tập Toán 7: Biểu thức đại số và Đa thức một biến",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#7ec4f2",
+  "theme_color": "#7ec4f2",
+  "icons": [
+    {
+      "src": "assets/cute/clean/pet-lumi.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

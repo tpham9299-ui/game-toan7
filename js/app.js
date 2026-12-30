@@ -173,6 +173,37 @@ const wireGender = (root, get, set) => {
     return paint;
 };
 const saveGender = gender => A.updatePlayer(p => { p.heroGender = gender; });
+const isStandaloneApp = () => Boolean(window.navigator?.standalone || window.matchMedia?.('(display-mode: fullscreen), (display-mode: standalone)')?.matches);
+const showIosFullscreenGuide = () => {
+    const m = modal('Chế độ Toàn màn hình trên iPhone', `
+        <p>Do quy định bảo mật của Apple, trình duyệt Safari trên iPhone không cho trang web tự ẩn thanh địa chỉ bằng một nút bấm. Bạn có thể mở <b>tràn viền 100% toàn màn hình</b> theo 2 cách rất nhanh:</p>
+        <div class="q" style="margin-top:.75rem">
+            <p><b>Cách 1 — Tràn viền 100% như Ứng dụng (Khuyên dùng):</b></p>
+            <p class="muted" style="margin-top:.3rem">1. Bấm nút <b>Chia sẻ</b> (biểu tượng mũi tên lên hoặc <b>⋯</b> ở thanh Safari).<br>2. Chọn <b>Thêm vào MH chính</b> (Add to Home Screen) → <b>Thêm</b>.<br>3. Mở biểu tượng <b>Đại Chiến Đại Số</b> ngoài màn hình chính iPhone để chơi toàn màn hình không còn thanh Safari.</p>
+        </div>
+        <div class="q" style="margin-top:.6rem">
+            <p><b>Cách 2 — Thu gọn thanh công cụ ngay trong Safari:</b></p>
+            <p class="muted" style="margin-top:.3rem">Bấm biểu tượng <b>AA</b> (hoặc nút menu ở bên trái thanh địa chỉ Safari) → chọn <b>Ẩn thanh công cụ</b> (Hide Toolbar).</p>
+        </div>
+        <div class="row end"><button type="button" class="btn btn-gold" data-a="ok">Đã hiểu</button></div>`);
+    $('[data-a=ok]', m.el).onclick = m.close;
+};
+const toggleFullscreen = () => {
+    const doc = document, el = doc.documentElement;
+    if (doc.fullscreenElement || doc.webkitFullscreenElement) {
+        (doc.exitFullscreen || doc.webkitExitFullscreen)?.call(doc);
+        return;
+    }
+    const req = el.requestFullscreen || el.webkitRequestFullscreen;
+    if (req) {
+        try {
+            const p = req.call(el);
+            if (p && typeof p.catch === 'function') p.catch(() => showIosFullscreenGuide());
+            return;
+        } catch (e) { /* iPhone Safari rơi xuống hướng dẫn bên dưới */ }
+    }
+    showIosFullscreenGuide();
+};
 const demoPick = () => '<details class="demo-pick"><summary class="btn btn-ghost">Màn ▾</summary><nav class="demo-stages" aria-label="Chọn màn"></nav></details>';
 const wireDemo = (root, active) => {
     const nav = root?.querySelector('.demo-stages');
@@ -186,7 +217,7 @@ const wireDemo = (root, active) => {
         const label = isSub5(id) ? `Chặng ${id} · ${shortTopic || topic}` : `Màn ${id} · ${topic}`;
         return `<button type="button" data-stage="${id}" title="${M.esc(title)}"${cur ? ' aria-current="step"' : ''}
             ${locked || cur ? ' disabled' : ''}${locked ? ' aria-label="Màn ' + id + ' chưa mở khóa"' : ''}>${label}${locked ? ico('lock') : ''}</button>`;
-    }).join('') + '<button type="button" data-a="wardrobe">✦ Tủ đồ</button><button type="button" data-a="gv">Góc Giáo Viên</button>';
+    }).join('') + (isStandaloneApp() ? '' : `<button type="button" data-a="fs">⛶ Toàn màn hình</button>`) + '<button type="button" data-a="wardrobe">✦ Tủ đồ</button><button type="button" data-a="gv">Góc Giáo Viên</button>';
     nav.onclick = e => {
         const raw = e.target.closest('[data-stage]')?.dataset.stage;
         if (!raw) return;
@@ -195,6 +226,8 @@ const wireDemo = (root, active) => {
         pick.open = false;
         enterStage(id);
     };
+    const fsBtn = $('[data-a=fs]', nav);
+    if (fsBtn) fsBtn.onclick = () => { pick.open = false; toggleFullscreen(); };
     $('[data-a=wardrobe]', nav).onclick = () => { pick.open = false; Rewards.openWardrobe({ onClose: refreshBattleHero }); };
     $('[data-a=gv]', nav).onclick = () => { pick.open = false; teacherGate(); };
 };
@@ -249,6 +282,7 @@ const showLogin = () => {
                 <button type="button" class="btn btn-gold opening-primary" data-a="start">BẮT ĐẦU TRÒ CHƠI</button>
                 ${canResume ? `<button type="button" class="title-resume" data-a="resume">Tiếp tục hành trình (${M.esc(saved.code)} · Màn ${next ? (next.id === 5 ? '5A/5B' : next.id) : '5'})</button>` : ''}
             </div>
+            ${isStandaloneApp() ? '' : `<button type="button" class="btn home-btn fs-btn" data-a="fs" aria-label="Toàn màn hình" title="Toàn màn hình">${ico('full')} <span>Toàn màn hình</span></button>`}
         </div>
         <div class="opening-step opening-setup" hidden></div>`);
     const title = $('[data-step=title]', s), setup = $('.opening-setup', s);
@@ -376,6 +410,8 @@ const showLogin = () => {
         paint();
     };
     wireSound(title);
+    const fsTitleBtn = $('[data-a=fs]', title);
+    if (fsTitleBtn) fsTitleBtn.onclick = toggleFullscreen;
     start.onclick = () => { Object.assign(draft, { gender: '', palette: 'royal', code: '', cls: '' }); chooseHero(); };
     if (canResume) $('[data-a=resume]', title).onclick = () => { titleScene.stop(); title.hidden = true; resumeJourney(); };
     $('[data-a=duel]', title).onclick = () => Duel2P.open();

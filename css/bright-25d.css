@@ -10,11 +10,22 @@
 }
 
 /* ---------- sân đấu ---------- */
-html,body,html.b25,html.b25 body{background:#7ec4f2 url('../assets/cute/clean/bg-1.jpg') center/cover no-repeat;background-size:cover}
-.arena.m25{background:#7ec4f2 url('../assets/cute/clean/bg-1.jpg') center/cover no-repeat;background-size:cover}
-.arena.m25>.scene{position:fixed;inset:0;width:100%;height:100%;background:transparent}
+html{color-scheme:light;background-color:#7ec4f2}
+html,body,html.b25,html.b25 body{background:#7ec4f2}
+body::before{
+  content:"";position:fixed;
+  top:calc(-1 * env(safe-area-inset-top,0px));
+  right:calc(-1 * env(safe-area-inset-right,0px));
+  bottom:calc(-1 * env(safe-area-inset-bottom,0px));
+  left:calc(-1 * env(safe-area-inset-left,0px));
+  min-width:100vw;min-height:100vh;min-height:100lvh;min-height:-webkit-fill-available;
+  z-index:-1;pointer-events:none;
+  background:#7ec4f2 url('../assets/cute/clean/bg-1.jpg') center/cover no-repeat;
+}
+.arena.m25{background:transparent}
+.arena.m25>.scene{position:fixed;top:0;right:0;bottom:0;left:0;background:transparent}
 .arena.m25>.scene::after{content:none}
-.arena.m25>.scene>canvas.b25-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+.arena.m25>.scene>canvas.b25-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;display:block}
 .arena.m25 .fig,.arena.m25 .ward{position:absolute;visibility:hidden;pointer-events:none}
 .arena.m25 .fig>.core-x{display:none!important}
 
@@ -112,8 +123,8 @@ html,body,html.b25,html.b25 body{background:#7ec4f2 url('../assets/cute/clean/bg
 
 /* ---------- màn hình chính sáng ---------- */
 .screen.login.login25{background:transparent}
-.login25 .title25{position:fixed;inset:0;width:100%;height:100%;z-index:0}
-.login25 .title25 canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+.login25 .title25{position:fixed;top:0;right:0;bottom:0;left:0;z-index:0}
+.login25 .title25 canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .screen.login.login25 .title-logo::before{background:radial-gradient(ellipse at 50% 46%,rgba(255,255,255,.75),transparent 70%)}
 .screen.login.login25 .title-seal{border-color:#F5C451aa;box-shadow:0 0 30px #ffffffaa;background:radial-gradient(circle,#ffffff66,transparent 74%)}
 .screen.login.login25 .title-logo .logo{line-height:1.28;padding-top:.2em;overflow:visible}
@@ -191,8 +202,8 @@ html,body,html.b25,html.b25 body{background:#7ec4f2 url('../assets/cute/clean/bg
 .wd-how p{margin:.2rem 0 0;opacity:.8}
 
 /* ---------- Đấu Trường Bạn Bè ---------- */
-.screen.duel-setup,.screen.duel-play{position:fixed;inset:0;width:100%;height:100vh;height:100dvh;overflow:hidden;color:var(--b-ink);background:linear-gradient(180deg,#9FDCFF,#E7F7FF 55%,#C8F0D8)}
-.du-bg{position:fixed;inset:0;width:100%;height:100%;background:radial-gradient(circle at 20% 20%,#ffffffaa,transparent 40%),radial-gradient(circle at 80% 30%,#FFE7F3aa,transparent 45%)}
+.screen.duel-setup,.screen.duel-play{position:fixed;top:0;right:0;bottom:0;left:0;overflow:hidden;color:var(--b-ink);background:linear-gradient(180deg,#9FDCFF,#E7F7FF 55%,#C8F0D8)}
+.du-bg{position:fixed;top:0;right:0;bottom:0;left:0;background:radial-gradient(circle at 20% 20%,#ffffffaa,transparent 40%),radial-gradient(circle at 80% 30%,#FFE7F3aa,transparent 45%)}
 .du-head{position:relative;display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding:calc(1rem + env(safe-area-inset-top,0px)) calc(clamp(1rem,3vw,2.5rem) + env(safe-area-inset-right,0px)) .4rem calc(clamp(1rem,3vw,2.5rem) + env(safe-area-inset-left,0px))}
 .du-head h1{margin:0;font:700 clamp(1.4rem,3vw,2.3rem) var(--display);color:#3D6CF0;text-shadow:0 2px 0 #fff}
 .du-head .btn{background:#fff;color:var(--b-ink);border:1.5px solid #CFE0FF}
